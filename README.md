@@ -1,10 +1,11 @@
-# Tinh Bàn Astaria v1.1.2
+# Thiên Chương Định Mệnh V4.3.4 & Tinh Bàn Astaria v1.1.3
 
-Kho phân phối trực tuyến các gói DLC Việt hóa cho **Thiên Chương Định Mệnh V4.3.4**.
+Kho phân phối trực tuyến hợp nhất cho **Lõi Việt hóa Card V4.3.4** và **99 gói DLC Tinh Bàn Astaria**.
 
 ## Nội dung xuất bản
 
-- Trình quản lý **Tinh Bàn Astaria v1.1.2** (`assets/cong_nghe_den/manager/1.1.2/index.js`)
+- **Lõi Việt hóa Card V4.3.4** (133 tệp, không kèm `*.js.map`): `assets/1.2.2/`, `assets/1.2.5/`, `assets/0.3.7/`, `assets/2.3.1/`
+- Trình quản lý **Tinh Bàn Astaria v1.1.3** (`assets/cong_nghe_den/manager/1.1.3/index.js`)
 - **99 gói DLC** phiên bản đang hoạt động (`assets/cong_nghe_den/packs/`)
 - **39 ảnh bìa WebP** tối ưu hóa dung lượng (`assets/cong_nghe_den/covers/`)
 - Danh mục và hướng dẫn cài đặt (`registry.json`, `catalog-guides.json`)
@@ -17,9 +18,4 @@ Kho phân phối trực tuyến các gói DLC Việt hóa cho **Thiên Chương 
 
 ## Hướng dẫn nhanh
 
-- Chỉ cần cài trình nạp mỏng (Thin Loader) trong SillyTavern; trình nạp sẽ tự động chọn máy chủ phản hồi nhanh nhất theo thứ tự ưu tiên trên.
-- Nếu không có mạng hoặc muốn chạy ngoại tuyến, bạn có thể trỏ về máy chủ cục bộ `http://127.0.0.1:6630/assets/cong_nghe_den`.
-
-## Lưu ý bảo toàn
-
-Kho trực tuyến này **không chứa lõi Card gốc** (không có `1.2.2`, `1.2.5`, `0.3.7`, `2.3.1`, không có file máy chủ cục bộ hay mã nguồn đóng gói gốc).
+- Card V4.3.4 bản Online tự động nạp cả Lõi Card và Tinh Bàn Astaria v1.1.3 theo thứ tự: Cloudflare Pages → GitHub Pages → dự phòng máy chủ cục bộ `http://127.0.0.1:6630`.

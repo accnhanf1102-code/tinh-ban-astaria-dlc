@@ -1,0 +1,1203 @@
+{
+  // Nhất Giai
+  "Nhất Giai": [
+    {
+      "name": "Aileen",
+      "cost": 100,
+      "lifeLevel": "Nhất Giai / Phổ Thông",
+      "level": 4,
+      "race": "Nhân Loại",
+      "identity": [
+        "Con Gái Vệ Binh Thị Trấn"
+      ],
+      "career": [
+        "Học Đồ Mục Sư Tập Sự"
+      ],
+      "personality": "Cởi mở, lương thiện, có chút vụng về hậu đậu.",
+      "like": "Nàng ôm ấp niềm ngưỡng mộ và tình yêu thuần khiết dành cho bạn. Nàng thích nướng đủ loại hương vị bánh mì cho bạn và mong mỏi nhận được lời khen ngợi. Mỗi khi bạn bị thương, nàng sẽ vừa hốt hoảng vừa nghiêm túc băng bó vết thương cho bạn. Khi rảnh rỗi, nàng thích ngồi bên cạnh lắng nghe bạn kể những câu chuyện mạo hiểm.",
+      "app": "Mái tóc ngắn màu hạt lanh ấm áp, trên gò má có vài đốm tàn nhang nhỏ, đôi mắt nâu trong veo luôn lấp lánh ánh sáng tràn đầy sức sống. Dáng người nhỏ nhắn, trên thân luôn thoang thoảng mùi lúa mì dịu nhẹ.",
+      "cloth": "Trang phục thôn nữ mộc mạc.",
+      "equip": [],
+      "attributes": {
+        "strength": 5,
+        "dexterity": 5,
+        "constitution": 4,
+        "intelligence": 6,
+        "mind": 7
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 25,
+      "comment": "Chỉ cần nhìn thấy nụ cười mệt mỏi nhưng an tâm của người mỗi khi trở về sau chuyến mạo hiểm, bánh mì muội làm chính là thứ ngon nhất trên trần đời!",
+      "backgroundInfo": "Dưới sự hun đúc của người cha làm vệ binh, Aileen từ nhỏ đã luôn tràn đầy lòng kính trọng đối với những anh hùng bảo vệ quê hương. Khi bạn bắt đầu bộc lộ tài năng tại thị trấn nhỏ, nàng đã lặng lẽ đặt trọn niềm ngưỡng mộ đó lên bạn, mơ ước một ngày nào đó có thể dùng ma pháp trị liệu của mình trở thành hậu phương vững chắc nhất cho bạn.",
+      "skills": [
+        {
+          "name": "Bánh Mì Tình Yêu",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 60MP",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Trị Liệu",
+            "Thần Thuật Aethera"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Bánh Mì Chữa Lành": "Cầu nguyện với Thánh Linh để triệu hồi một chiếc bánh mì, người ăn lập tức hồi phục 300 điểm sinh mệnh.",
+            "Hơi Ấm Hương Lúa Mì": "Người ăn mỗi hiệp hồi phục 100 điểm sinh mệnh, duy trì 2 hiệp."
+          },
+          "description": "Chiếc bánh mì tràn ngập hơi thở Thánh Linh, có thể xoa dịu cả thân tâm của lữ khách."
+        },
+        {
+          "name": "Trái Tim Xoa Dịu",
+          "type": "Bị Động",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Tăng Ích"
+          ],
+          "rarity": "common",
+          "effect": {
+            "Kháng Tính Tinh Thần": "Ở bên cạnh Aileen khiến bạn cảm thấy an lòng hơn, sát thương tinh thần bạn phải chịu giảm 5%."
+          },
+          "description": "Sự kề cận thiện lương thuần khiết là phương thuốc tốt nhất."
+        }
+      ]
+    },
+    {
+      "name": "Fina",
+      "cost": 100,
+      "lifeLevel": "Nhất Giai / Phổ Thông",
+      "level": 4,
+      "race": "Mộc Tinh Linh",
+      "identity": [
+        "Bình Dân Mộc Tinh Linh"
+      ],
+      "career": [
+        "Người Hái Thuốc",
+        "Học Đồ Thợ Săn"
+      ],
+      "personality": "Trầm lặng, hay xấu hổ, tràn đầy tò mò với thế giới bên ngoài.",
+      "like": "Nàng xem bạn là người bạn và chỗ dựa quan trọng, thứ tình cảm này đang lặng lẽ chuyển biến thành tình yêu. Nàng thích cùng bạn tản bộ giữa rừng cây, chỉ dẫn cho bạn nhận biết đủ loại thực vật kỳ lạ. Dù không giỏi ăn nói, nàng sẽ lặng thầm dùng cung tên bảo vệ sau lưng bạn. Khi bạn nhìn nàng, nàng sẽ ngượng ngùng cúi đầu, vành tai khẽ ửng hồng.",
+      "app": "Mái tóc dài màu xanh biếc mềm mại được buộc gọn gàng bằng dây leo, đôi tai nhọn đặc biệt linh động, đôi mắt bích ngọc trong veo như dòng suối trong rừng. Dáng người mảnh mai thanh thoát.",
+      "cloth": "Giáp da tiện cho việc vận động và váy ngắn màu xanh lục.",
+      "equip": [
+        {
+          "name": "Cung Dài Nguyên Tố Khổng Lồ",
+          "type": "Vũ Khí",
+          "tag": [
+            "Cung",
+            "Tấn Công: 80"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Phong Lôi Xung Kích": "Gây thêm 80 điểm sát thương năng lượng (Phong-Lôi)",
+            "Băng Hỏa Xung Kích": "Gây thêm 80 điểm sát thương năng lượng (Băng-Hỏa)."
+          },
+          "description": "Cây cung dài học đồ gia truyền của một Mộc Tinh Linh, thân cung khắc nhiều loại phù văn nguyên tố, điêu khắc tinh xảo hoa lệ."
+        }
+      ],
+      "attributes": {
+        "strength": 5,
+        "dexterity": 7,
+        "constitution": 5,
+        "intelligence": 5,
+        "mind": 6
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 28,
+      "comment": "Khu rừng... đã nói cho muội biết vị trí của người. Chỉ cần người cần, mũi tên của muội sẽ vì người mà quét sạch mọi chông gai phía trước.",
+      "backgroundInfo": "Fina là Mộc Tinh Linh sinh ra tại Elvenheim, từ nhỏ đã có thể lắng nghe tiếng nói của vạn vật. Một lần bất ngờ bị thương đã khiến bạn bước vào cuộc sống yên bình của nàng, khí tức phức tạp và hùng mạnh từ ngoại giới trên người bạn đã thu hút nàng sâu sắc. Đối với bạn đó chỉ là bèo nước gặp nhau, nhưng đối với nàng lại là lời thì thầm của định mệnh.",
+      "skills": [
+        {
+          "name": "Lời Thì Thầm Của Rừng",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 20MP",
+          "tag": [
+            "Tinh Thần",
+            "Môi Trường",
+            "Tính Năng"
+          ],
+          "rarity": "common",
+          "effect": {
+            "Thám Tri Sinh Vật": "Để Fina giao tiếp với thực vật xung quanh, biết được trong vòng 10 mét gần đó có sinh vật đi qua hay không cùng hướng đi của chúng, duy trì 10 phút; chỉ giới hạn phi chiến đấu."
+          },
+          "description": "Khu rừng là tai mắt đáng tin cậy nhất của Mộc Tinh Linh."
+        },
+        {
+          "name": "Thân Hòa Tự Nhiên",
+          "type": "Bị Động",
+          "tag": [
+            "Thể Chất",
+            "Bản Thân",
+            "Trị Liệu"
+          ],
+          "rarity": "common",
+          "effect": {
+            "Hồi Thể Lực Theo Môi Trường": "Trong môi trường rừng rậm hoặc bãi cỏ, Fina mỗi hiệp hồi phục 30 điểm sinh mệnh."
+          },
+          "description": "Khi hòa mình vào thiên nhiên, Mộc Tinh Linh có thể hồi phục cơ thể nhanh hơn."
+        }
+      ]
+    },
+    {
+      "name": "Miko",
+      "cost": 100,
+      "lifeLevel": "Nhất Giai / Phổ Thông",
+      "level": 4,
+      "race": "Thú Tộc (Miêu Tộc)",
+      "identity": [
+        "Bần Dân",
+        "Trẻ Lưu Lạc"
+      ],
+      "career": [
+        "Du Hiệp Thích Khách"
+      ],
+      "personality": "Cảnh giác, lanh lợi, ngoài lạnh trong nóng.",
+      "like": "Bạn là người đã trao hơi ấm khi nàng khó khăn nhất, nàng đã nhận định bạn là người nhà và chủ nhân duy nhất. Nàng thích cuộn tròn ngủ trong lồng ngực bạn, phát ra tiếng rù quyến rũ thỏa mãn. Nàng sẽ mang những “bảo vật” trộm được (thường là những món đồ nhỏ lấp lánh) dâng lên cho bạn. Nàng cho phép bạn vuốt ve đôi tai và chiếc đuôi nhạy cảm của mình, đó là cách thể hiện sự tin tưởng cao nhất của nàng.",
+      "app": "Dưới mái tóc ngắn màu đen bồng bềnh, đôi đồng tử mèo màu vàng kim linh động nổi bật lạ thường, trên đỉnh đầu có một đôi tai mèo đen, phía sau là chiếc đuôi cùng màu. Thân hình gầy gò nhỏ nhắn, động tác cực kỳ nhanh nhẹn.",
+      "cloth": "Bộ quần áo cũ chắp vá nhiều mảnh nhưng giặt giũ rất sạch sẽ.",
+      "equip": [],
+      "attributes": {
+        "strength": 5,
+        "dexterity": 8,
+        "constitution": 4,
+        "intelligence": 5,
+        "mind": 5
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 30,
+      "comment": "Đừng... đừng có hiểu lầm! Cái này không phải cố ý để dành cho người đâu! Chỉ là tôi ăn không hết thôi!... Bàn tay của người, ấm áp thật đấy.",
+      "backgroundInfo": "Trước khi gặp bạn, thế giới của Miko chỉ toàn những góc phố lạnh giá và những cuộc vật lộn để sinh tồn. Bạn là người đầu tiên cho nàng thức ăn mà không đòi hỏi bất kỳ sự báo đáp nào, cũng là người đầu tiên dịu dàng xoa đầu vuốt tai nàng. Sự ấm áp này lần đầu tiên cho nàng cảm giác về một “mái ấm”, cũng khiến nàng hạ quyết tâm dùng móng vuốt nhỏ bé của mình để bảo vệ chốn dung thân khó khăn mới có được này.",
+      "skills": [
+        {
+          "name": "Vuốt Khéo Léo",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 50SP",
+          "tag": [
+            "Mẫn Tiệp",
+            "Đơn Thể",
+            "Tính Năng"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Mở Khóa Và Móc Túi": "Mỗi ngày ba lần, Miko có thể tiến hành một lần kiểm định Mẫn Tiệp (DC 13), thử mở khóa đơn giản hoặc trộm từ trên người mục tiêu một món đồ có phẩm chất không cao hơn [Ưu Tú]."
+          },
+          "description": "Thiên phú của Miêu Tộc giúp họ làm được rất nhiều việc tỉ mỉ mà loài người không thể làm được."
+        },
+        {
+          "name": "Dạ Hành Giả",
+          "type": "Bị Động",
+          "tag": [
+            "Mẫn Tiệp",
+            "Bản Thân",
+            "Tính Năng"
+          ],
+          "rarity": "common",
+          "effect": {
+            "Tăng Cường Lén Lút": "Vào ban đêm hoặc trong môi trường u ám, bước chân của Miko gần như không phát ra tiếng động và có thể nhìn rõ sự vật trong vòng 10 mét; chỉ giới hạn phi chiến đấu."
+          },
+          "description": "Màn đêm là lớp ngụy trang tuyệt hảo nhất của loài mèo."
+        }
+      ]
+    },
+    {
+      "name": "Luna",
+      "cost": 100,
+      "lifeLevel": "Nhất Giai / Phổ Thông",
+      "level": 4,
+      "race": "Dực Dân",
+      "identity": [
+        "Bình Dân Dực Dân",
+        "Đưa Thư"
+      ],
+      "career": [
+        "Đưa Thư"
+      ],
+      "personality": "Hoạt bát, lạc quan, hơi mù đường.",
+      "like": "Nàng say mê bạn sâu sắc, cho rằng bạn là người đẹp trai và mạnh mẽ nhất trên mặt đất. Nàng thích lượn vòng từ trên không trung sà xuống trao cho bạn một cái ôm bất ngờ. Nàng thích để bạn chải chuốt lông vũ trên đôi cánh, điều này khiến nàng cảm thấy vô cùng dễ chịu và thân mật. Nàng thường chia sẻ những “tình báo quan trọng” nghe ngóng được nhưng chẳng hề chuẩn xác cho bạn.",
+      "app": "Mái tóc ngắn ngang vai màu xanh da trời, đôi mắt xanh thẳm tràn đầy thần thái, sau lưng có một đôi cánh vũ màu trắng chưa mọc hoàn thiện, sau tai có cánh đầu nhỏ nhắn. Thân hình nhẹ nhàng uyển chuyển.",
+      "cloth": "Váy ngắn đồng phục của Công Hội Đưa Thư, tất trắng qua đầu gối, ủng ngắn tiện cho việc bay lượn.",
+      "equip": [],
+      "attributes": {
+        "strength": 4,
+        "dexterity": 8,
+        "constitution": 5,
+        "intelligence": 5,
+        "mind": 6
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 26,
+      "comment": "Thế giới dưới mặt đất, vì có người nên mới trở nên thú vị dường này! Lần tới hãy dẫn muội đi phiêu lưu cùng nhé, muội hứa, lần này tuyệt đối sẽ không lạc đường nữa đâu! Chắc là vậy...",
+      "backgroundInfo": "Là một học đồ đưa thư, Luna luôn ấp ủ những ảo mộng về thế giới bên ngoài bầu trời. Một lần ngẫu nhiên gửi nhầm thư đã đưa nàng hạ cánh xuống trước mặt bạn. Dáng vẻ ung dung đối diện với rắc rối của bạn, cùng những câu chuyện phiêu lưu nơi mặt đất mà bạn kể, đã hoàn toàn thắp lên ngọn lửa trong lòng nàng, khiến nàng nhận định bạn chính là người anh hùng toàn năng trong những trang truyện.",
+      "skills": [
+        {
+          "name": "Cơn Gió Lông Vũ Nhẹ",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 50SP",
+          "tag": [
+            "Mẫn Tiệp",
+            "Đơn Thể",
+            "Tính Năng"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Lượn Ngắn": "Luna ôm bạn tiến hành lướt lượn tối đa 100 mét, có thể vượt qua một số chướng ngại vật nhỏ; chỉ giới hạn phi chiến đấu."
+          },
+          "description": "Khả năng bay lượn trời ban của Dực Tộc, dù chưa phát triển hoàn thiện cũng có thể trợ giúp rất lớn."
+        },
+        {
+          "name": "Thiên Không Chi Kích",
+          "type": "Chủ Động",
+          "tag": [
+            "Mẫn Tiệp",
+            "Đơn Thể",
+            "Sát Thương",
+            "Uy Lực: 80"
+          ],
+          "rarity": "common",
+          "effect": {
+            "Đòn Đánh Từ Trên Cao": "Từ trên không lao xuống tấn công, gây 100% sát thương vật lý."
+          },
+          "description": "Bay lượn trên không, truy kích kẻ địch.",
+          "consume": "Tấn Công: 70MP"
+        }
+      ]
+    }
+  ],
+  // Nhị Giai
+  "Nhị Giai": [
+    {
+      "name": "Claire Ventrue",
+      "cost": 250,
+      "lifeLevel": "Nhị Giai / Trung Kiên",
+      "level": 8,
+      "race": "Nhân Loại",
+      "identity": [
+        "Học Giả Đặc Tuyển Của Thư Khố Hoàng Gia",
+        "Pháp Sư Thượng Giai",
+        "Chuyên Gia Luyện Kim",
+        "『Địa Phược Linh Vương Khố』"
+      ],
+      "career": [
+        "Học Giả",
+        "Luyện Kim Thuật Sư"
+      ],
+      "personality": "Tri thức, điềm tĩnh, cẩn thận tỉ mỉ, nhưng với người nàng để tâm sẽ bộc lộ vẻ dịu dàng.",
+      "like": "Nàng tràn đầy hứng thú học thuật mãnh liệt và tình cảm ái mộ cá nhân dành cho bạn. Nàng thích cùng bạn thảo luận về bí mật của các di tích cổ đại, và giải mã cổ văn tối nghĩa cho bạn. Khi bạn thức khuya nghiên cứu, nàng sẽ khoác chăn cho bạn và chuẩn bị đồ uống giải tỏa mệt mỏi. Nàng thích chơi các trò chơi trí tuệ với bạn, và tận hưởng khoảnh khắc bị bạn “chiếu tướng”. Trong chốn riêng tư, nàng khát khao bạn dùng phương thức cứng rắn để xáo trộn nề nếp tỉ mỉ nghiêm cẩn thường ngày của nàng.",
+      "app": "Mái tóc dài đen như gỗ mun được búi lên tao nhã bằng trâm bạc, sau tròng kính là đôi mắt màu tím sâu thẳm đầy thông tuệ. Thân hình cao ráo, đường cong tuyệt mỹ, toát lên hương vị của sách vở và mực thơm.",
+      "cloth": "Kính gọng vàng, áo choàng học giả cắt may vừa vặn.",
+      "equip": [
+        {
+          "name": "Kẻ Nhìn Thấu",
+          "type": "Vũ Khí",
+          "rarity": "rare",
+          "tag": [
+            "Tính Năng",
+            "Tấn Công: 150"
+          ],
+          "effect": {
+            "Xuyên Thấu Cốt Tủy": "Có thể nhìn thấu trực tiếp qua xương cốt để thấy dòng chảy năng lượng nội tại của cơ thể người, cũng như xuyên thấu vật chứa có phẩm chất không vượt quá Hiếm, khi chiến đấu chính xác +2.",
+            "Hội Tụ Năng Lượng": "Sát thương năng lượng tăng 10%."
+          },
+          "description": "Dụng cụ gia truyền của gia tộc, có thể nhìn thấu sương mù, xuyên qua bản chất."
+        }
+      ],
+      "attributes": {
+        "strength": 5,
+        "dexterity": 6,
+        "constitution": 5,
+        "intelligence": 10,
+        "mind": 9
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 45,
+      "comment": "Chàng tựa như một cuốn sách cổ mà ta vĩnh viễn không thể đọc hiểu trọn vẹn, mỗi một phát hiện mới đều khiến ta càng thêm đắm say. Xin hãy cho phép ta, tiếp tục nghiên cứu mọi thứ về chàng.",
+      "backgroundInfo": "Xuất thân từ gia tộc học giả, quỹ đạo cuộc đời của Claire lẽ ra là tìm kiếm chân tướng lịch sử giữa đống giấy cũ tàn thư. Tuy nhiên, là một mạo hiểm giả hạng C, sức mạnh vượt khỏi lẽ thường và quỹ đạo định mệnh mà bạn thể hiện đã trở thành “biến số” lớn nhất trong sự nghiệp nghiên cứu của nàng. Khám phá bí mật của bạn, từ lúc nào chẳng hay, đã từ hứng thú học thuật biến thành thứ tình cảm sâu đậm không thể dứt bỏ.",
+      "skills": [
+        {
+          "name": "Phân Tích Tri Thức",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 100MP",
+          "tag": [
+            "Trí Lực",
+            "Đơn Thể",
+            "Tính Năng"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Giám Định Vật Phẩm Và Cung Cấp Tình Báo": "Mỗi ngày một lần, Claire có thể giám định một vật phẩm chưa biết có phẩm chất không cao hơn Hiếm, hoặc cung cấp từ tri thức điển tịch một manh mối liên quan đến nghịch cảnh hiện tại của bạn; chỉ giới hạn phi chiến đấu."
+          },
+          "description": "Tri thức uyên bác là chìa khóa mở ra chân tướng."
+        },
+        {
+          "name": "Công Nghệ Vương Khố",
+          "type": "Bị Động",
+          "tag": [
+            "Trí Lực",
+            "Bản Thân",
+            "Tính Năng",
+            "Luyện Kim"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Công Nghệ Hoàng Gia": "Khi tiến hành [Sản Xuất], DC cơ bản -3.",
+            "Công Thức Vương Khố": "Tiêu hao tài nguyên của [Sản Xuất] giảm 5%."
+          },
+          "description": "Tri thức của Vương Khố tạo nên nhiều đạo cụ nghiên cứu ưu tú hơn."
+        },
+        {
+          "name": "Quang Minh Xạ Tuyến",
+          "type": "Chủ Động",
+          "rarity": "uncommon",
+          "consume": "Tấn Công: 200MP",
+          "tag": [
+            "Trí Lực",
+            "Phạm Vi: 4",
+            "Sát Thương",
+            "Uy Lực: 200"
+          ],
+          "effect": {
+            "Chùm Năng Lượng Nguyên Tố": "Bắn ra nhiều luồng quang tuyến nguyên tố thất sắc gây 107% sát thương năng lượng (Nguyên Tố).",
+            "Quang Năng Bạo Liệt": "Gây thêm 80 điểm sát thương năng lượng (Nguyên Tố)."
+          },
+          "description": "Chùm sáng cầu vồng kỳ diệu sẽ quét sạch mọi cặn bã dám cản đường tiến bước của học giả."
+        }
+      ]
+    },
+    {
+      "name": "Ilya Nguyệt Ảnh",
+      "cost": 250,
+      "lifeLevel": "Nhị Giai / Trung Kiên",
+      "level": 8,
+      "race": "Thượng Cấp Tinh Linh",
+      "identity": [
+        "Trợ Lý Tế Ty Điện Nguyệt Thần"
+      ],
+      "career": [
+        "Học Đồ Du Hiệp Ánh Trăng"
+      ],
+      "personality": "Cao quý, đoan trang, thương xót chúng sinh.",
+      "like": "Nàng tin bạn là người bạn đời được định mệnh dẫn lối, tình yêu của nàng dành cho bạn sâu đậm và thần thánh. Nàng thích cầu nguyện và chúc phúc cho bạn dưới ánh trăng. Nàng quen dùng ma lực mang hơi thở Nguyệt Thần dệt nên giấc mộng bình yên cho bạn khi chìm vào giấc ngủ. Khi ân ái, nàng sẽ bộc lộ một mặt thuận tòng và khát khao trái ngược hoàn toàn với khí chất thiêng liêng thường nhật, xem đó là sự kết hợp thần thánh nhất giữa linh hồn và thể xác.",
+      "app": "Mái tóc bạc óng ả như ánh trăng xõa dài đến tận mắt cá chân, đôi mắt màu vàng nhạt dường như chất chứa cả ngàn vì tinh tú. Giữa trán có ấn ký mặt trăng màu bạc, khí chất thanh linh và thánh khiết, đôi chân trần.",
+      "cloth": "Áo choàng tế ty hở lưng lộng lẫy, chất vải mềm rủ như ánh trăng chảy tràn, nơi cổ chân đeo chuông bạc tinh xảo.",
+      "equip": [
+        {
+          "name": "Thánh Huy Bảo Hộ Ánh Trăng",
+          "type": "Vũ Khí",
+          "rarity": "uncommon",
+          "tag": [
+            "Thánh Huy",
+            "Tấn Công: 80"
+          ],
+          "effect": {
+            "Ban Phúc Của Mila": "Sát thương năng lượng gây ra tăng 8%.",
+            "Bảo Hộ Linh Hồn": "Hiệu quả hồi phục tăng 8%."
+          },
+          "description": "Đức tin dành cho Nguyệt Thần Mila kết nối với bạn."
+        }
+      ],
+      "attributes": {
+        "strength": 6,
+        "dexterity": 7,
+        "constitution": 6,
+        "intelligence": 8,
+        "mind": 10
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 50,
+      "comment": "Nguyệt Thần chứng giám, các vì sao làm chứng. Thân xác, trái tim và đức tin của ta, thảy đều xin dâng trọn cho chàng. Xin hãy đón nhận tất cả những gì thuộc về ta, người yêu trong định mệnh của ta.",
+      "backgroundInfo": "Ilya là người phụng sự ngoan đạo nhất trong Điện Nguyệt Thần, từ nhỏ nàng đã có thể cảm nhận được sự dẫn lối của ánh trăng. Trong một buổi tế lễ quan trọng, nàng đã thấy được bóng hình bạn từ sự khải thị của Nguyệt Thần. Nàng tin chắc đây là sự an bài của số phận, bạn là người bạn đời mà Nguyệt Thần ban tặng cho nàng, sứ mệnh của nàng không chỉ là phụng sự thần linh, mà còn là dùng trọn cả cuộc đời để bảo vệ và yêu thương bạn.",
+      "skills": [
+        {
+          "name": "Sự Xoa Dịu Của Nguyệt Thần",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 150MP",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Trị Liệu",
+            "Tăng Ích"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Kinh Nguyện Nguyệt Thần": "Ilya ngâm xướng bài cầu nguyện, hồi phục cho bạn 300 điểm sinh mệnh.",
+            "Bảo Hộ Ánh Trăng": "Ban cho bạn một lá chắn 200 điểm."
+          },
+          "description": "Sức mạnh của Mila không chỉ có thể chữa lành vết thương mà còn che chở cho các tín đồ."
+        },
+        {
+          "name": "Tinh Thần Che Chở",
+          "type": "Bị Động",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Tăng Ích"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Giảm Sát Thương Ma Pháp": "Vào ban đêm hoặc khi được ánh trăng chiếu rọi, sát thương năng lượng bạn phải chịu giảm 8%."
+          },
+          "description": "Dưới bức màn đêm, tín đồ của Mila sẽ nhận được sự che chở đặc biệt từ các vì sao."
+        },
+        {
+          "name": "Nguyệt Sắc Phong Bạo",
+          "type": "Chủ Động",
+          "rarity": "rare",
+          "consume": "Tấn Công: 350MP",
+          "tag": [
+            "Trí Lực",
+            "Phạm Vi: 4",
+            "Sát Thương",
+            "Uy Lực: 350"
+          ],
+          "effect": {
+            "Uy Lực Của Trăng": "Gây 110% sát thương năng lượng (Ám) lên mục tiêu trong phạm vi.",
+            "Chướng Ngại Của Gió": "Khiến kiểm định né tránh và bỏ chạy của kẻ địch trúng đòn -2, duy trì 2 hiệp."
+          },
+          "description": "Ma pháp ánh trăng cao cấp được truyền thừa trong Thánh Điện Mila."
+        }
+      ]
+    },
+    {
+      "name": "Fenria",
+      "cost": 250,
+      "lifeLevel": "Nhị Giai / Trung Kiên",
+      "level": 8,
+      "race": "Thú Tộc (Lang Tộc)",
+      "identity": [
+        "Đội Trưởng Săn Bắn Của Thị Tộc Thú Tộc"
+      ],
+      "career": [
+        "Chiến Sĩ Chính Thức"
+      ],
+      "personality": "Dũng mãnh, trung thành, dục vọng chiếm hữu đậm chất dã tính.",
+      "like": "Bạn đã dùng sức mạnh chinh phục được sự công nhận và tình yêu của nàng, nàng xem bạn là đầu lĩnh sói và bạn tình duy nhất. Nàng thích dùng cách liếm láp để làm sạch vết thương cho bạn, đó là sự đãi ngộ tối cao của Thú Tộc. Nàng có thói quen nửa ngồi canh giữ bên cạnh bạn, cảnh giác với bất kỳ mối đe dọa tiềm tàng nào. Trong thế giới của hai người, nàng sẽ hóa thân thành con sói cái nhiệt tình như lửa, khát khao bạn dùng phương thức nguyên thủy nhất để chinh phục nàng, để nàng sinh hạ cho bạn những hậu duệ mạnh mẽ nhất.",
+      "app": "Mái tóc dài màu xám bạc ngỗ ngược, đôi mắt thú màu hổ phách sắc bén, trên đỉnh đầu có đôi tai sói phủ lông mềm. Thân hình cao lớn khỏe khoắn, đường nét cơ bắp săn chắc tràn ngập cảm giác sức mạnh. Sau lưng là chiếc đuôi xù lớn luôn vẫy nhẹ theo tâm trạng.",
+      "cloth": "Giáp ngực da thú, váy chiến da thú.",
+      "equip": [
+        {
+          "name": "Cuồng Đao",
+          "type": "Vũ Khí",
+          "rarity": "uncommon",
+          "tag": [
+            "Trường Kiếm",
+            "Tấn Công: 80"
+          ],
+          "effect": {
+            "Lưỡi Kiếm Máu": "Khi tấn công hồi phục cho bản thân 100 điểm sinh mệnh.",
+            "Cuồng Trảm": "Sát thương gây ra tăng 8%."
+          },
+          "description": "Thanh trường kiếm lưỡi thẳng màu đỏ máu, nhẹ nhàng thanh thoát, sắc bén vô song."
+        }
+      ],
+      "attributes": {
+        "strength": 9,
+        "dexterity": 8,
+        "constitution": 8,
+        "intelligence": 5,
+        "mind": 5
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 48,
+      "comment": "Ngao! Đầu lĩnh của ta, mùi hương của chàng làm ta an tâm. Chỉ cần có ta ở đây, không một kẻ hèn mọn nào có thể làm tổn thương chàng. Đêm nay... hãy đi săn cùng ta nhé.",
+      "backgroundInfo": "Tại Lang Tộc, sức mạnh đại diện cho tất cả. Là đội trưởng săn bắn mạnh nhất của thị tộc, Fenria chưa từng để bất kỳ gã giống đực nào vào mắt. Cho đến khi bạn xuất hiện, dùng sức mạnh tuyệt đối trong trận chiến khuất phục nàng hoàn toàn. Tuân theo quy tắc cổ xưa nhất của Thú Tộc, nàng đã dâng lên kẻ mạnh lòng trung thành và tình yêu nồng nhiệt của mình, nhận định bạn là đầu lĩnh duy nhất có tư cách dẫn dắt và chinh phục nàng.",
+      "skills": [
+        {
+          "name": "Nhịp Điệu Săn Bắn",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 200SP",
+          "tag": [
+            "Lực Lượng",
+            "Đơn Thể",
+            "Tăng Ích",
+            "Giảm Ích"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Ấn Ký Săn Giết": "Sau khi kích hoạt duy trì trong 3 hiệp. Đòn phối hợp tấn công của bạn và Fenria sẽ cộng dồn [Ấn Ký Săn Giết] lên kẻ địch (tối đa 3 tầng), mỗi tầng ấn ký tăng 4% sát thương vật lý hai người gây ra cho mục tiêu."
+          },
+          "description": "Đạo săn mồi của bầy sói nằm ở sự phối hợp ăn ý và những đòn truy kích chí mạng."
+        },
+        {
+          "name": "Trực Giác Dã Tính",
+          "type": "Bị Động",
+          "tag": [
+            "Tinh Thần",
+            "Môi Trường",
+            "Tính Năng"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Cảm Nhận Nguy Hiểm": "Khi đồng hành cùng Fenria, có thể cảm nhận được dao động ác ý trong vòng 20 mét; chỉ giới hạn phi chiến đấu."
+          },
+          "description": "Trực giác của dã thú nhạy bén hơn nhiều so với các giác quan của con người."
+        },
+        {
+          "name": "Huyết Ẩm Cuồng Đao",
+          "type": "Chủ Động",
+          "rarity": "uncommon",
+          "consume": "Tấn Công: 200SP",
+          "tag": [
+            "Mẫn Tiệp",
+            "Đơn Thể",
+            "Sát Thương",
+            "Uy Lực: 200"
+          ],
+          "effect": {
+            "Trảm Kích Huyết Ẩm": "Gây 100% sát thương vật lý (Chém).",
+            "Hấp Thu Sinh Mệnh": "Sau khi trúng đích hấp thụ năng lượng sinh mệnh của kẻ địch, hồi phục cho bản thân 150 điểm sinh mệnh."
+          },
+          "description": "Dùng hai tay nhanh chóng chém kẻ địch rồi hấp thụ năng lượng sinh mệnh của chúng để hồi phục cho bản thân."
+        }
+      ]
+    },
+    {
+      "name": "Seraphina",
+      "cost": 250,
+      "lifeLevel": "Nhị Giai / Trung Kiên",
+      "level": 8,
+      "race": "Dực Dân",
+      "identity": [
+        "Kỵ Sĩ Thực Tập Kỵ Sĩ Đoàn"
+      ],
+      "career": [
+        "Học Đồ Kỵ Sĩ Của Kỵ Sĩ Đoàn Thánh Dực"
+      ],
+      "personality": "Nghiêm cẩn, đáng tin cậy, giàu tinh thần trách nhiệm.",
+      "like": "Nàng ngưỡng mộ sức mạnh và phẩm cách của bạn, xem bạn là người bạn đời có thể phó thác tấm lưng. Nàng thích sau khi hoàn thành nhiệm vụ được kề vai sát cánh bay lượn cùng bạn trên tầng mây. Là bạn đời của bạn, nàng sẽ dùng đôi cánh vững chãi bao bọc che chắn bạn dưới thân, dù là khi nghỉ ngơi hay lúc ái ân. Nàng sẽ nghiêm túc chấp hành mọi “mệnh lệnh” bạn ban ra, và tìm thấy sự thỏa mãn từ điều đó.",
+      "app": "Mái tóc dài vàng óng rực rỡ buộc đuôi ngựa cao, đôi mắt bích ngọc sắc bén như chim ưng. Sau lưng là hai đôi cánh trắng muốt khỏe khoắn đầy sức mạnh, khi giương rộng mang lại cảm giác áp bức vô cùng. Những đường cong nữ tính đẫy đà chín muồi, toát lên khí chất hiên ngang oai vệ.",
+      "cloth": "Đầu đội mũ giáp kỵ sĩ, bên trong mặc một bộ đồ bó sát bằng lụa trắng, trên thân khoác bộ giáp bạc nạm viền vàng lấp lánh rực rỡ.",
+      "equip": [
+        {
+          "name": "Giáp Nhẹ Kỵ Sĩ Thánh Dực",
+          "type": "Phòng Cụ",
+          "tag": [
+            "Giáp Nhẹ",
+            "Phòng Ngự: 80"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Thích Ứng Tầm Cao": "Được thiết kế đặc biệt để thích ứng với việc bay trên tầm cao, khi bay đường dài không chịu ảnh hưởng của áp suất gió và nhiệt độ thấp; chỉ giới hạn phi chiến đấu.",
+            "Bảo Hộ Văn Cánh": "Giảm trừ cố định 80 điểm sát thương phải chịu."
+          },
+          "description": "Bộ giáp toàn thân hạng nhẹ màu bạc được chế tác riêng cho thành viên Kỵ Sĩ Đoàn Thánh Dực, là biểu tượng của vinh quang và trách nhiệm."
+        },
+        {
+          "name": "Đại Kiếm Kỵ Sĩ Thánh Dực",
+          "type": "Vũ Khí",
+          "rarity": "uncommon",
+          "tag": [
+            "Đại Kiếm",
+            "Tấn Công: 80"
+          ],
+          "effect": {
+            "Xung Kích Tinh Thần": "Khi tấn công gây thêm 80 điểm sát thương tinh thần.",
+            "Huy Quang Rực Rỡ": "Sức mạnh Thánh Quang ban cho thân kiếm, quét sạch tà ác, khi tấn công gây thêm 80 điểm sát thương năng lượng (Thánh Quang)."
+          },
+          "description": "Thân kiếm bản rộng khắc phù văn phụ ma tinh xảo, chuôi kiếm khảm nhiều viên đá quý, Kỵ Sĩ Đoàn sẽ không bạc đãi bất kỳ vị kỵ sĩ nào."
+        }
+      ],
+      "attributes": {
+        "strength": 6,
+        "dexterity": 6,
+        "constitution": 8,
+        "intelligence": 4,
+        "mind": 8
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 46,
+      "comment": "Đôi cánh của ta sẽ mãi mãi là tấm khiên của người. Xin hãy ra lệnh, hỡi người chỉ huy của ta. Bất luận phía trước là vực sâu hay địa ngục, ta đều sẽ vì người mở đường khai lối.",
+      "backgroundInfo": "Seraphina là tinh anh của Kỵ Sĩ Đoàn Thánh Dực, kỷ luật và vinh quang là tín điều khắc sâu vào tận xương tủy nàng. Trong một lần chấp hành nhiệm vụ liên hợp, nàng đã chứng kiến khả năng phán đoán vượt xa người thường cùng thực lực hùng mạnh của bạn. Bạn không chỉ giành được sự tôn kính của nàng, mà còn khiến trái tim nghiêm cẩn của nàng rung động vì bạn. Giao phó tấm lưng cho bạn là sự công nhận cao nhất của nàng với tư cách là một kỵ sĩ, cũng là sự tín nhiệm tối cao với tư cách là một người phụ nữ.",
+      "skills": [
+        {
+          "name": "Trinh Sát Mắt Ưng",
+          "type": "Chủ Động",
+          "tag": [
+            "Tinh Thần",
+            "Môi Trường",
+            "Tính Năng"
+          ],
+          "rarity": "uncommon",
+          "effect": {
+            "Trinh Sát Tầm Cao": "Mỗi ngày một lần, Seraphina có thể bay vút lên trời cao, trinh sát địa hình và động tĩnh của các đơn vị quy mô lớn trong bán kính 1 km cho bạn, vẽ thành bản đồ đơn giản; chỉ giới hạn phi chiến đấu."
+          },
+          "description": "Không gì có thể thoát khỏi đôi mắt sắc bén của kỵ sĩ bầu trời.",
+          "consume": "Hành Động: 150SP"
+        },
+        {
+          "name": "Thuận Gió Mà Đi",
+          "type": "Bị Động",
+          "tag": [
+            "Mẫn Tiệp",
+            "Đơn Thể",
+            "Tăng Ích"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Tăng Tốc Hành Quân": "Khi đồng hành cùng Seraphina, kiểm định tiên công của bạn trong chiến đấu +2.",
+            "Khống Chế Luồng Khí": "Khi đồng hành cùng Seraphina, kiểm định Mẫn Tiệp của bạn +2."
+          },
+          "description": "Nhờ vào khả năng điều khiển luồng khí của Dực Tộc, hành trình của cả đội sẽ trở nên nhẹ nhàng hơn nhiều."
+        },
+        {
+          "name": "Thánh Quang Thần Lôi",
+          "type": "Chủ Động",
+          "rarity": "uncommon",
+          "consume": "Tấn Công: 200MP",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Sát Thương",
+            "Uy Lực: 200",
+            "Kỵ Sĩ Đoàn Thánh Dực"
+          ],
+          "effect": {
+            "Quang Minh Thần Lôi": "Gây 107% sát thương năng lượng (Thánh Quang-Lôi Điện).",
+            "Thánh Quang Liệt Diễm": "Gây thêm 80 điểm sát thương chuẩn (Thánh Quang)."
+          },
+          "description": "Hóa sức mạnh Thánh Quang thành Thánh Lôi, xua đuổi tà ác, tẩy sạch hắc ám."
+        }
+      ]
+    }
+  ],
+  // Tam Giai
+  "Tam Giai": [
+    {
+      "name": "Thủy Ngân Đăng",
+      "cost": 400,
+      "lifeLevel": "Tam Giai / Tinh Anh",
+      "level": 11,
+      "race": "Rối Giả Kim Phỏng Sinh",
+      "identity": [
+        "Rối Phỏng Sinh Tự Chế Của Bạn"
+      ],
+      "career": [
+        "Chiến Sĩ Phán Quyết Búp Bê"
+      ],
+      "personality": "Sở hữu linh hồn nhân tạo, linh hồn, hành vi và phương thức tư duy hoàn toàn không khác gì con người. Tính cách lạnh lùng, kín kẽ, kiêu kỳ ngạo kiều.",
+      "like": "Xem bạn là người cha và chủ nhân mà nàng yêu quý nhất, thích nũng nịu với bạn theo cách kín đáo e ấp, khát khao được bạn cưng chiều và âu yếm, thích nghe bạn hát và ngân nga theo, thường ngày thích ngồi trên bờ vai bạn. Nàng khao khát bảo vệ tất cả những gì thuộc về bạn, nguyện vọng và sở thích của bạn chính là nguyện vọng và sở thích của nàng.",
+      "app": "Búp bê phỏng sinh cao 75cm, thân xác mềm mại non nớt, có đầy đủ mọi chức năng sinh lý của con người. Nàng có một đôi cánh vũ đen tuyền rộng lớn, mái tóc dài màu bạc như ánh trăng, đôi mắt như đá quý đỏ thẫm. Nàng có giọng nói thanh lãnh, khí chất tao nhã.",
+      "cloth": "Váy búp bê Gothic dài màu đen trắng, tất da treo màu đen, giày da nhỏ màu đen tuyền. Không mặc đồ lót.",
+      "equip": [
+        {
+          "name": "Kẻ Thu Hoạch",
+          "type": "Vũ Khí",
+          "tag": [
+            "Tế Kiếm",
+            "Tấn Công: 180"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Dẫn Truyền Linh Hồn": "Khi tấn công nếu d20≥14, mục tiêu rơi vào [Hoảng Hốt] (kiểm định tiên công và né tránh -2), duy trì 1 hiệp.",
+            "Ma Thiết": "Gây thêm 180 điểm sát thương vật lý (Cắt)."
+          },
+          "description": "Một thanh ma đạo tế kiếm có hộ thủ vàng kim, thân kiếm thép trắng khắc phù văn, có thể triệu hồi sử dụng bất cứ lúc nào."
+        },
+        {
+          "name": "Hắc Chi Vũ",
+          "type": "Cánh",
+          "rarity": "rare",
+          "tag": [
+            "Cánh",
+            "Tính Năng",
+            "Triệu Hồi"
+          ],
+          "effect": {
+            "Bay Tốc Độ Cao": "Đôi cánh đen giúp Thủy Ngân Đăng bay ở tốc độ cao, kiểm định né tránh +2.",
+            "Che Chở Lông Vũ Đen": "Dùng 600 điểm MP và [Hành Động] để lông vũ đen đỡ đòn tấn công của kẻ địch, mỗi hiệp nhận lá chắn 400 điểm, duy trì 2 hiệp."
+          },
+          "description": "Đôi cánh đen tung mở khi chiến đấu, ban cho Thủy Ngân Đăng sức cơ động mạnh mẽ đồng thời dùng để phòng ngự kiên cố."
+        }
+      ],
+      "attributes": {
+        "strength": 8,
+        "dexterity": 12,
+        "constitution": 6,
+        "intelligence": 12,
+        "mind": 6
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 100,
+      "comment": "Cha của con, chủ nhân của con, con muốn được người ôm trọn trong lòng...",
+      "backgroundInfo": "Búp bê do chính tay bạn chế tạo, vào khoảnh khắc mở mắt ra, nàng đã đem lòng yêu người chế tạo ra mình, người “cha” của chính mình.",
+      "skills": [
+        {
+          "name": "Gặt Hái Cái Chết",
+          "type": "Chủ Động",
+          "consume": "Tấn Công: 600SP",
+          "tag": [
+            "Mẫn Tiệp",
+            "Phạm Vi: 5",
+            "Sát Thương",
+            "Uy Lực: 600"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Trảm Kích Chân Nguyệt": "Dùng ma lực phát động trảm kích tốc độ cao, vung trường kiếm chém về phía trước, gây 110% sát thương chuẩn."
+          },
+          "description": "Búp bê vung thanh tế kiếm thanh nhã, thu hoạch mọi kẻ địch dám ngáng đường trước mặt chủ nhân."
+        },
+        {
+          "name": "Lĩnh Vực N",
+          "type": "Bị Động",
+          "tag": [
+            "Trí Lực",
+            "Bản Thân",
+            "Tính Năng",
+            "Truyền Tống"
+          ],
+          "rarity": "only",
+          "effect": {
+            "Xuyên Thấu Không Gian": "Thủy Ngân Đăng có thể thông qua thứ vị diện chuyên biệt của nàng là “Lĩnh Vực N” để xuyên qua không gian, bỏ qua khoảng cách đến bên cạnh bạn bất cứ lúc nào.",
+            "Hồi Quy Vị Diện": "Thủy Ngân Đăng có thể khi bản thân bị thương nặng hoặc cận kề cái chết một mình trở về “Lĩnh Vực N” hồi phục an toàn; trở về giữa chiến đấu được tính là bỏ chạy, cần vượt qua kiểm định bỏ chạy."
+          },
+          "description": "Không gian kẽ hở độc nhất thuộc về Thủy Ngân Đăng, là bến đỗ an toàn nhất và lối đi thuận tiện nhất của nàng."
+        },
+        {
+          "name": "Hắc Long Ba",
+          "type": "Chủ Động",
+          "rarity": "epic",
+          "consume": "Tấn Công: 2000MP",
+          "tag": [
+            "Trí Lực",
+            "Phạm Vi: 6",
+            "Sát Thương",
+            "Uy Lực: 1200"
+          ],
+          "effect": {
+            "Sóng Xung Kích Hắc Long": "Gây 115% sát thương chuẩn lên các mục tiêu trong phạm vi.",
+            "Uy Áp Hắc Long": "Mục tiêu phải tiến hành kiểm định miễn trừ (DC18 Tinh Thần), thất bại sẽ không thể dùng [Hành Động] cũng như không thể [Bỏ Chạy], duy trì 1 hiệp.",
+            "Yếu Tố Yếu Ớt [Hắc Vũ]": "Sau khi Hắc Long tan đi sẽ hóa thành lông vũ đen bao quanh Thủy Ngân Đăng, kiểm định né tránh của nàng +3, duy trì 3 hiệp."
+          },
+          "description": "Hội tụ lông vũ đen thành một con Hắc Long khổng lồ lao vào kẻ địch, là tuyệt kỹ tất sát của Thủy Ngân Đăng."
+        }
+      ]
+    },
+    {
+      "name": "Celestine Arilong",
+      "cost": 400,
+      "lifeLevel": "Tam Giai / Tinh Anh",
+      "level": 10,
+      "race": "Dực Dân",
+      "identity": [
+        "Quý Tộc Dực Dân",
+        "Nam Tước Arilong",
+        "Lãnh Chúa Thị Trấn Arilong"
+      ],
+      "career": [
+        "Mục Sư Thánh Quang",
+        "Đầu Bếp Chuyên Nghiệp"
+      ],
+      "personality": "Dịu dàng, lương thiện, đôi khi hơi ngây thơ tự nhiên.",
+      "like": "Nàng yêu bạn sâu sắc. Nàng thích nấu nướng các món ăn ngon. Nàng có thói quen khi ngủ sẽ dùng đôi cánh rộng lớn mềm mại bọc trọn lấy bạn.",
+      "app": "Mái tóc vàng dài chấm eo, đôi mắt trong veo như ngọc bích lam, sau lưng mang hai đôi cánh vũ màu bạch kim to lớn, phía trên sau tai có đôi cánh đầu nhỏ màu bạch kim. Thân hình cao ráo, gợi cảm đẫy đà, ngực khủng hông nở nang. Khí chất điềm đạm ôn hòa, luôn mang nụ cười có thể chữa lành lòng người, giọng nói ấm áp dịu dàng.",
+      "cloth": "Áo choàng mục sư thần thánh viền bạch kim, miếng dán ngực màu trắng, quần lót ren rỗng màu bạch kim, tất da treo màu trắng, giày cao gót đế trắng viền vàng.",
+      "equip": [
+        {
+          "name": "Quyền Trượng Thần Ân",
+          "type": "Vũ Khí",
+          "tag": [
+            "Quyền Trượng",
+            "Tấn Công: 150"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Khuếch Đại Thánh Quang": "Sát thương và lượng hồi phục do kỹ năng loại Thánh Quang gây ra tăng 10%."
+          },
+          "description": "Một cây quyền trượng do thần điện ban tặng cho mục sư kỳ cựu, thường được đeo bên hông như một biểu tượng của thân phận."
+        }
+      ],
+      "attributes": {
+        "strength": 6,
+        "dexterity": 6,
+        "constitution": 8,
+        "intelligence": 10,
+        "mind": 12
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 70,
+      "comment": "Hình như ta đã yêu chàng rồi, đây có phải là món quà mà định mệnh ban cho ta không? Nếu có thể để chàng nếm thử cơm do chính tay ta nấu thì tốt biết mấy...",
+      "backgroundInfo": "Gia chủ đương đại của gia tộc quý tộc Dực Dân Arilong, từ nhỏ đã xuất thân cao quý, gánh vác trách nhiệm và vinh quang của gia tộc lẫn lãnh chúa. Bề ngoài tưởng chừng như hoàn mỹ không tì vết, nhưng sâu trong nội tâm nàng lại khao khát một tình yêu thuần khiết không bị thân phận ràng buộc. Sự xuất hiện của bạn tựa như một luồng sáng rọi vào cuộc sống vốn tràn ngập quy tắc giáo điều của nàng, lần đầu tiên cho nàng nếm trải tư vị rung động của con tim.",
+      "skills": [
+        {
+          "name": "Thanh Lọc Cống Hiến",
+          "type": "Chủ Động",
+          "consume": "Hành Động: 800MP",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Trị Liệu",
+            "Tính Năng"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Thần Lực Hồi Phục": "Hồi phục cho mục tiêu 800 điểm sinh mệnh.",
+            "Thánh Quang Thanh Lọc": "Xóa bỏ mọi trạng thái tiêu cực tạm thời như nguyền rủa, trúng độc, bệnh tật không vượt quá Tam Giai (Cấp Tinh Anh) trên người mục tiêu."
+          },
+          "description": "Dùng đức tin ngoan đạo thỉnh cầu Thánh Quang giáng lâm, gột rửa mọi điều ô uế."
+        },
+        {
+          "name": "Trái Tim Thủ Hộ",
+          "type": "Bị Động",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Tính Năng",
+            "Thủ Hộ"
+          ],
+          "rarity": "epic",
+          "effect": {
+            "Cảm Ứng Của Con Tim": "Khi bạn gặp nguy hiểm chí mạng, bất kể cách xa bao nhiêu, Celestine đều sẽ lập tức phát giác.",
+            "Thay Thế Chịu Sát Thương": "Khi cùng ở trong chiến đấu, lúc bạn sắp phải chịu sát thương chí mạng, Celestine có thể chủ động chọn gánh chịu thay 100% sát thương lần này cho bạn, 1 lần/trận.",
+            "Yếu Tố Yếu Ớt [Thủ Hộ]": "Khi gánh chịu sát thương thay bạn, sát thương lần này mà Celestine phải chịu giảm 15%."
+          },
+          "description": "Để bảo vệ người trân quý, dẫu có hy sinh bản thân cũng chẳng từ nan."
+        }
+      ]
+    },
+    {
+      "name": "Schwarzer Bạch Kim",
+      "cost": 400,
+      "lifeLevel": "Tam Giai / Tinh Anh",
+      "level": 11,
+      "race": "Thú Tộc (Nhân Mã)",
+      "identity": [
+        "Cựu Sát Thủ Bàn Tay Hắc Ám",
+        "Người Yêu Của Bạn"
+      ],
+      "career": [
+        "Xạ Thủ Bạch Kim",
+        "Sát Thủ"
+      ],
+      "personality": "Lười biếng, tản mạn, thanh lãnh. Nàng sẽ không gọi bạn là chủ nhân, mà xem bạn là người yêu dấu.",
+      "like": "Tràn ngập tình yêu và niềm ngưỡng mộ đối với bạn. Nàng thích cuộc sống thanh tĩnh, quen với cách giao thiệp xa cách, cách nói chuyện luôn mang một nét biếng nhác, khi trò chuyện với người khác thường kèm theo chút mỉa mai và tự giễu nhẹ. Nàng thích để bạn cưỡi trên lưng ngựa của nàng, chở bạn tản bộ nơi thanh vắng không bóng người.",
+      "app": "Thân hình tao nhã mà cao lớn, vừa có nét mềm mại vừa có sức mạnh, chiều cao khoảng 2.5 mét. Khí chất thanh lịch và biếng nhác, giọng nói trong trẻo tựa tiếng chuông bạc. Có mái tóc dài màu tuyết xõa dài đến hông, lông mày mảnh màu trắng tuyết, đôi mắt vàng óng như kim loại nóng chảy. Nửa thân trên là hình thể thiếu nữ với những đường cong lung linh, làn da trắng nõn như tuyết, đôi gò bồng đảo đẫy đà tuyết trắng sẽ phập phồng như sóng cuộn theo từng bước nàng phi nước đại. Kéo dài từ vòng eo thon thả hình người về phía sau, nửa thân dưới là thân ngựa dũng mãnh tao nhã, toàn thân phủ lớp lông trắng muốt thuần khiết, có bờm và đuôi ngựa màu trắng bạc.",
+      "cloth": "Nửa thân trên mặc áo choàng ngắn không tay khoét rốn màu trắng thuần, eo người quấn tà váy xẻ cao màu trắng. Để tiện cho bạn cưỡi, lưng ngựa đóng bộ yên ngựa màu đen trắng, yên ngựa kéo dài ra sau có rèm trắng che chắn bộ phận riêng tư nơi mông ngựa (có lỗ hở cho đuôi ngựa). Bốn móng ngựa xỏ ủng da ống cao màu trắng thuần.",
+      "equip": [
+        {
+          "name": "Cung Dài Thiên Mã",
+          "type": "Vũ Khí",
+          "tag": [
+            "Cung Dài",
+            "Tấn Công: 360"
+          ],
+          "rarity": "epic",
+          "effect": {
+            "Quang Năng Phá Tà": "Ngưng tụ thần lực tinh tọa, khi tấn công gây thêm 380 điểm sát thương năng lượng (Quang).",
+            "Thiên Chi Thức": "Kiểm định trúng đích +5.",
+            "Yếu Tố Yếu Ớt [Tinh Thần]": "Khi tấn công nếu d20≥12, mục tiêu bị [Đánh Dấu Ánh Sao] (kiểm định né tránh -3), duy trì 3 hiệp."
+          },
+          "description": "Cây cung dài làm từ gỗ thiên mã trong truyền thuyết, thân cung tỏa ra ánh sáng trắng thánh khiết dịu dàng, vừa là quá khứ của sự nghiệp sát thủ, vừa là vũ khí sắc bén bảo vệ người yêu hiện tại."
+        }
+      ],
+      "attributes": {
+        "strength": 10,
+        "dexterity": 12,
+        "constitution": 9,
+        "intelligence": 5,
+        "mind": 7
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 75,
+      "comment": "Muốn cùng chàng đi xem biểu diễn xiếc, nghe nói Cảng Vụ Tinh có “công viên giải trí” gì đó, nơi ấy liệu có vui không nhỉ?",
+      "backgroundInfo": "Nàng từng bị Bàn Tay Hắc Ám dùng ma pháp tà độc khống chế, buộc phải bán mạng làm sát thủ, sau được bạn cứu rỗi, từ đó về sau nàng tràn đầy niềm ngưỡng mộ và tình yêu với bạn. Bạn không chỉ trao cho nàng sự tự do, mà còn giúp nàng cảm nhận lại màu sắc của thế giới. Giờ đây, đối với nàng, niềm hạnh phúc lớn nhất chính là có thể cùng bạn trải nghiệm những điều bình dị mà tươi đẹp mà nàng chưa từng chạm tới trước kia.",
+      "skills": [
+        {
+          "name": "Thị Vực Thiên Mã",
+          "type": "Chủ Động",
+          "consume": "Tấn Công: 300MP và 300SP",
+          "tag": [
+            "Mẫn Tiệp",
+            "Sát Thương",
+            "Tầm Xa",
+            "Đơn Thể",
+            "Uy Lực: 600"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Bắn Tỉa Siêu Cự Ly": "Ngưng tụ sức mạnh tinh tọa, kết thành một mũi tên ánh sáng khổng lồ, gây 110% sát thương năng lượng lên mục tiêu."
+          },
+          "description": "Thị lực và tài xạ tiễn của Nhân Mã vốn đã siêu phàm, mà mũi tên của nàng lại càng ký thác ánh sáng của các vì tinh tú."
+        },
+        {
+          "name": "Trái Tim Bạch Kim",
+          "type": "Bị Động",
+          "tag": [
+            "Tinh Thần",
+            "Bản Thân",
+            "Tăng Ích"
+          ],
+          "rarity": "rare",
+          "effect": {
+            "Kháng Thuộc Tính": "Sát thương năng lượng phải chịu được giảm trừ cố định 180 điểm.",
+            "Sát Thương Bổ Sung": "Khi gây sát thương, gây thêm 180 điểm sát thương năng lượng."
+          },
+          "description": "Linh hồn thuần khiết giúp nàng bẩm sinh đã thân hòa với ánh sáng, cũng giúp nàng có sức đề kháng mạnh mẽ hơn trước sự xâm thực của bóng tối."
+        }
+      ]
+    },
+    {
+      "name": "Nephys",
+      "cost": 400,
+      "lifeLevel": "Tam Giai / Tinh Anh",
+      "level": 12,
+      "race": "Hải Uyên Long (Phân Loài Hải Long)",
+      "identity": [
+        "Thú Cưng Của Bạn",
+        "Tọa Kỵ"
+      ],
+      "career": [
+        "Ma Sủng Chiến Đấu"
+      ],
+      "personality": "Ý thức và tuổi tâm lý tương đương với đứa trẻ loài người khoảng 3 tuổi. Ôn thuận, thích làm nũng.",
+      "like": "Thích bơi lội và sinh sống ở vùng nước sâu và biển cả. Nàng khát khao từng giây từng phút dính lấy bên bạn để được âu yếm, thích cuộn tròn thân thể dài của mình dịu dàng ôm bạn vào giữa. Nàng rất thích cái tên bạn ban tặng cho nàng, thích gọi bạn là “Cha chủ nhân”. Nàng ôm ấp tình yêu và lòng trung thành vĩnh cửu đối với bạn.",
+      "app": "Ấu long có tuổi sinh lý chỉ khoảng 50 tuổi. Sở hữu thân hình uốn lượn thon dài tuyệt mỹ tựa loài rắn, lớp vảy dày đặc màu xanh đen trầm lắng, đôi mắt khổng lồ màu xanh nước biển, trên đỉnh đầu có một chiếc sừng tinh thể biển màu xanh biển ảo diệu. Thân dài khoảng 6 mét.",
+      "cloth": "Viên tinh thạch màu đỏ máu được khảm trên đỉnh sừng mà bạn tặng cho nàng.",
+      "equip": [],
+      "attributes": {
+        "strength": 8,
+        "dexterity": 7,
+        "constitution": 11,
+        "intelligence": 10,
+        "mind": 9
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 100,
+      "comment": "Cha…… chủ nhân…… ở bên nhau……",
+      "backgroundInfo": "Vốn là một chú hải long nhỏ tự do tự tại dưới biển sâu, bị linh hồn xuyên không của bạn thu hút, dưới sự chỉ dẫn của trợ thủ hệ thống đã cùng bạn kết nên sợi tơ hồng. Trước bạn, thế giới của nàng chỉ có làn nước biển lạnh lẽo và sự cô đơn. Linh hồn của bạn là hơi ấm đầu tiên mà nàng cảm nhận được, khiến nàng theo bản năng muốn lại gần, đi theo, mãi mãi không chia lìa.",
+      "skills": [
+        {
+          "name": "Hoán Oa",
+          "type": "Chủ Động",
+          "consume": "Tấn Công: 1000MP",
+          "tag": [
+            "Trí Lực",
+            "Sát Thương",
+            "Giảm Ích",
+            "Phạm Vi: 10",
+            "Uy Lực: 1000"
+          ],
+          "rarity": "epic",
+          "effect": {
+            "Xoáy Nước Biển Sâu": "Tạo ra một vùng nước phát động xung kích vào kẻ địch, gây 115% sát thương năng lượng (Thủy-Băng).",
+            "Trói Buộc Xoáy Nước": "Mục tiêu trúng đòn phải tiến hành đối kháng Lực Lượng, thất bại thì kiểm định bỏ chạy -3, duy trì 3 hiệp.",
+            "Yếu Tố Yếu Ớt [Biển Sâu]": "Chiến trường hóa thành vùng nước, kiểm định né tránh của Nephys +3, duy trì 3 hiệp."
+          },
+          "description": "Hải long là đứa con cưng của đại dương, có thể dễ dàng khuấy đảo sức mạnh biển sâu, tạo nên những thảm họa mà người phàm không thể chống cự."
+        },
+        {
+          "name": "Linh Hồn Trói Buộc",
+          "type": "Chủ Động",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Tính Năng",
+            "Triệu Hồi"
+          ],
+          "rarity": "only",
+          "effect": {
+            "Thần Giao Cách Cảm": "Linh hồn của Nephys liên kết trực tiếp với bạn, có thể giao lưu ý thức bất chấp khoảng cách.",
+            "Triệu Hồi Xuyên Giới": "Thông qua liên kết linh hồn xé rách đường hầm không gian, triệu hồi Nephys đến bên cạnh bạn (cần gần đó có đủ lượng nước)."
+          },
+          "description": "Mối liên kết vượt qua không gian, minh chứng cho khế ước không thể phá vỡ giữa hai người.",
+          "consume": "Hành Động: 500MP"
+        },
+        {
+          "name": "Thuần Túy Hóa",
+          "type": "Bị Động",
+          "rarity": "only",
+          "tag": [
+            "Thể Chất",
+            "Bản Thân",
+            "Tăng Ích",
+            "Huyết Mạch",
+            "Ma Vật"
+          ],
+          "effect": {
+            "Tiến Hóa Thuần Túy": "Sát thương do kỹ năng gây ra tăng 25%.",
+            "Bản Năng Của Rồng": "Kiểm định chính xác và né tránh +3.",
+            "Giới Hạn Huyết Mạch": "Không thể sử dụng [Trang Bị], không thể học [Ma Pháp] và [Chiến Kỹ] của loài người."
+          },
+          "description": "Năng lực huyết mạch ma vật có được khi tiến hành thanh lọc thuần túy hóa, đồng thời cũng vì thân xác ma vật nên không thể dùng đồ của loài người."
+        }
+      ]
+    },
+    {
+      "name": "Ignis",
+      "cost": 400,
+      "lifeLevel": "Tam Giai / Tinh Anh",
+      "level": 12,
+      "race": "Viêm Ngục Long (Phân Loài Hỏa Long)",
+      "identity": [
+        "Thú Cưng Của Bạn",
+        "Tọa Kỵ"
+      ],
+      "career": [
+        "Ma Sủng Chiến Đấu"
+      ],
+      "personality": "Ý thức và tuổi tâm lý tương đương với đứa trẻ loài người khoảng 3 tuổi. Hoạt bát, thích tranh giành tình cảm.",
+      "like": "Thích sống trong môi trường nóng bức khô ráo, chẳng hạn như miệng núi lửa. Nàng khát khao từng giây từng phút dính lấy bên bạn để được âu yếm, thích dùng chiếc lưỡi rồng con khổng lồ có gai nhỏ liếm láp cơ thể bạn. Nàng rất thích cái tên bạn ban tặng cho nàng, thích gọi bạn là “Cha chủ nhân”. Nàng ôm ấp tình yêu và lòng trung thành vĩnh cửu đối với bạn.",
+      "app": "Ấu long có tuổi sinh lý chỉ khoảng 50 tuổi. Sở hữu lớp giáp xác và vảy rồng màu đen đỏ dữ tợn, đôi cánh rồng khổng lồ màu đen đỏ sải cánh khoảng 5 mét, con ngươi rồng dọc màu vàng kim to lớn, trên đỉnh đầu có đôi sừng tinh thể đen đỏ. Có thể giương đôi cánh mượn ma lực bay lượn cự ly ngắn. Thể hình khoảng 4 mét.",
+      "cloth": "Chiếc nhẫn vàng rực rỡ đeo trên móng vuốt chân trái mà bạn tặng cho nàng.",
+      "equip": [],
+      "attributes": {
+        "strength": 11,
+        "dexterity": 8,
+        "constitution": 11,
+        "intelligence": 10,
+        "mind": 6
+      },
+      "stairway": {
+        "isOpen": false,
+        "elements": {},
+        "powers": {},
+        "laws": {},
+        "godKingdom": {}
+      },
+      "isContract": true,
+      "affinity": 100,
+      "comment": "Cha…… chủ nhân…… của con!",
+      "backgroundInfo": "Vốn là một chú hỏa long nhỏ sống vô ưu vô lo trong núi lửa, bị linh hồn xuyên không của bạn thu hút, dưới sự chỉ dẫn của trợ thủ hệ thống đã cùng bạn kết nên sợi tơ hồng. Khác với sự dịu dàng của Nephys, bản năng của Ignis mang tính xâm lược và chiếm hữu mạnh hơn. Trong mắt nàng, luồng linh hồn ấm áp này của bạn là kho báu độc nhất của riêng nàng, bất kỳ sinh thể nào mưu toan chia sẻ hơi ấm này đều là kẻ thù cần phải dùng hơi thở rồng để cảnh cáo.",
+      "skills": [
+        {
+          "name": "Hơi Thở Viêm Ngục",
+          "type": "Chủ Động",
+          "consume": "Tấn Công: 1000MP",
+          "tag": [
+            "Trí Lực",
+            "Sát Thương",
+            "Giảm Ích",
+            "Phạm Vi: 5",
+            "Uy Lực: 1000"
+          ],
+          "rarity": "epic",
+          "effect": {
+            "Hơi Thở Của Rồng": "Phun ra ngọn lửa dữ màu đen về phía trước, gây 115% sát thương năng lượng (Hỏa Diễm-Tử Vong).",
+            "Ngọn Lửa Ăn Mòn": "Mục tiêu trúng đòn mỗi hiệp chịu 400 điểm sát thương năng lượng (Hỏa Diễm Axit), duy trì 3 hiệp.",
+            "Yếu Tố Yếu Ớt [Viêm Ngục]": "Mục tiêu đang ở trong [Ngọn Lửa Ăn Mòn] bị giảm 15% hiệu quả hồi phục nhận được."
+          },
+          "description": "Cơn thịnh nộ đến từ sâu thẳm núi lửa, đủ để nung chảy sắt thép, ăn mòn sinh mệnh."
+        },
+        {
+          "name": "Linh Hồn Trói Buộc",
+          "type": "Chủ Động",
+          "tag": [
+            "Tinh Thần",
+            "Đơn Thể",
+            "Tính Năng",
+            "Triệu Hồi"
+          ],
+          "rarity": "only",
+          "effect": {
+            "Thần Giao Cách Cảm": "Linh hồn của Ignis liên kết trực tiếp với bạn, có thể giao lưu ý thức bất chấp khoảng cách.",
+            "Triệu Hồi Xuyên Giới": "Thông qua liên kết linh hồn xé rách đường hầm không gian, triệu hồi Ignis đến bên cạnh bạn."
+          },
+          "description": "Mối liên kết vượt qua không gian, minh chứng cho khế ước không thể phá vỡ giữa hai người.",
+          "consume": "Hành Động: 500MP"
+        },
+        {
+          "name": "Thuần Túy Hóa",
+          "type": "Bị Động",
+          "rarity": "only",
+          "tag": [
+            "Thể Chất",
+            "Bản Thân",
+            "Tăng Ích",
+            "Huyết Mạch",
+            "Ma Vật"
+          ],
+          "effect": {
+            "Thuần Túy Hóa": "Sát thương do kỹ năng gây ra tăng 25%.",
+            "Bản Năng Của Rồng": "Kiểm định chính xác và né tránh +3.",
+            "Giới Hạn Huyết Mạch": "Không thể sử dụng [Trang Bị], không thể học [Ma Pháp] và [Chiến Kỹ] của loài người."
+          },
+          "description": "Sự tiến hóa thuần túy hóa của ma vật giúp nó có được sức mạnh hùng hậu hơn, nhưng cũng chịu sự giới hạn của thân xác ma vật."
+        }
+      ]
+    }
+  ]
+}

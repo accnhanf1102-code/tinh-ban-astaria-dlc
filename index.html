@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tinh Bàn Astaria v1.1.2 — Kho DLC Trực Tuyến</title>
+  <title>Thiên Chương Định Mệnh V4.3.4 &amp; Tinh Bàn Astaria v1.1.3 — Kho Trực Tuyến</title>
   <style>
     :root {
       --bg-deep: #070b18;
@@ -32,7 +32,7 @@
     }
     .panel {
       width: 100%;
-      max-width: 760px;
+      max-width: 780px;
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 18px;
@@ -61,8 +61,8 @@
     }
     h1 {
       margin: 18px 0 8px;
-      font-size: clamp(26px, 4vw, 34px);
-      line-height: 1.2;
+      font-size: clamp(24px, 4vw, 32px);
+      line-height: 1.25;
       color: #ffffff;
     }
     .subtitle {
@@ -73,7 +73,7 @@
     }
     .stats {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
       gap: 14px;
       margin-bottom: 24px;
     }
@@ -91,7 +91,7 @@
       margin-bottom: 6px;
     }
     .stat .value {
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 700;
       color: var(--gold);
     }
@@ -144,15 +144,20 @@
 <body>
   <main class="panel">
     <div class="badge"><span class="dot"></span>Trạng thái hoạt động · CDN Trực tuyến</div>
-    <h1>Tinh Bàn Astaria v1.1.2</h1>
+    <h1>Thiên Chương Định Mệnh V4.3.4 &amp; Tinh Bàn Astaria v1.1.3</h1>
     <p class="subtitle">
-      Kho tài nguyên DLC Việt hóa trực tuyến dành cho Thiên Chương Định Mệnh V4.3.4.
+      Kho tài nguyên Việt hóa trực tuyến hợp nhất cho <strong>Thiên Chương Định Mệnh V4.3.4</strong>,
+      phục vụ cả <strong>Lõi Card (1.2.2, 1.2.5, 0.3.7, 2.3.1)</strong> và trình quản lý <strong>Tinh Bàn Astaria v1.1.3 + 99 gói DLC</strong>.
       Hỗ trợ tải nhanh qua Cloudflare Pages và bản dự phòng GitHub Pages với CORS mở cho SillyTavern.
     </p>
     <section class="stats" aria-label="Thống kê kho tài nguyên">
       <div class="stat">
-        <div class="label">Phiên bản Trình quản lý</div>
-        <div class="value">v1.1.2</div>
+        <div class="label">Lõi Việt hóa Card</div>
+        <div class="value">133 tệp (4 mô-đun)</div>
+      </div>
+      <div class="stat">
+        <div class="label">Trình quản lý DLC</div>
+        <div class="value">v1.1.3</div>
       </div>
       <div class="stat">
         <div class="label">Gói DLC hoạt động</div>
@@ -160,7 +165,7 @@
       </div>
       <div class="stat">
         <div class="label">Ảnh bìa tối ưu</div>
-        <div class="value">39 ảnh bìa WebP</div>
+        <div class="value">39 ảnh WebP</div>
       </div>
     </section>
     <section class="links" aria-label="Liên kết máy chủ">
@@ -174,10 +179,10 @@
       </a>
     </section>
     <p class="note">
-      Điểm kiểm tra: <code>assets/cong_nghe_den/registry.json</code> ·
+      Mô-đun lõi Card: <code>assets/1.2.2/</code> · <code>assets/1.2.5/</code> · <code>assets/0.3.7/</code> · <code>assets/2.3.1/</code>.<br />
+      Điểm kiểm tra DLC: <code>assets/cong_nghe_den/registry.json</code> ·
       <code>assets/cong_nghe_den/catalog-guides.json</code> ·
-      <code>manifest-online.json</code>.<br />
-      Kho này chỉ phục vụ trình quản lý Tinh Bàn Astaria và các gói DLC mở rộng, không chứa mã nguồn hoặc tài nguyên lõi của Card gốc.
+      <code>manifest-online.json</code>.
     </p>
   </main>
 </body>

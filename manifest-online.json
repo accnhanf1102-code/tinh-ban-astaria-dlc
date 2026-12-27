@@ -1,24 +1,563 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:39:01.536Z",
-  "version": "1.1.2",
+  "generatedAt": "2026-12-27T06:08:42.711Z",
+  "version": "1.1.3",
+  "coreAssetVersions": [
+    "1.2.2",
+    "1.2.5",
+    "0.3.7",
+    "2.3.1"
+  ],
+  "coreFileCount": 133,
   "packCount": 99,
   "coverCount": 39,
   "summary": {
-    "fileCount": 379,
-    "totalBytes": 58337190,
-    "totalMB": 55.63,
+    "fileCount": 512,
+    "totalBytes": 86573512,
+    "totalMB": 82.56,
     "maxFile": "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js",
     "maxBytes": 4712714
   },
   "files": {
     "_headers": {
-      "bytes": 613,
-      "sha256": "e6c7a3c320ba9758a47ca174783dc7cd532333568bc81a80a43fd4c3d0f0116d"
+      "bytes": 961,
+      "sha256": "b231641723a09c01ca85a8dfb645f7bd3ddc629dc58a0d18be3ca534badf704e"
     },
     ".nojekyll": {
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "assets/0.3.7/char_info_manager/index.js": {
+      "bytes": 1248784,
+      "sha256": "f1d4e4579ba545d7aa862828ec5f8d9eabf13360082e56ca0ee2fe63f6f61073"
+    },
+    "assets/1.2.2/auto-regex/index.js": {
+      "bytes": 30594,
+      "sha256": "4b8ae5d34755ec40ab4997b4e6c93e9dd0f0feb8504423882d86b785f27b7648"
+    },
+    "assets/1.2.2/auto-regex/regex.json": {
+      "bytes": 828312,
+      "sha256": "b9eb443536eadb7826e5ffcacd5f6df8debf86cf953f4e975bb80fa87d3fc5ec"
+    },
+    "assets/1.2.2/auto-regex/runtimes/amiya.js": {
+      "bytes": 91978,
+      "sha256": "d2d86db73a8f53391aba786c63a5bf2147b4bdc840f527f6c1e2ad10e937d088"
+    },
+    "assets/1.2.2/auto-regex/runtimes/lilith.js": {
+      "bytes": 253606,
+      "sha256": "5b9eb37a00d94a8f6f22b20930223f291534e8a78ba7fe4e3470c7d9d0e825c2"
+    },
+    "assets/1.2.2/auto-regex/runtimes/quixote.js": {
+      "bytes": 146478,
+      "sha256": "2c059e10b53a4b604d2b41d5777f7ff842d1ae9c43a393c532589755433f7537"
+    },
+    "assets/1.2.2/auto-regex/runtimes/tsukumo.js": {
+      "bytes": 1090568,
+      "sha256": "3caf5bf3c996153e0fd18d234fa822cbe4528e068666b4c6284f9197d9633f7c"
+    },
+    "assets/1.2.2/automation/index.js": {
+      "bytes": 43928,
+      "sha256": "2ee3ee5bc9717d25425c50d0e1a1e6ba48395a85c177422cdf7c9754aa601bcc"
+    },
+    "assets/1.2.2/char_info_manager/index.js": {
+      "bytes": 1246863,
+      "sha256": "7c7e1281a65d6f7b7f42dd041e247ed048d4fa86bd2997fc13b94982fa250aa6"
+    },
+    "assets/1.2.2/frontend/assets/data/agreement.json": {
+      "bytes": 5561,
+      "sha256": "eed2648ab0b57bbf25c98ac5721d98cfadca0a44d6805c75a64aece107725358"
+    },
+    "assets/1.2.2/frontend/assets/data/assets.json": {
+      "bytes": 147931,
+      "sha256": "d0847f16eef88062fac9a3f1699b52d92ebf6f343cef1dc409380128c8eee584"
+    },
+    "assets/1.2.2/frontend/assets/data/avatar-presets.json": {
+      "bytes": 2019,
+      "sha256": "c1d49017b2b0c83a1656a30d3bb097dfe8ec9e40a069f5626f8e979de3f12993"
+    },
+    "assets/1.2.2/frontend/assets/data/backgrounds.json": {
+      "bytes": 59151,
+      "sha256": "71bef5acbd282f788e78b8b62caeb56f3843febe932923923a173fa007e32991"
+    },
+    "assets/1.2.2/frontend/assets/data/baseInfo.json": {
+      "bytes": 21468,
+      "sha256": "17c34635ef744f8cd6564a92459fcc70995e9337877306c8e311fc76bfa5940e"
+    },
+    "assets/1.2.2/frontend/assets/data/coreClassification.json": {
+      "bytes": 31256,
+      "sha256": "85d9915938c7c3c481987dd9b85ceae8da28708757fe84342fb638098182a0f9"
+    },
+    "assets/1.2.2/frontend/assets/data/equipments.json": {
+      "bytes": 188817,
+      "sha256": "0ca02da574b25dba282ab214c27142d811578c06de65c165051fbce6444f55f8"
+    },
+    "assets/1.2.2/frontend/assets/data/items.json": {
+      "bytes": 131130,
+      "sha256": "00e5f92015f2ca74162531a51c49f493015438b52dc57ed58adc6df86e5b0b3c"
+    },
+    "assets/1.2.2/frontend/assets/data/partners.json": {
+      "bytes": 66974,
+      "sha256": "320f58c0dbc4bf5ff29e17fb216708e40919d053cc6b85b6ee7a74ee93b4ab73"
+    },
+    "assets/1.2.2/frontend/assets/data/predefined-avatars.json": {
+      "bytes": 409,
+      "sha256": "c4c8f83ec6434cc16baa6b8b4ac81ae72b45e4409c08f8baae9a084ccd432d4d"
+    },
+    "assets/1.2.2/frontend/assets/data/predefined-partner-gallery.json": {
+      "bytes": 565,
+      "sha256": "15c5d34d221c42131b6aea7ec2b4469fd425cea91f6a7e17c792489bb22b04a2"
+    },
+    "assets/1.2.2/frontend/assets/data/skills.json": {
+      "bytes": 335916,
+      "sha256": "42f3804462ace930571c994267b6deec8bc69d0e8e4a5d8bd23c495bb43af32e"
+    },
+    "assets/1.2.2/frontend/assets/data/SPECIAL_RECOMMEND_CORES.json": {
+      "bytes": 2239,
+      "sha256": "210027654869e474a308e993f9161237ad0700fec1ecf77ae39f7f50e240e8ef"
+    },
+    "assets/1.2.2/frontend/custom_start/index.html": {
+      "bytes": 473750,
+      "sha256": "8aef382b936396246a6fe2099778fe8df3e6f21613775e828e8355e15045f09e"
+    },
+    "assets/1.2.2/frontend/custom_start/main.css.map": {
+      "bytes": 200208,
+      "sha256": "1e5410b14d84c24f7c09dabc38ecab51b0494583dc5ea233ba7fb0803a261253"
+    },
+    "assets/1.2.2/frontend/data_schema/index.js": {
+      "bytes": 8761,
+      "sha256": "1043c78e0a861b3c9d0986973104dd136d3b171c70f00c28c2537e0bae11f04e"
+    },
+    "assets/1.2.2/frontend/home/index.html": {
+      "bytes": 99801,
+      "sha256": "edb8d0eb356b220fcadc5087e2b54fd23a04564ded49bb372cc7bc3aeb3045fa"
+    },
+    "assets/1.2.2/frontend/home/main.css.map": {
+      "bytes": 116242,
+      "sha256": "470000469482c39eab8320e78ddc1db10a2fef69dee9bee0b29842ac46ec54c2"
+    },
+    "assets/1.2.2/frontend/images/avatar.png": {
+      "bytes": 653177,
+      "sha256": "5fb9e3273ad3a3ac9b8f74e4712449c1189223e4477d4fec99e6e8e9613dc5f4"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_01.webp": {
+      "bytes": 155392,
+      "sha256": "b7ff50c958e8fb2d7230c3e9cfe9d5d28f665acde6bef041059cd08d3df6ef21"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_02.webp": {
+      "bytes": 188340,
+      "sha256": "02ce0f5918b3805c27735abc6f5659297800c8d3dc0df41540ac414ac483cba8"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_03.webp": {
+      "bytes": 168160,
+      "sha256": "eeaa83f6523073c88ce6d048f213a201edb4d1915c7590dcf7aaa0e652a434c8"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_04.webp": {
+      "bytes": 161832,
+      "sha256": "b35654512b48b2c131c0f2aa26cf4d7558d36dfcfde76bd6d79a0334173a9583"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_05.webp": {
+      "bytes": 178140,
+      "sha256": "63d912c7d4ba06d9968c24d983e8ee968f2388bc7046ce510d0cb59dda1b90e7"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_06.webp": {
+      "bytes": 177808,
+      "sha256": "6f634e1b2a548a2062afc9a5a69b45a71eb0c1abff5a3870ff30f074d4132555"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_07.webp": {
+      "bytes": 189342,
+      "sha256": "cca64904230d21a0ea60400db938f2f1e674f302d629afd7641e32dedd730231"
+    },
+    "assets/1.2.2/frontend/images/avatars/像素风_08.webp": {
+      "bytes": 168784,
+      "sha256": "dcd6d7299c336c8351d8a96232813ea4b8eb19d3499f9c0ca7818aad271c6492"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_01.webp": {
+      "bytes": 90168,
+      "sha256": "4d9098ecbc9378a926ce08cf38b4aaa393df2f1fadb5b9e5b5143b95a3456f20"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_02.webp": {
+      "bytes": 95654,
+      "sha256": "d104a4a007c29fc4a5bfbd348fdfcbf5c520be59e6574e05a50d319574140f13"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_03.webp": {
+      "bytes": 97428,
+      "sha256": "9c80ff903a7bb29b81bd3bfe14da22cd625a2623cf32ac78f6cbcff072de2618"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_04.webp": {
+      "bytes": 90714,
+      "sha256": "f1380250f330ec2800e263bc731eee1f90fda7adee31b7e679f59f31f8e3b89f"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_05.webp": {
+      "bytes": 93866,
+      "sha256": "f2c922694377eaaef238a520e1fc93d045d85e96bdc555fa0a495e2538099469"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_06.webp": {
+      "bytes": 95274,
+      "sha256": "bd73e129ed40c2061c066847d4751320e207907152a2a26e8574d947be268aac"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_07.webp": {
+      "bytes": 102166,
+      "sha256": "72612629130479dc30115c35db7c21d0f03f70cfd0bf6fa735cbf64c53200fb6"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_08.webp": {
+      "bytes": 75474,
+      "sha256": "3a58197be312543768e67d2da9bd930e52f91d31afdf33ed632845d3afe7244f"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_09.webp": {
+      "bytes": 85856,
+      "sha256": "0abe8b3ece9a47446fb23a835696ec7faefc7c4bba939fcf17f318062126b128"
+    },
+    "assets/1.2.2/frontend/images/avatars/扁平_10.webp": {
+      "bytes": 89968,
+      "sha256": "e8fad1f01fb0e2e64ed4adc1be36663bdc5ad523ba91f9d3412744725d8d7a9b"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_01.webp": {
+      "bytes": 162216,
+      "sha256": "912124f252d8d6a8877c87bc44db265a854764ae892ba42fe1f6657fe2bbe88a"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_02.webp": {
+      "bytes": 174990,
+      "sha256": "c2435ca0e834dafa3dc9a3acf3c6b9058bd76823a7d99a4583643defd6744c25"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_03.webp": {
+      "bytes": 155290,
+      "sha256": "42c26db2b36031fa03943b3cdbd10f0058155044cb2166d35d45223971d6a7f3"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_04.webp": {
+      "bytes": 165796,
+      "sha256": "b960f55c97280eb291bbb31ac4b2eb214b50533dbaa7b53182f8e613d73989bb"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_05.webp": {
+      "bytes": 170350,
+      "sha256": "57aade22f7c72649fd593ddb1f4ccb8a6a6823a30010379754d8a10e8c37aa0e"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_06.webp": {
+      "bytes": 171526,
+      "sha256": "468280369deefe471da0fd184affdd594b5cc4887f34474bc65b2487fa794562"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_07.webp": {
+      "bytes": 175100,
+      "sha256": "4b2b3b79dfce572276f2607f087a39fdfd24113ab692a9efcf8bc152c700d54a"
+    },
+    "assets/1.2.2/frontend/images/avatars/插画_08.webp": {
+      "bytes": 160944,
+      "sha256": "3e10c49518228cc2f2b7c95a25a7f3736d19c29351d38b2da4fdf16b5d047f9b"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_01.webp": {
+      "bytes": 143300,
+      "sha256": "b453dd26ab5bd81465783a7638911ed300391ce132b599dfc3a1e5e70b62a62a"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_02.webp": {
+      "bytes": 138264,
+      "sha256": "2b9125c7e8ee54e8e8f862f0ad49af334dac057f8be0dc0eb63d1669dc604dd8"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_03.webp": {
+      "bytes": 140594,
+      "sha256": "4c9c39e6fd3c83333e233c7be1e67b81ab0d4a5753165392c307bcfd402d9b90"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_04.webp": {
+      "bytes": 143304,
+      "sha256": "ff465d037859316335d924f8a892f568f0f17a565e2b5bcf825381f1dd5394c3"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_05.webp": {
+      "bytes": 141270,
+      "sha256": "1f2cddc92f602d2ec8e989b7f06a557ffd074d05e7bafd60b8d8faf94c2b5172"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_06.webp": {
+      "bytes": 139440,
+      "sha256": "ac103487db182c92c4ecd47dcdbe78d719e910e6cf76d6d05be287d9f3fffa09"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_07.webp": {
+      "bytes": 145014,
+      "sha256": "7fa599dd9aa9d3cc5c106d7d36f70968be0783f438a03acd1a0ea457b17d0fb0"
+    },
+    "assets/1.2.2/frontend/images/avatars/赛璐璐_08.webp": {
+      "bytes": 135954,
+      "sha256": "d46875fc15e9ca4741da6494ca60888baaa3bb209889a06cba9fcf0579a259d9"
+    },
+    "assets/1.2.2/frontend/status/index.html": {
+      "bytes": 599297,
+      "sha256": "f25b88b7a1ae412f6d960ef1684dadf52d5701495b2f824387500b3719d5d57b"
+    },
+    "assets/1.2.2/frontend/status/index.js.LICENSE.txt": {
+      "bytes": 1254,
+      "sha256": "8c36271a1559d5e0ff3a51ddd76551604e3d50d69ebac715e3f3f35f899e9bc8"
+    },
+    "assets/1.2.2/frontend/status/main.css.map": {
+      "bytes": 221917,
+      "sha256": "d24ed47f339a8d92adca65570b70db3af4ffc8de1475d90a955c6898a97fcd5b"
+    },
+    "assets/1.2.2/geography/load_compact.js": {
+      "bytes": 126686,
+      "sha256": "83109f96749bf5bc1f440ade2fc2e4d315543ece70614171844193281c39f481"
+    },
+    "assets/1.2.5/auto-regex/index.js": {
+      "bytes": 30594,
+      "sha256": "4b8ae5d34755ec40ab4997b4e6c93e9dd0f0feb8504423882d86b785f27b7648"
+    },
+    "assets/1.2.5/auto-regex/regex.json": {
+      "bytes": 828312,
+      "sha256": "b9eb443536eadb7826e5ffcacd5f6df8debf86cf953f4e975bb80fa87d3fc5ec"
+    },
+    "assets/1.2.5/auto-regex/runtimes/amiya.js": {
+      "bytes": 91978,
+      "sha256": "d2d86db73a8f53391aba786c63a5bf2147b4bdc840f527f6c1e2ad10e937d088"
+    },
+    "assets/1.2.5/auto-regex/runtimes/lilith.js": {
+      "bytes": 253606,
+      "sha256": "5b9eb37a00d94a8f6f22b20930223f291534e8a78ba7fe4e3470c7d9d0e825c2"
+    },
+    "assets/1.2.5/auto-regex/runtimes/quixote.js": {
+      "bytes": 146478,
+      "sha256": "2c059e10b53a4b604d2b41d5777f7ff842d1ae9c43a393c532589755433f7537"
+    },
+    "assets/1.2.5/auto-regex/runtimes/tsukumo.js": {
+      "bytes": 1090568,
+      "sha256": "3caf5bf3c996153e0fd18d234fa822cbe4528e068666b4c6284f9197d9633f7c"
+    },
+    "assets/1.2.5/automation/index.js": {
+      "bytes": 43928,
+      "sha256": "2ee3ee5bc9717d25425c50d0e1a1e6ba48395a85c177422cdf7c9754aa601bcc"
+    },
+    "assets/1.2.5/char_info_manager/index.js": {
+      "bytes": 1246863,
+      "sha256": "7c7e1281a65d6f7b7f42dd041e247ed048d4fa86bd2997fc13b94982fa250aa6"
+    },
+    "assets/1.2.5/frontend/assets/data/agreement.json": {
+      "bytes": 5561,
+      "sha256": "eed2648ab0b57bbf25c98ac5721d98cfadca0a44d6805c75a64aece107725358"
+    },
+    "assets/1.2.5/frontend/assets/data/assets.json": {
+      "bytes": 147931,
+      "sha256": "d0847f16eef88062fac9a3f1699b52d92ebf6f343cef1dc409380128c8eee584"
+    },
+    "assets/1.2.5/frontend/assets/data/avatar-presets.json": {
+      "bytes": 2019,
+      "sha256": "c1d49017b2b0c83a1656a30d3bb097dfe8ec9e40a069f5626f8e979de3f12993"
+    },
+    "assets/1.2.5/frontend/assets/data/backgrounds.json": {
+      "bytes": 59151,
+      "sha256": "71bef5acbd282f788e78b8b62caeb56f3843febe932923923a173fa007e32991"
+    },
+    "assets/1.2.5/frontend/assets/data/baseInfo.json": {
+      "bytes": 21468,
+      "sha256": "17c34635ef744f8cd6564a92459fcc70995e9337877306c8e311fc76bfa5940e"
+    },
+    "assets/1.2.5/frontend/assets/data/coreClassification.json": {
+      "bytes": 31256,
+      "sha256": "85d9915938c7c3c481987dd9b85ceae8da28708757fe84342fb638098182a0f9"
+    },
+    "assets/1.2.5/frontend/assets/data/equipments.json": {
+      "bytes": 188817,
+      "sha256": "0ca02da574b25dba282ab214c27142d811578c06de65c165051fbce6444f55f8"
+    },
+    "assets/1.2.5/frontend/assets/data/items.json": {
+      "bytes": 131130,
+      "sha256": "00e5f92015f2ca74162531a51c49f493015438b52dc57ed58adc6df86e5b0b3c"
+    },
+    "assets/1.2.5/frontend/assets/data/partners.json": {
+      "bytes": 66974,
+      "sha256": "320f58c0dbc4bf5ff29e17fb216708e40919d053cc6b85b6ee7a74ee93b4ab73"
+    },
+    "assets/1.2.5/frontend/assets/data/predefined-avatars.json": {
+      "bytes": 409,
+      "sha256": "c4c8f83ec6434cc16baa6b8b4ac81ae72b45e4409c08f8baae9a084ccd432d4d"
+    },
+    "assets/1.2.5/frontend/assets/data/predefined-partner-gallery.json": {
+      "bytes": 565,
+      "sha256": "15c5d34d221c42131b6aea7ec2b4469fd425cea91f6a7e17c792489bb22b04a2"
+    },
+    "assets/1.2.5/frontend/assets/data/skills.json": {
+      "bytes": 335916,
+      "sha256": "42f3804462ace930571c994267b6deec8bc69d0e8e4a5d8bd23c495bb43af32e"
+    },
+    "assets/1.2.5/frontend/assets/data/SPECIAL_RECOMMEND_CORES.json": {
+      "bytes": 2239,
+      "sha256": "210027654869e474a308e993f9161237ad0700fec1ecf77ae39f7f50e240e8ef"
+    },
+    "assets/1.2.5/frontend/custom_start/index.html": {
+      "bytes": 473750,
+      "sha256": "4e72429e47ee877ad4bccec9e9249c5ce58fc1f48d65b4471c344dd8beb65867"
+    },
+    "assets/1.2.5/frontend/custom_start/main.css.map": {
+      "bytes": 200208,
+      "sha256": "1e5410b14d84c24f7c09dabc38ecab51b0494583dc5ea233ba7fb0803a261253"
+    },
+    "assets/1.2.5/frontend/data_schema/index.js": {
+      "bytes": 8761,
+      "sha256": "1043c78e0a861b3c9d0986973104dd136d3b171c70f00c28c2537e0bae11f04e"
+    },
+    "assets/1.2.5/frontend/home/index.html": {
+      "bytes": 99801,
+      "sha256": "ef704422fbe78e55beb0951c3891481fcb2c666f352d829f134937d849221b43"
+    },
+    "assets/1.2.5/frontend/home/main.css.map": {
+      "bytes": 116242,
+      "sha256": "470000469482c39eab8320e78ddc1db10a2fef69dee9bee0b29842ac46ec54c2"
+    },
+    "assets/1.2.5/frontend/image_preload/index.js": {
+      "bytes": 1645,
+      "sha256": "c8e8380c318d1e2ee6a3536c7045fec8668a6ecb4d892b53fac40196f42a1f00"
+    },
+    "assets/1.2.5/frontend/images/avatar.png": {
+      "bytes": 653177,
+      "sha256": "5fb9e3273ad3a3ac9b8f74e4712449c1189223e4477d4fec99e6e8e9613dc5f4"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_01.webp": {
+      "bytes": 155392,
+      "sha256": "b7ff50c958e8fb2d7230c3e9cfe9d5d28f665acde6bef041059cd08d3df6ef21"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_02.webp": {
+      "bytes": 188340,
+      "sha256": "02ce0f5918b3805c27735abc6f5659297800c8d3dc0df41540ac414ac483cba8"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_03.webp": {
+      "bytes": 168160,
+      "sha256": "eeaa83f6523073c88ce6d048f213a201edb4d1915c7590dcf7aaa0e652a434c8"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_04.webp": {
+      "bytes": 161832,
+      "sha256": "b35654512b48b2c131c0f2aa26cf4d7558d36dfcfde76bd6d79a0334173a9583"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_05.webp": {
+      "bytes": 178140,
+      "sha256": "63d912c7d4ba06d9968c24d983e8ee968f2388bc7046ce510d0cb59dda1b90e7"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_06.webp": {
+      "bytes": 177808,
+      "sha256": "6f634e1b2a548a2062afc9a5a69b45a71eb0c1abff5a3870ff30f074d4132555"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_07.webp": {
+      "bytes": 189342,
+      "sha256": "cca64904230d21a0ea60400db938f2f1e674f302d629afd7641e32dedd730231"
+    },
+    "assets/1.2.5/frontend/images/avatars/像素风_08.webp": {
+      "bytes": 168784,
+      "sha256": "dcd6d7299c336c8351d8a96232813ea4b8eb19d3499f9c0ca7818aad271c6492"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_01.webp": {
+      "bytes": 90168,
+      "sha256": "4d9098ecbc9378a926ce08cf38b4aaa393df2f1fadb5b9e5b5143b95a3456f20"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_02.webp": {
+      "bytes": 95654,
+      "sha256": "d104a4a007c29fc4a5bfbd348fdfcbf5c520be59e6574e05a50d319574140f13"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_03.webp": {
+      "bytes": 97428,
+      "sha256": "9c80ff903a7bb29b81bd3bfe14da22cd625a2623cf32ac78f6cbcff072de2618"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_04.webp": {
+      "bytes": 90714,
+      "sha256": "f1380250f330ec2800e263bc731eee1f90fda7adee31b7e679f59f31f8e3b89f"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_05.webp": {
+      "bytes": 93866,
+      "sha256": "f2c922694377eaaef238a520e1fc93d045d85e96bdc555fa0a495e2538099469"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_06.webp": {
+      "bytes": 95274,
+      "sha256": "bd73e129ed40c2061c066847d4751320e207907152a2a26e8574d947be268aac"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_07.webp": {
+      "bytes": 102166,
+      "sha256": "72612629130479dc30115c35db7c21d0f03f70cfd0bf6fa735cbf64c53200fb6"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_08.webp": {
+      "bytes": 75474,
+      "sha256": "3a58197be312543768e67d2da9bd930e52f91d31afdf33ed632845d3afe7244f"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_09.webp": {
+      "bytes": 85856,
+      "sha256": "0abe8b3ece9a47446fb23a835696ec7faefc7c4bba939fcf17f318062126b128"
+    },
+    "assets/1.2.5/frontend/images/avatars/扁平_10.webp": {
+      "bytes": 89968,
+      "sha256": "e8fad1f01fb0e2e64ed4adc1be36663bdc5ad523ba91f9d3412744725d8d7a9b"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_01.webp": {
+      "bytes": 162216,
+      "sha256": "912124f252d8d6a8877c87bc44db265a854764ae892ba42fe1f6657fe2bbe88a"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_02.webp": {
+      "bytes": 174990,
+      "sha256": "c2435ca0e834dafa3dc9a3acf3c6b9058bd76823a7d99a4583643defd6744c25"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_03.webp": {
+      "bytes": 155290,
+      "sha256": "42c26db2b36031fa03943b3cdbd10f0058155044cb2166d35d45223971d6a7f3"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_04.webp": {
+      "bytes": 165796,
+      "sha256": "b960f55c97280eb291bbb31ac4b2eb214b50533dbaa7b53182f8e613d73989bb"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_05.webp": {
+      "bytes": 170350,
+      "sha256": "57aade22f7c72649fd593ddb1f4ccb8a6a6823a30010379754d8a10e8c37aa0e"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_06.webp": {
+      "bytes": 171526,
+      "sha256": "468280369deefe471da0fd184affdd594b5cc4887f34474bc65b2487fa794562"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_07.webp": {
+      "bytes": 175100,
+      "sha256": "4b2b3b79dfce572276f2607f087a39fdfd24113ab692a9efcf8bc152c700d54a"
+    },
+    "assets/1.2.5/frontend/images/avatars/插画_08.webp": {
+      "bytes": 160944,
+      "sha256": "3e10c49518228cc2f2b7c95a25a7f3736d19c29351d38b2da4fdf16b5d047f9b"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_01.webp": {
+      "bytes": 143300,
+      "sha256": "b453dd26ab5bd81465783a7638911ed300391ce132b599dfc3a1e5e70b62a62a"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_02.webp": {
+      "bytes": 138264,
+      "sha256": "2b9125c7e8ee54e8e8f862f0ad49af334dac057f8be0dc0eb63d1669dc604dd8"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_03.webp": {
+      "bytes": 140594,
+      "sha256": "4c9c39e6fd3c83333e233c7be1e67b81ab0d4a5753165392c307bcfd402d9b90"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_04.webp": {
+      "bytes": 143304,
+      "sha256": "ff465d037859316335d924f8a892f568f0f17a565e2b5bcf825381f1dd5394c3"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_05.webp": {
+      "bytes": 141270,
+      "sha256": "1f2cddc92f602d2ec8e989b7f06a557ffd074d05e7bafd60b8d8faf94c2b5172"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_06.webp": {
+      "bytes": 139440,
+      "sha256": "ac103487db182c92c4ecd47dcdbe78d719e910e6cf76d6d05be287d9f3fffa09"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_07.webp": {
+      "bytes": 145014,
+      "sha256": "7fa599dd9aa9d3cc5c106d7d36f70968be0783f438a03acd1a0ea457b17d0fb0"
+    },
+    "assets/1.2.5/frontend/images/avatars/赛璐璐_08.webp": {
+      "bytes": 135954,
+      "sha256": "d46875fc15e9ca4741da6494ca60888baaa3bb209889a06cba9fcf0579a259d9"
+    },
+    "assets/1.2.5/frontend/status/index.html": {
+      "bytes": 602046,
+      "sha256": "ca1f07eb5b6aa7a2d9853ce4b0562c85160f70a68ee20bfe24b19d861b33f484"
+    },
+    "assets/1.2.5/frontend/status/index.js.LICENSE.txt": {
+      "bytes": 1254,
+      "sha256": "8c36271a1559d5e0ff3a51ddd76551604e3d50d69ebac715e3f3f35f899e9bc8"
+    },
+    "assets/1.2.5/frontend/status/main.css.map": {
+      "bytes": 222444,
+      "sha256": "592a6179a2a6d3417ed8ab9a10137877d4e79a945481fca3adcd5744cdc59527"
+    },
+    "assets/1.2.5/geography/load_compact.js": {
+      "bytes": 126686,
+      "sha256": "83109f96749bf5bc1f440ade2fc2e4d315543ece70614171844193281c39f481"
+    },
+    "assets/2.3.1/creative_workshop/index.js": {
+      "bytes": 2990401,
+      "sha256": "a59b91c72236eb16820a395073874ec92656c6a6f2bedcd1b1aa22dc24896219"
     },
     "assets/cong_nghe_den/catalog-guides.json": {
       "bytes": 255269,
@@ -180,9 +719,9 @@
       "bytes": 114736,
       "sha256": "7b5d669a48ad845db164c26eb1024dce1b878c34dacd317292a488cafd07d3a0"
     },
-    "assets/cong_nghe_den/manager/1.1.2/index.js": {
-      "bytes": 360358,
-      "sha256": "44fec40264e14d5a8527df3f045578dd55d6bbeba104403f120fad98c704b056"
+    "assets/cong_nghe_den/manager/1.1.3/index.js": {
+      "bytes": 362846,
+      "sha256": "81e65a2ae1d430e31598d3766c7323ee3f9cbf93b64cc25aa835850a0ea4b29f"
     },
     "assets/cong_nghe_den/packs/aetheren-than-minh/1.0.0/lorebook.json": {
       "bytes": 6026,
@@ -1518,15 +2057,15 @@
     },
     "assets/cong_nghe_den/registry.json": {
       "bytes": 91055,
-      "sha256": "a2a1ba3a179df4aff5a5c616f0f0dd6ae679f1231eb2d074732bf32ac6475ddc"
+      "sha256": "140d8ab7cf454deb3d1e7e0406c26a6376d0fd3405ab02c2345c4febd6517a70"
     },
     "index.html": {
-      "bytes": 5696,
-      "sha256": "9405cba162d8dc8cfa48a0116f9d14577f2faaba979557be5dd77db88ffb5417"
+      "bytes": 6073,
+      "sha256": "697b1d9729e57b7109b1a10a9d8f05bcdc1d419c1cfe0f69121c1a67cf0d7294"
     },
     "README.md": {
-      "bytes": 1401,
-      "sha256": "49036bd170441f0ca0d85b7c7db15f89dd0d26c5f213f1a26fa63df15158cec9"
+      "bytes": 1256,
+      "sha256": "dd38fee87758074360d6362a2bdbf43817a63e7e19e8e7eecb60893d540e92c8"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "managerLatestVersion": "1.1.2",
-  "updatedAt": "2026-12-27T05:36:18.698Z",
+  "managerLatestVersion": "1.1.3",
+  "updatedAt": "2026-12-27T06:06:23.493Z",
   "tabs": [
     {
       "id": "system_core",
@@ -1798,6 +1798,6 @@
       "contentHash": "4a6e9b1f3de2"
     }
   ],
-  "managerBuildHash": "8189285a4aba",
+  "managerBuildHash": "286a967a4170",
   "managerReleaseNotes": "Hỗ trợ chạy trực tuyến đa nguồn (Cloudflare Pages / GitHub Pages / Cục bộ), tự chuyển gốc tài nguyên DLC, ảnh bìa WebP & 99 gói DLC"
 }

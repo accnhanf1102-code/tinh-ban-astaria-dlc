@@ -1,4 +1,4 @@
-// Quan Ly Cong Nghe Phuc Tap - Bundled ESM v1.1.2
+// Quan Ly Cong Nghe Phuc Tap - Bundled ESM v1.1.3
 
 // --- constants.mjs ---
 /**
@@ -6,8 +6,8 @@
  * Tuyệt đối không chứa ký tự Hán tự/CJK trong tệp này.
  */
 
-const MANAGER_VERSION = '1.1.2';
-const MANAGER_BUILD_HASH = '8189285a4aba';
+const MANAGER_VERSION = '1.1.3';
+const MANAGER_BUILD_HASH = '286a967a4170';
 const UNSAFE_MANAGED_PREFIXES = new Set([
   '[dlc]',
   '[bản gốc]',
@@ -31,6 +31,10 @@ const DEFAULT_ONLINE_ROOTS = [
   'https://tinh-ban-astaria.pages.dev/assets/cong_nghe_den',
   'https://accnhanf1102-code.github.io/tinh-ban-astaria-dlc/assets/cong_nghe_den',
   'http://127.0.0.1:6630/assets/cong_nghe_den',
+];
+const DEFAULT_ONLINE_ASSET_SITE_BASES = [
+  'https://tinh-ban-astaria.pages.dev',
+  'https://accnhanf1102-code.github.io/tinh-ban-astaria-dlc',
 ];
 const DEFAULT_SCRIPT_ID = 'c7a9d4e2-8f1b-4c6e-9a2d-5e3f1b8c9d0a';
 const BUTTON_NAME = 'Tinh Bàn Astaria';
@@ -1393,6 +1397,67 @@ function rewriteScriptCtmOrigin(rawScript, activeAssetRoot) {
 }
 
 /**
+ * Chuyển đổi nguồn tài nguyên Online/Local trong Regex DLC (như fiona-combat-protocol, kho-chua-combatpro)
+ * theo activeAssetRoot hiện hành, giữ nguyên thứ tự fallback và tránh trùng lặp.
+ */
+function rewriteRegexAssetOrigin(rawRegex, activeAssetRoot) {
+  if (!rawRegex || typeof rawRegex.replaceString !== 'string' || !activeAssetRoot) {
+    return rawRegex;
+  }
+  const cleanRoot = String(activeAssetRoot).trim().replace(/\/+$/, '');
+  if (!cleanRoot) {
+    return rawRegex;
+  }
+  const siteBase = cleanRoot.replace(/\/assets\/cong_nghe_den$/i, '');
+  const isLocal = /^https?:\/\/(?:127\.0\.0\.1|localhost)(?::\d+)?$/i.test(siteBase);
+  const candidates = isLocal
+    ? [
+        `${siteBase}/assets/{version}`,
+        ...DEFAULT_ONLINE_ASSET_SITE_BASES.map(base => `${base}/assets/{version}`),
+      ]
+    : [
+        `${siteBase}/assets/{version}`,
+        ...DEFAULT_ONLINE_ASSET_SITE_BASES.map(base => `${base}/assets/{version}`),
+        'http://127.0.0.1:6630/assets/{version}',
+      ];
+
+  const assetRoots = [];
+  const seen = new Set();
+  for (const item of candidates) {
+    if (!seen.has(item)) {
+      seen.add(item);
+      assetRoots.push(item);
+    }
+  }
+
+  const singleQuotedList = assetRoots.map(u => `'${u}'`).join(', ');
+  const doubleQuotedList = assetRoots.map(u => `"${u}"`).join(', ');
+
+  let rewritten = rawRegex.replaceString
+    .replace(
+      /roots\s*:\s*\[\s*(['"])http:\/\/(?:127\.0\.0\.1|localhost):6630\/assets\/\{version\}\1\s*\]/g,
+      `roots: [${singleQuotedList}]`
+    )
+    .replace(
+      /"roots"\s*:\s*\[\s*"http:\/\/(?:127\.0\.0\.1|localhost):6630\/assets\/\{version\}"\s*\]/g,
+      `"roots": [${doubleQuotedList}]`
+    )
+    .replace(
+      /https?:\/\/(?:127\.0\.0\.1|localhost):(?:6630|16635)\/assets\/cong_nghe_den/gi,
+      cleanRoot
+    );
+
+  if (rewritten !== rawRegex.replaceString) {
+    rewritten = rewritten.replace(
+      'Vui lòng kiểm tra serve-local.cjs đang chạy tại 127.0.0.1:6630',
+      'Vui lòng kiểm tra kết nối mạng tới tinh-ban-astaria.pages.dev (hoặc chạy Server_Local nếu dùng ngoại tuyến)'
+    );
+  }
+
+  return rewritten === rawRegex.replaceString ? rawRegex : { ...rawRegex, replaceString: rewritten };
+}
+
+/**
  * Thu thập danh sách Worldbook khả dụng cho UI chọn.
  */
 function collectAvailableWorldbooks(charBooks, allWorldbooks, targetWorldbook) {
@@ -2083,7 +2148,7 @@ async function enablePack({
     }
   }
   const newTavernRegexes = regexAssets.map(asset => {
-    const converted = stRegexToTavernRegex(asset.raw);
+    const converted = stRegexToTavernRegex(rewriteRegexAssetOrigin(asset.raw, activeRoot));
     const id = String(converted.id || asset.id || '');
     const optionalWhenSupersededBy = Array.isArray(asset.optionalWhenSupersededBy)
       ? asset.optionalWhenSupersededBy.map(s => String(s))
@@ -11567,6 +11632,7 @@ export {
   MANAGER_SUBTITLE,
   DEFAULT_ROOT,
   DEFAULT_ONLINE_ROOTS,
+  DEFAULT_ONLINE_ASSET_SITE_BASES,
   DEFAULT_SCRIPT_ID,
   BUTTON_NAME,
   LEDGER_STORAGE_PREFIX,
@@ -11608,6 +11674,7 @@ export {
   findConflictingWorldbookEntries,
   findConflictingRegexes,
   rewriteScriptCtmOrigin,
+  rewriteRegexAssetOrigin,
   inspectPackState,
   collectExclusivePackIds,
   findActiveExclusiveConflicts,
