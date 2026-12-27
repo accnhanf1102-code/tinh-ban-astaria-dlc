@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "thiet-bi-dau-cuoi-astaria",
+  "name": "Thiết Bị Đầu Cuối Astaria",
+  "version": "1.4.6",
+  "description": "Thiết Bị Đầu Cuối Astaria v1.4.6 (thuần MVU Zod 1.2.5, không CN fallback, 0 CJK/uXXXX-CJK, Việt hóa 100%, tương thích Thiên Chương Định Mệnh V4.3.4 & đại lục Nam Thập Tự v2.0.0, tự host nội bộ Server_Local :6630): 6 mục Lorebook [WS][Thiết Bị Đầu Cuối Astaria] (6/6 bật mặc định), Thin Loader UUID d61df657-83f3-47cd-93db-860c2a398a22 nạp runtime/astaria-terminal.js (bảo toàn 2 ảnh bản đồ webp base64 và 255 ảnh i.ibb.co duy nhất).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 6,
+    "expectedEnabledEntryCount": 6,
+    "managedNamePrefix": "[WS][Thiết Bị Đầu Cuối Astaria]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "d61df657-83f3-47cd-93db-860c2a398a22",
+        "file": "script-thiet-bi-dau-cuoi-astaria-v1.4.6-vi.json",
+        "forceEnabled": true,
+        "label": "[Thiên Chương Định Mệnh] Thiết Bị Đầu Cuối Astaria v1.4.6 (VI)"
+      }
+    ]
+  }
+}

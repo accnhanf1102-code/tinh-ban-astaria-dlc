@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "displayIndex": 0,
+      "comment": "[DLC][Lõi Hệ Thống] Lõi Chân Vương — Tải Tổ Hợp v2 (RC19.76)",
+      "disable": false,
+      "constant": true,
+      "selective": false,
+      "key": [],
+      "selectiveLogic": 0,
+      "keysecondary": [],
+      "scanDepth": null,
+      "vectorized": false,
+      "position": 0,
+      "role": 0,
+      "depth": 4,
+      "order": 100,
+      "content": "<%_ {\nconst _tkv2Payload = getvar('true_king_v2.prompt_payload', { scope: 'local' });\nlet _tkv2Content = '';\nconst _tkv2HasPayload = _tkv2Payload?.schemaVersion === 2;\n\n// Worldbook cố định của Lõi Chân Vương v2 chỉ phát hành sản phẩm prompt đã được lõi tổ hợp tạo và kiểm định.\n// Nó không đọc biên chế, không phán đoán nhân vật, không lắp ghép lại và cũng không chạm vào danh sách nguyện vọng phía giao diện.\nif (_tkv2HasPayload) {\n  if (_tkv2Payload.status !== 'ready') {\n    throw new Error(`[Lõi Chân Vương v2] Worldbook lượt này chưa sẵn sàng: ${_tkv2Payload.error || _tkv2Payload.status || 'unknown'}`);\n  }\n  if (_tkv2Payload.producer !== 'true-king-composition-v2') {\n    throw new Error('[Lõi Chân Vương v2] Nguồn tải trọng worldbook không đáng tin cậy.');\n  }\n  if (typeof _tkv2Payload.content !== 'string' || !_tkv2Payload.content.includes('<thorn_crown>') || !_tkv2Payload.content.includes('</thorn_crown>')) {\n    throw new Error('[Lõi Chân Vương v2] Kết quả lắp ghép không đúng định dạng nền Quán Miện Gai (<thorn_crown>).');\n  }\n  if (_tkv2Payload.content.includes('[[TKC_REGION:')) {\n    throw new Error('[Lõi Chân Vương v2] Kết quả lắp ghép vẫn còn chứa vùng chưa xử lý.');\n  }\n  _tkv2Content = _tkv2Payload.content;\n}\n_%><%- _tkv2Content %><% } %>\n"
+    }
+  }
+}

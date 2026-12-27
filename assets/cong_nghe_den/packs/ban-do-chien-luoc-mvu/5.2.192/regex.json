@@ -1,0 +1,17 @@
+{
+    "id": "6843bd25-a848-4443-9515-d731f335aad9",
+    "scriptName": "[Ẩn Prompt] Bản Vá Bản Đồ Chiến Lược & Lệnh Tiếp Chiến",
+    "findRegex": "/<(StrategicMapPatch|StrategicMapEngagement)\\b[^>]*>[\\s\\S]*?<\\/\\1\\s*>/gi",
+    "replaceString": "",
+    "trimStrings": [],
+    "placement": [
+        2
+    ],
+    "disabled": true,
+    "markdownOnly": true,
+    "promptOnly": true,
+    "runOnEdit": false,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "thau-kinh-tam-thanh",
+  "name": "Thấu Kính Tâm Thanh",
+  "version": "0.1.0",
+  "description": "Gói tâm thanh nhân vật <mind_voice> v0.1.0 (tương thích MVU Zod 1.2.5): 1 mục Lorebook [mvu_plot], 3 Regex (cắt lịch sử + gấp khúc sóng nguyệt ẩn đầy đủ/đang tạo) và 1 Script TavernHelper.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[mvu_plot][Thấu Kính Tâm Thanh]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "b519d856-aa20-40f2-9b41-9ca099d02c43",
+        "file": "regex-b519d856-aa20-40f2-9b41-9ca099d02c43.json",
+        "label": "[Thấu Kính Tâm Thanh][Cắt Lịch Sử]Ẩn Tâm Thanh Cũ Khỏi AI 0.1.0"
+      },
+      {
+        "id": "aa0dce02-b330-499b-8787-761687af60cf",
+        "file": "regex-aa0dce02-b330-499b-8787-761687af60cf.json",
+        "label": "[Thấu Kính Tâm Thanh]Gấp Khúc Sóng Nguyệt Ẩn - Đầy Đủ 0.1.0"
+      },
+      {
+        "id": "01ef76a8-1172-43da-a8b4-1ef23016f514",
+        "file": "regex-01ef76a8-1172-43da-a8b4-1ef23016f514.json",
+        "label": "[Thấu Kính Tâm Thanh]Gấp Khúc Sóng Nguyệt Ẩn - Đang Tạo 0.1.0"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "2f91e79b-0da5-4c5c-92cb-40176602055e",
+        "file": "script.json",
+        "forceEnabled": true,
+        "label": "[DLC][Mở Rộng]Thấu Kính Tâm Thanh 0.1.0"
+      }
+    ]
+  }
+}

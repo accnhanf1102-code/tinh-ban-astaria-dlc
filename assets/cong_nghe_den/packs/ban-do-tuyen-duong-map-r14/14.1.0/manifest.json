@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "ban-do-tuyen-duong-map-r14",
+  "name": "Bản Đồ Tuyến Đường (map-r14.1 & Vá Mốc V4.3.4)",
+  "version": "14.1.0",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 0,
+    "managedNamePrefix": "[Công Nghệ Đen][Bản Đồ]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "1bf055cc-7541-419b-a199-861c76c1ce61",
+        "file": "script-ban-do-tuyen-duong-r14-vi.json",
+        "forceEnabled": true,
+        "label": "Bản Đồ Tuyến Đường map-r14.1"
+      },
+      {
+        "id": "914dca35-6e40-41c2-80c0-4e8a31da3935",
+        "file": "script-va-moc-ban-do-v434-vi.json",
+        "forceEnabled": true,
+        "label": "Vá 159 Mốc Bản Đồ V4.3.4 (Nút Bấm)"
+      }
+    ]
+  }
+}

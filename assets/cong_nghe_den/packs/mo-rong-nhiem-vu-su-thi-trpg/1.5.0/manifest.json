@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-nhiem-vu-su-thi-trpg",
+  "name": "Mở Rộng Nhiệm Vụ Sử Thi & Tự Sự TRPG",
+  "version": "1.5.0",
+  "description": "Bản nâng cấp 1.5.0 với 12 mục từ: chỉ dẫn tự sự TRPG, kho module đa nguồn, kiểm định phi chiến đấu & chuyên trường lĩnh vực, phá vách Hư Hải, thiết luật chống thu thập, giao thức suy diễn & trình diễn sân khấu Thiếu Nữ☆Ca Kịch, Mưu Đồ & Đồng Hồ Hủy Diệt (Arkham Horror), hệ thống con module và nhiệm vụ ngắn.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 13,
+    "expectedEnabledEntryCount": 13,
+    "managedNamePrefix": "[Nhiệm Vụ Sử Thi & TRPG]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

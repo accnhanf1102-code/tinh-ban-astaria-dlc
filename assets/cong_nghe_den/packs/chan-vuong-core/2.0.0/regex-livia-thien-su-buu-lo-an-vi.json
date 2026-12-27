@@ -1,0 +1,17 @@
+{
+  "id": "f17b4449-8c8d-42f7-b849-7cb17386fa9e",
+  "scriptName": "Lõi Chân Vương · Ẩn ghi chép thư từ Thiên Sứ Bưu Lộ",
+  "findRegex": "/(?:<!--\\s*)?<livia_post\\s*>[\\s\\S]*?<\\/livia_post\\s*>(?:\\s*-->)?/gi",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

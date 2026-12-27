@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "niduo-anh-trang-tarot",
+  "name": "Niduo — Ánh Trăng XVIII (Tarot)",
+  "version": "1.2.0",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Nhân vật đồng hành Niduo — Ánh Trăng XVIII (Tarot, Mộng Linh, v1.2.0, tác giả Mengxin OvO): 1 mục Lorebook EJS động (uid=491811 bật mặc định), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Niduo]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Niduo]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc an toàn trên stat_data.partners_list.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường 'Đài từ xuất hiện' và bảo toàn 100% URL ảnh gốc.",
+    "1 mục Lorebook uid=491811 kích hoạt bằng từ khóa mơ, Niduo, mộng linh, mộng cảnh, ý tượng, bài Tarot.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

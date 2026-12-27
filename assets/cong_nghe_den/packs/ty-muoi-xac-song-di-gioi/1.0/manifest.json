@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "ty-muoi-xac-song-di-gioi",
+  "name": "Tỷ Muội Xác Sống Dị Giới",
+  "version": "1.0",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Cặp đôi nhân vật đồng hành Tỷ Muội Xác Sống Dị Giới (Stitch & Chu Sa, v1.0): 2 mục Worldbook nhân vật bật mặc định (uid=84399, uid=150156), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Tỷ Muội Xác Sống]",
+    "[DLC][Nhân Vật][Stitch]",
+    "[DLC][Nhân Vật][Chu Sa]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[DLC][Nhân Vật][Tỷ Muội Xác Sống]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5 và CharInfo-Manager v2 với trường 'Đài từ xuất hiện'.",
+    "Đã gỡ bỏ khối metadata poem-workshop-meta:v1 và chuẩn hóa địa danh theo mapping/custom/Location_Name.json (Đầm Lầy Bi Minh, Bourne · Resonance).",
+    "2 mục Lorebook bật mặc định: uid=84399 (Stitch - em gái xác sống khâu vá) và uid=150156 (Chu Sa - chị gái cương thi dán bùa).",
+    "Bảo toàn đầy đủ 5/5 URL ảnh gốc trên files.catbox.moe.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

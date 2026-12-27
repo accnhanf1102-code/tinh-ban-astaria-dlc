@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-truy-na-san-ban",
+  "name": "Mở Rộng Truy Nã Săn Bắn",
+  "version": "1.0.0",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 9,
+    "expectedEnabledEntryCount": 9,
+    "managedNamePrefix": "[Truy Nã Săn Bắn]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "hunt-bounty:hunt_board:display",
+        "file": "regex-hunt-board.json",
+        "label": "Bảng Truy Nã (<hunt_board>)"
+      },
+      {
+        "id": "hunt-bounty:hunt_notes:display",
+        "file": "regex-hunt-notes.json",
+        "label": "Đồ Giám Thợ Săn (<hunt_notes>)"
+      },
+      {
+        "id": "hunt-bounty:hunt_result:display",
+        "file": "regex-hunt-result.json",
+        "label": "Quyết Toán Săn Bắn (<hunt_result>)"
+      },
+      {
+        "id": "hunt-bounty:all:hidden",
+        "file": "regex-hunt-hidden.json",
+        "label": "Ẩn Dữ Liệu Bảng Săn Bắn (3-trong-1)"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

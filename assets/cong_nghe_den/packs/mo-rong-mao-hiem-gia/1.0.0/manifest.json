@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-mao-hiem-gia",
+  "name": "Mở Rộng Mạo Hiểm Giả",
+  "version": "1.0.0",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 73,
+    "expectedEnabledEntryCount": 73,
+    "managedNamePrefix": "[Mở Rộng Mạo Hiểm Giả]",
+    "conflictRules": [
+      {
+        "key": "quest-commission-rules",
+        "expectedBaseUid": 58,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]quy tắc nhiệm vụ và ủy thác",
+          "quy tắc nhiệm vụ và ủy thác"
+        ]
+      },
+      {
+        "key": "adventurer-guild-org",
+        "expectedBaseUid": 437,
+        "namePatterns": [
+          "[bản gốc][tổ chức]công hội mạo hiểm gia",
+          "công hội mạo hiểm gia"
+        ]
+      },
+      {
+        "key": "endless-dungeon-base",
+        "expectedBaseUid": 454,
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm][vô tận thụ hải]vô tận thụ hải-vô tận địa thành",
+          "vô tận thụ hải-vô tận địa thành"
+        ]
+      },
+      {
+        "key": "endless-dungeon-dlc-detail",
+        "expectedBaseUid": 455,
+        "namePatterns": [
+          "[dlc][mở rộng][vô tận địa thành mở rộng] vô tận địa thành - chi tiết (hilo - cung cấp thiết lập chi tiết 114 tầng 15 khu vực cho vô tận địa thành của thụ hải vô tận, bao gồm hệ thống theo dõi giai vị, cấu hình môi trường/quái vật/chiến lợi phẩm khu vực, hiện tại đã thực hiện nội dung hoàn chỉnh của 7 khu vực đầu)",
+          "vô tận địa thành - chi tiết"
+        ]
+      },
+      {
+        "key": "endless-dungeon-dlc-control",
+        "expectedBaseUid": 456,
+        "namePatterns": [
+          "[dlc][mở rộng][vô tận địa thành mở rộng] vô tận địa thành - điều khiển",
+          "vô tận địa thành - điều khiển"
+        ]
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "90570235-1e39-4f00-a859-0341a51dcc72",
+        "file": "regex-guild-receipt.json",
+        "label": "Biên Nhận Giao Dịch Công Hội ([GuildReceipt|HuntReceipt])"
+      },
+      {
+        "id": "81f00b5a-9bca-4fd7-9d0a-be167e9a20b0",
+        "file": "regex-guild-board.json",
+        "label": "Bảng Ủy Thác Công Hội ([GuildBoard|HuntBoard])"
+      },
+      {
+        "id": "ca44810e-13ef-4981-ad78-9f22062d0213",
+        "file": "regex-kalzes-panel.json",
+        "label": "Bảng Lịch Trình Kalzes ([KalzesPanel])"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "1db2d1c2-6ad4-44ef-ae83-40e209ca0e5f",
+        "file": "script-adventurer-handbook.json",
+        "forceEnabled": true,
+        "label": "Sổ Tay Mạo Hiểm Giả v1.0.0"
+      }
+    ]
+  }
+}

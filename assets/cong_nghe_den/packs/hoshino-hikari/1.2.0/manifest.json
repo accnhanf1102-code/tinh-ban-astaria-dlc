@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "hoshino-hikari",
+  "name": "\"Ánh Sao U Ám\" Hoshino Hikari",
+  "version": "1.2.0",
+  "description": "Gói nhân vật đồng hành \"Ánh Sao U Ám\" & \"Ánh Sao Tỏa Sáng\" Hoshino Hikari v1.2.0 (4 mục Worldbook: mặc định bật bản Ánh Sao U Ám, kèm bản Ánh Sao Tỏa Sáng và 2 biến thể đặc biệt tùy chọn), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 4,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Hoshino Hikari]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

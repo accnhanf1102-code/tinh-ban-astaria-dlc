@@ -1,0 +1,17 @@
+{
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": 999,
+  "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a01",
+  "scriptName": "[Lõi AI Nương] Dòng hội thoại",
+  "findRegex": "/(?:(>)|^|(?:\\\\n|\\r?\\n)+)[ \\t]*(deepseek|dsh|ds|cá béo|ca beo|gemini|agy|hakimi|gpt|chatgpt|codex|rồng phòng thủ|rong phong thu|claude|cc|glm|zcode|z\\.ai|zhipu|zai|tiểu trí|tieu tri|kimi nương|kimi|moonshot|nguyệt nương|nguyet nuong)[ \\t]*:[ \\t]*((?:[^\\r\\n<\\\\]|\\\\(?!n[ \\t]*(?:(?:deepseek|dsh|ds|cá béo|ca beo|gemini|agy|hakimi|gpt|chatgpt|codex|rồng phòng thủ|rong phong thu|claude|cc|glm|zcode|z\\.ai|zhipu|zai|tiểu trí|tieu tri|kimi nương|kimi|moonshot|nguyệt nương|nguyet nuong)[ \\t]*:|<\\/ai>)))+(?:\\r?\\n(?![ \\t]*(?:deepseek|dsh|ds|cá béo|ca beo|gemini|agy|hakimi|gpt|chatgpt|codex|rồng phòng thủ|rong phong thu|claude|cc|glm|zcode|z\\.ai|zhipu|zai|tiểu trí|tieu tri|kimi nương|kimi|moonshot|nguyệt nương|nguyet nuong)[ \\t]*:)[ \\t]*(?:[^\\r\\n<\\\\]|\\\\(?!n[ \\t]*(?:(?:deepseek|dsh|ds|cá béo|ca beo|gemini|agy|hakimi|gpt|chatgpt|codex|rồng phòng thủ|rong phong thu|claude|cc|glm|zcode|z\\.ai|zhipu|zai|tiểu trí|tieu tri|kimi nương|kimi|moonshot|nguyệt nương|nguyet nuong)[ \\t]*:|<\\/ai>)))+)*)(?=[ \\t]*(?:(?:\\\\n|[\\r\\n]+)[^<]*)?<\\/ai>)/gi",
+  "replaceString": "$1<div class=\"ai-ln\" data-sp=\"$2\"><span class=\"ai-spk\"></span><div class=\"ai-bub\">$3</div></div>"
+}

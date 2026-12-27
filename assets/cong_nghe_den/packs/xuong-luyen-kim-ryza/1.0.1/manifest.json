@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "xuong-luyen-kim-ryza",
+  "name": "Xưởng Luyện Kim Của Ryza",
+  "version": "1.0.1",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Gói nhân vật đôi Xưởng Luyện Kim Của Ryza v1.0.1: 2 mục Lorebook bật mặc định (Reisalin Stout / Ryza và Klaudia Valentz).",
+  "managedNamePrefixes": [
+    "[Xưởng Luyện Kim Ryza]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Xưởng Luyện Kim Ryza]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 2 mục Worldbook (2 mục bật mặc định), tiền tố quản lý [Xưởng Luyện Kim Ryza].",
+    "Cả 2 nhân vật đều là mục thuần Lorebook tương thích V4.3.4 và nhận diện tốt trong danh sách nhân vật.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

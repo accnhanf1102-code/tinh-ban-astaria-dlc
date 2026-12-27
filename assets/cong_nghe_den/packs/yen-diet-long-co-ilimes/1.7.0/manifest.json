@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "yen-diet-long-co-ilimes",
+  "name": "Yên Diệt Long Cơ Ilimes Và Bảo Khố",
+  "version": "1.7.0",
+  "description": "Nhân vật Yên Diệt Long Cơ · Ilimes, chuỗi sự kiện Bảo Khố Của Long Cơ, 4 Tứ Phương Thần Khí và trạng thái sau khi hoàn thành sự kiện phục hồi (4 mục Lorebook bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 5,
+    "expectedEnabledEntryCount": 5,
+    "managedNamePrefix": "[Long Cơ Ilimes]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "persephone-huyet-toc-luyen-kim",
+  "name": "Persephone — Huyết Tộc Luyện Kim",
+  "version": "1.0.4",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Nhân vật đồng hành Persephone · Ellot · Wintersnow (Huyết Tộc, v1.0.4): 1 mục Lorebook (uid=634583 bật mặc định), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Persephone]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Persephone]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi an toàn trên stat_data.partners_list.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường 'Đài từ xuất hiện'.",
+    "1 mục Lorebook uid=634583 kích hoạt bằng từ khóa Persephone, Northgard, Augustim, Solentis, chợ đen, tử linh, luyện kim.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

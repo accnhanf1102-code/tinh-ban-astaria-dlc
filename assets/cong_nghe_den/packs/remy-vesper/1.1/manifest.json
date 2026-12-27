@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "remy-vesper",
+  "name": "Remy · Vesper",
+  "version": "1.1",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Nhân vật đồng hành Remy · Vesper (Mộng Ma, v1.1): 1 mục Lorebook EJS động 4 giai đoạn (uid=0 bật mặc định), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Remy · Vesper]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Remy · Vesper]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi an toàn trên stat_data.protagonist, stat_data.partners_list, skills, equipment, inventory.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường 'Đài từ xuất hiện'.",
+    "1 mục Lorebook uid=0 kích hoạt bằng từ khóa Remy, Vesper, Mộng Ma, Tiểu Thư; hỗ trợ 4 giai đoạn cảm xúc/tiến triển bằng EJS.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

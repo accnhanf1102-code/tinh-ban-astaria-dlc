@@ -1,0 +1,52 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": [],
+      "keysecondary": [],
+      "comment": "[mvu_update][DLC][Mở Rộng][Quy Tắc Thời Gian]Rà Soát Tính Hợp Lý Thời Gian",
+      "content": "<quy_tac_thoi_gian>\n    Rà soát động về thời gian:\n      - Nguyên tắc cốt lõi:\n        - Tính khách quan của thời gian: Biến trôi thời gian có độ ưu tiên phán định vật lý cao nhất, bắt buộc phải tính toán độc lập dựa trên logic hiện thực.\n      - Quy trình rà soát và tính toán:\n        1_Phân_giải_ý_định_hành_động:\n          - Bắt buộc tách nhỏ: Phân tách một mệnh lệnh đơn lẻ của <user> thành tổ hợp các bước vật lý thực tế. Ví dụ: \"Nhổ trại\" = dập lửa trại + tháo lều + xóa dấu vết + sắp xếp hành trang.\n          - Phán định thời gian cơ bản:\n            - Tức thời (dưới 10 giây): Rút vũ khí, nhặt một vật phẩm trong tầm mắt, tương tác đơn giản.\n            - Đơn giản (5-15 phút): Di chuyển cự ly ngắn trong tầm nhìn và thực hiện một mục tiêu đơn (ví dụ sang bên kia đường mua nước).\n            - Phức hợp (20-60 phút): Nhổ trại / dựng trại, lục soát kỹ khu vực, xử lý vết thương, mua sắm tại nhiều cửa hàng.\n            - Vĩ mô (trên 1 giờ): Di chuyển liên khu vực, sản xuất chế tạo, nghỉ ngơi sâu.\n        2_Hiệu_chỉnh_biến_động (cộng dồn):\n          - Hiệu chỉnh giới hạn vật lý: Thời tiết xấu (mưa bão / gió tuyết), địa hình phức tạp (bùn lầy / dốc đứng), nhân vật mang vác quá tải hoặc đang bị thương — bắt buộc tăng thời gian cơ bản thêm 50% - 150%.\n          - Hiệu chỉnh ma sát tương tác: Hành động liên quan đến NPC (giao dịch / dò hỏi) phải tính đến lực cản xã hội. Nếu gặp xếp hàng, NPC cảnh giác hoặc vắng mặt, phải cộng dồn đúng thời gian trì hoãn, nghiêm cấm hoàn thành trơn tru không có lực cản.\n</quy_tac_thoi_gian>",
+      "constant": true,
+      "vectorized": false,
+      "selective": true,
+      "selectiveLogic": 0,
+      "addMemo": true,
+      "order": 739,
+      "position": 4,
+      "disable": false,
+      "ignoreBudget": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "matchPersonaDescription": false,
+      "matchCharacterDescription": false,
+      "matchCharacterPersonality": false,
+      "matchCharacterDepthPrompt": false,
+      "matchScenario": false,
+      "matchCreatorNotes": false,
+      "delayUntilRecursion": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4,
+      "outletName": "",
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "scanDepth": null,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": false,
+      "automationId": "",
+      "role": 0,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "triggers": [],
+      "displayIndex": 0,
+      "characterFilter": {
+        "isExclude": false,
+        "names": [],
+        "tags": []
+      }
+    }
+  }
+}

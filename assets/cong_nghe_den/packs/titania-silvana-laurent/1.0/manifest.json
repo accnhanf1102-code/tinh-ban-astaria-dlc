@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "titania-silvana-laurent",
+  "name": "Titania · Silvana · Laurent",
+  "version": "1.0",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Nhân vật đồng hành Titania · Silvana · Laurent (Bán Tinh Linh, v1.0): 1 mục Lorebook EJS động (uid=766008 bật mặc định), tích hợp bộ kỹ năng Ma Nhãn và Kiếm Thuật Tiệt Vân, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Titania · Silvana · Laurent]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Titania · Silvana · Laurent]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi an toàn trên stat_data.partners_list, skills, equipment, inventory.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường 'Đài từ xuất hiện'.",
+    "1 mục Lorebook uid=766008 kích hoạt bằng từ khóa Titania, Silvana, Laurent, Bán Tinh Linh, Ma Nhãn.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

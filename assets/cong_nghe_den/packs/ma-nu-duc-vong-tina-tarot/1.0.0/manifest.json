@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ma-nu-duc-vong-tina-tarot",
+  "name": "Ma Nữ Dục Vọng Tina (Tarot)",
+  "version": "1.0.0",
+  "description": "Nhân vật đồng hành Tina (Ma Nữ Dục Vọng Tà Ác — Chuỗi Ấn Tượng Tarot), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Ma Nữ Dục Vọng Tina]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

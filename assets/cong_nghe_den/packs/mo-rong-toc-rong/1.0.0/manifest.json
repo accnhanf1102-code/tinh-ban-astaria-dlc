@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-toc-rong",
+  "name": "Mở Rộng Làm Lại Tộc Rồng",
+  "version": "1.0.0",
+  "description": "Bản mở rộng làm lại toàn diện hệ thống Tộc Rồng (Cự Long/Phi Long/Á Long), Luật Linh, cơ chế Long Miên & hóa hình, Bắc Cảnh Long Duệ, Đại Lục Kemosh, Hàn Quang Tôn Chủ · Karyon và Tai Ách Chi Dực · Amboka (21 mục Lorebook bật mặc định, thay thế chuẩn xác 19 mục gốc V4.3.4). Chạy song song được với Long Miên Chi Địa.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 21,
+    "expectedEnabledEntryCount": 21,
+    "managedNamePrefix": "[Mở Rộng Tộc Rồng]",
+    "conflictRules": [
+      {
+        "key": "base_naming_guide",
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]hướng dẫn đặt tên nhân vật"
+        ]
+      },
+      {
+        "key": "base_world_main",
+        "namePatterns": [
+          "[bản gốc][thiết lập thế giới]thiết lập chính thế giới"
+        ]
+      },
+      {
+        "key": "base_race_overview",
+        "namePatterns": [
+          "[bản gốc][chủng tộc]tổng quan chủng tộc"
+        ]
+      },
+      {
+        "key": "base_wyvern_k1nn",
+        "namePatterns": [
+          "[bản gốc][chủng tộc]á long(k1nn)"
+        ]
+      },
+      {
+        "key": "base_dragon_k1nn",
+        "namePatterns": [
+          "[bản gốc][chủng tộc]cự long(k1nn)"
+        ]
+      },
+      {
+        "key": "base_ancient_dragon",
+        "namePatterns": [
+          "[bản gốc][chủng tộc]cổ long"
+        ]
+      },
+      {
+        "key": "base_elf",
+        "namePatterns": [
+          "[bản gốc][chủng tộc][sinh vật trí tuệ]tinh linh"
+        ]
+      },
+      {
+        "key": "base_northern_dragonborn",
+        "namePatterns": [
+          "[bản gốc][chủng tộc][sinh vật trí tuệ]bắc cảnh long duệ"
+        ]
+      },
+      {
+        "key": "base_outer_pale_sea",
+        "namePatterns": [
+          "[bản gốc][thế lực][northgard liên minh][địa khối]ngoại thương bạch hải"
+        ]
+      },
+      {
+        "key": "base_beastkin_geo",
+        "namePatterns": [
+          "[bản gốc][thế lực][thú tộc liên minh]địa lý"
+        ]
+      },
+      {
+        "key": "base_beastkin_dongwei",
+        "namePatterns": [
+          "[bản gốc][thế lực][thú tộc liên minh]địa khối-đông duy lâm hải"
+        ]
+      },
+      {
+        "key": "base_adventure_overview",
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm]tổng quan khu vực mạo hiểm"
+        ]
+      },
+      {
+        "key": "base_kemosh",
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm][đại lục kemosh]đại lục kemosh"
+        ]
+      },
+      {
+        "key": "base_endless_forest",
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm][vô tận thụ hải]vô tận thụ hải"
+        ]
+      },
+      {
+        "key": "base_dragonbone_hills",
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm][vô tận thụ hải]khâu lăng long cốt"
+        ]
+      },
+      {
+        "key": "base_eternal_thunder_forest",
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm][vô tận thụ hải]vĩnh tịch lôi lâm"
+        ]
+      },
+      {
+        "key": "base_permafrost_tundra",
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm][vĩnh đống băng nguyên]vĩnh đống băng nguyên"
+        ]
+      },
+      {
+        "key": "base_dragonspine_mountains",
+        "namePatterns": [
+          "[bản gốc][khu vực mạo hiểm][dãy núi long tích]dãy núi long tích"
+        ]
+      },
+      {
+        "key": "base_amboka_k1nn",
+        "namePatterns": [
+          "[bản gốc][sinh thái quái vật]tai ách chi dực·amboka(k1nn)"
+        ]
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

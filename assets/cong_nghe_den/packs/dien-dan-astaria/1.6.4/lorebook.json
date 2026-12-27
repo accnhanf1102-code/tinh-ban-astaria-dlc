@@ -1,0 +1,52 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "displayIndex": 0,
+      "comment": "[Công Nghệ Đen][Diễn Đàn] Ghi Chú Diễn Đàn Astaria v1.6.4",
+      "disable": true,
+      "constant": false,
+      "selective": true,
+      "key": [],
+      "selectiveLogic": 0,
+      "keysecondary": [],
+      "scanDepth": null,
+      "vectorized": false,
+      "position": 1,
+      "role": null,
+      "depth": 4,
+      "order": 602,
+      "content": "Gói Công Nghệ Đen: Diễn Đàn Astaria (dien-dan-astaria v1.6.4).\n- Mục này được tắt sẵn (disable: true) để không tiêu tốn token AI.\n- Thuần MVU Zod 1.2.5 (0 CJK, không CN adapter, mã chuyên mục ASCII).\n- Gói cung cấp nút bấm Diễn Đàn Định Mệnh trên thanh công cụ TavernHelper: hỗ trợ chế độ Công Khai / Ngầm, API độc lập và tạo ảnh st-chatu8, đồng bộ trực tiếp ngữ cảnh với stat_data.protagonist, stat_data.partners_list, stat_data.world, stat_data.events và stat_data.news.",
+      "useProbability": true,
+      "probability": 100,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delayUntilRecursion": false,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "addMemo": true,
+      "matchPersonaDescription": false,
+      "matchCharacterDescription": false,
+      "matchCharacterPersonality": false,
+      "matchCharacterDepthPrompt": false,
+      "matchScenario": false,
+      "matchCreatorNotes": false,
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": null,
+      "automationId": "",
+      "ignoreBudget": false,
+      "outletName": "",
+      "triggers": [],
+      "characterFilter": {
+        "isExclude": false,
+        "names": [],
+        "tags": []
+      }
+    }
+  }
+}

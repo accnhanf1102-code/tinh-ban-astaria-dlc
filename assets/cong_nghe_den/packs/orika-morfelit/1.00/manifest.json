@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "orika-morfelit",
+  "name": "Orika · Morfelit",
+  "version": "1.00",
+  "description": "Nhân vật đồng hành Orika · Morfelit (\"Vô Mậu\", Hắc Giác Dân pháp sư tiên tri với Bài Aro 18 lá chủ; rút bài động trong chiến đấu, <tarot_divination> ngoài chiến đấu, tự ẩn kỹ năng bằng _hidden, nâng cấp Thần Thoại Thiên Tượng Dung Lô & Tinh Thiên Khai Môn; 5 mục Lorebook uid=390301..390305 bật mặc định, cảnh báo high-token).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 5,
+    "expectedEnabledEntryCount": 5,
+    "managedNamePrefix": "[DLC][Nhân Vật][Orika]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi trên stat_data.partners_list, life_tier, skills, equipment.",
+    "Chuyển cờ ẩn kỹ năng tự động ngoài chiến đấu sang _hidden: true (và xóa _hidden khi bước vào giao tranh).",
+    "Cập nhật biểu thức nhận diện thẻ chiến đấu trong mục rút Bài Aro động (390304) và mục bói Bài Aro (390305) sang bộ thẻ tiếng Việt chuẩn V4.3.4.",
+    "Chuẩn hóa parseTierNum nhận diện chữ số và tiếng Việt để mở khóa nâng cấp Thần Thoại Đệ Lục Giai (Thiên Tượng Dung Lô, Tinh Thiên Khai Môn).",
+    "Thay thế 4 liên kết ảnh i.ibb.co đã hỏng (xqKd8k4Y, b5PnGLVv, 20Kx0G6S, jqvgcLc) bằng ảnh bìa Workshop đã xác minh; giữ nguyên phiên bản gốc 1.00."
+  ]
+}

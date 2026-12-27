@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "chan-vuong-core",
+  "name": "Lõi Chân Vương RC19.76 — Nhà Hát Giấy v3 (V0.3.105)",
+  "version": "2.0.0",
+  "exclusiveGroup": "system_core",
+  "mutuallyExclusiveWith": [
+    "alice-core",
+    "eyon-core",
+    "ai-nuong-core"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Lõi Hệ Thống] Lõi Chân Vương",
+    "conflictRules": [
+      {
+        "key": "base-he-thong-dinh-menh",
+        "namePatterns": [
+          "[Bản Gốc][Hệ Thống Định Mệnh]"
+        ],
+        "restoreOnMissingLedger": false
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "1349e811-9f63-46ba-ab60-5258c6d41c15",
+        "file": "regex-carolyn-doi-thoai-vi.json",
+        "label": "Hệ Thống Định Mệnh - Làm Đẹp Đối Thoại Carolyn"
+      },
+      {
+        "id": "d4f1a8c3-064c-4ec9-b30d-4380604925d3",
+        "file": "regex-carolyn-hu-khong-vi.json",
+        "label": "Lõi Chân Vương · Carolyn · Cổng Trích Xuất Hư Không V0.3.35"
+      },
+      {
+        "id": "ab1882f9-0f20-48f0-a24f-462da0bd81d1",
+        "file": "regex-carolyn-vu-trang-the-vi.json",
+        "label": "Lõi Chân Vương · Thẻ Động Vũ Trang Hư Không V2 (xuất trực tiếp chính văn 0 API phụ)"
+      },
+      {
+        "id": "1df657b5-ac07-42d2-89b5-593787f20e27",
+        "file": "regex-chan-vuong-tieu-kich-truong-an-vi.json",
+        "label": "Lõi Chân Vương · Ẩn tiểu kịch trường theo văn bản"
+      },
+      {
+        "id": "c24a7c6f-949b-4909-bdbe-36bffdcbd4f1",
+        "file": "regex-christina-doi-thoai-vi.json",
+        "label": "Lõi Chân Vương - Làm Đẹp Đối Thoại Christina"
+      },
+      {
+        "id": "true-king-jiyue-dialogue-v2",
+        "file": "regex-co-nguyet-doi-thoai-vi.json",
+        "label": "Lõi Chân Vương - Làm Đẹp Đối Thoại Cơ Nguyệt"
+      },
+      {
+        "id": "830e3e35-8b13-4de3-a9ad-187c390368d8",
+        "file": "regex-co-nguyet-mon-do-an-vi.json",
+        "label": "Lõi Chân Vương · Ẩn thư hồi đáp môn đồ và khối mở rộng cuối"
+      },
+      {
+        "id": "true-king-erin-dialogue-v4-3-compact-imgbb",
+        "file": "regex-erin-doi-thoai-vi.json",
+        "label": "Lõi Chân Vương - Làm Đẹp Đối Thoại Erin & Tương Cà - v4.3"
+      },
+      {
+        "id": "fbaef3ea-77ed-4244-a177-946382978f2e",
+        "file": "regex-livia-doi-thoai-vi.json",
+        "label": "Lõi Chân Vương - Làm Đẹp Đối Thoại Song Tầng Livia - v5 - Sổ Tay Tiếng Lòng - ImgBB"
+      },
+      {
+        "id": "f17b4449-8c8d-42f7-b849-7cb17386fa9e",
+        "file": "regex-livia-thien-su-buu-lo-an-vi.json",
+        "label": "Lõi Chân Vương · Ẩn ghi chép thư từ Thiên Sứ Bưu Lộ"
+      },
+      {
+        "id": "c45f09ee-a2c4-42d5-a7ba-c71769439972",
+        "file": "regex-mariana-doi-thoai-vi.json",
+        "label": "Lõi Chân Vương · Làm đẹp hội thoại Mariana"
+      },
+      {
+        "id": "2aa47ea4-db3f-4c42-8eb7-24933ef9ce18",
+        "file": "regex-mariana-hanh-trinh-an-vi.json",
+        "label": "Mariana · Ẩn ghi chép hành trình"
+      },
+      {
+        "id": "true-king-yelena-dialogue-v1",
+        "file": "regex-yelena-doi-thoai-vi.json",
+        "label": "Lõi Chân Vương - Làm Đẹp Đối Thoại Yelena"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "a59735c3-f936-44f0-9835-f792cb5e6285",
+        "file": "script-chan-vuong-rc1976-loader-vi.json",
+        "forceEnabled": true,
+        "label": "Lõi Chân Vương RC19.76 · Nhà Hát Giấy v3 (Local VI)"
+      }
+    ]
+  },
+  "compatNotes": [
+    "BẮT BUỘC giữ đồng bộ exclusiveGroup: \"system_core\" và danh sách mutuallyExclusiveWith đủ cả 3 lõi còn lại (\"alice-core\", \"eyon-core\", \"ai-nuong-core\") khớp với registry.json khi cập nhật từ Raw."
+  ]
+}

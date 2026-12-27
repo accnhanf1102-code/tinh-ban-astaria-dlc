@@ -1,0 +1,119 @@
+{
+  "name": "fief-ledger",
+  "displayName": "Hồ Sơ Lãnh Địa",
+  "version": "0.9.97",
+  "channel": "stable",
+  "schemaVersion": 1,
+  "loaderMin": "0.1.0",
+  "publishedAt": "2026-12-23",
+  "loader": {
+    "version": 14,
+    "sha256": "a1c038ad62b0abcb1bb775a2fb2e6d21c1e11099fb0517e0809c245e577dfa37"
+  },
+  "moduleCount": 17,
+  "totalBytes": 1126130,
+  "modules": [
+    {
+      "path": "modules/worldbook.js",
+      "desc": "Đọc Worldbook",
+      "bytes": 37105,
+      "sha256": "dd599bfc0653a6aedcb5d978e3c6b16796a2a9266c57611d3c7314551f5ade7a"
+    },
+    {
+      "path": "modules/policy.data.js",
+      "desc": "Dữ liệu chính sách",
+      "bytes": 22242,
+      "sha256": "dee106fdf80b43fbcdc25d77350cd4f7cd7aed9385f7fead139994000e5b6b7a"
+    },
+    {
+      "path": "modules/policy.css.js",
+      "desc": "CSS bảng chính sách",
+      "bytes": 23376,
+      "sha256": "38b6749ce3f8aca570d9d0695fd73333439a29fcecd882a18739700af75d1cb3"
+    },
+    {
+      "path": "modules/policy.ui.js",
+      "desc": "Giao diện rút thẻ chính sách",
+      "bytes": 30483,
+      "sha256": "2ddd1e47bcbd70c09b32704f9d8e8ffa7610a11587c720ba455d53c2a8f97714"
+    },
+    {
+      "path": "modules/ai.css.js",
+      "desc": "CSS bảng AI",
+      "bytes": 15692,
+      "sha256": "69a8c3aabefd608125ad2eb5cdcc318f9909c9f459f6c773ca53b493130a5d5b"
+    },
+    {
+      "path": "modules/ai.chan.js",
+      "desc": "Kênh kết nối AI",
+      "bytes": 14681,
+      "sha256": "d8d24b0ef996868e439bdd04df2ead5bd122881b1776ce528d16de621319813d"
+    },
+    {
+      "path": "modules/ai.settings.js",
+      "desc": "Cài đặt API AI",
+      "bytes": 13643,
+      "sha256": "fe85843850ebc9d8fb0c06526df23d941bac6bf37306b85646c5f6ec1124f5bb"
+    },
+    {
+      "path": "modules/diplo.css.js",
+      "desc": "CSS trang ngoại giao",
+      "bytes": 11726,
+      "sha256": "08c9123a79936247a638d14bcf7f4449486db4fcd21c6a8ba9c9b786b5b862e7"
+    },
+    {
+      "path": "modules/diplo.ui.js",
+      "desc": "Logic trang ngoại giao",
+      "bytes": 44302,
+      "sha256": "e6a78a413e957de38800c8c63650ff5771b039a4487db4bca59f9b23609bf833"
+    },
+    {
+      "path": "modules/prompts/diplomacy.js",
+      "desc": "Prompt ngoại giao",
+      "bytes": 30674,
+      "sha256": "db8ca2ea655f402b2413af2b8045ce81d74de7a997b329eec9f3e3e789b5fef9"
+    },
+    {
+      "path": "modules/prompts/policy.js",
+      "desc": "Prompt chính sách",
+      "bytes": 9364,
+      "sha256": "4d1a631655ed55ebbfa21a7ab5dd35c4f61331ce0d264039271ad85f49149b99"
+    },
+    {
+      "path": "modules/prompts/focus.js",
+      "desc": "Prompt quốc sách",
+      "bytes": 15695,
+      "sha256": "61c9aa660823866f3840a675b25e7443e3fe0ee550f45f0f932a5daa74f12874"
+    },
+    {
+      "path": "modules/focus.data.js",
+      "desc": "Dữ liệu cây quốc sách",
+      "bytes": 465587,
+      "sha256": "11744b3de20d19ca6cf770e8f26302f462ec372a18c76901b76a13f15fc53e89"
+    },
+    {
+      "path": "modules/focus.css.js",
+      "desc": "CSS cây quốc sách",
+      "bytes": 17459,
+      "sha256": "db9a95a5b91002c74c23cc7f598d6d68c82be1d3d3e93577edeb5f334ac81f9e"
+    },
+    {
+      "path": "modules/focus.ui.js",
+      "desc": "Giao diện cây quốc sách",
+      "bytes": 41297,
+      "sha256": "894032dddc20b69b4ae5fea1fbfd20bf5d45eec6a778ec726bb5a77558a603fc"
+    },
+    {
+      "path": "modules/gov.js",
+      "desc": "Chính thể",
+      "bytes": 17864,
+      "sha256": "0cd395da80c76c634cbd477607d89b1227774a4f0c1e42d7ab2e107c47f02cb6"
+    },
+    {
+      "path": "modules/core.js",
+      "desc": "Script chính Hồ Sơ Lãnh Địa",
+      "bytes": 314940,
+      "sha256": "c67988aec454acc890764e4c810f344c80a1d54604a13842ea17456eaf7e86b3"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mireya-va-lucille",
+  "name": "Mireya & Lucille·Vera (Gói Hợp Nhất — Pháp Thuật & Chuỗi Nhiệm Vụ)",
+  "version": "2.0.0",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 75,
+    "expectedEnabledEntryCount": 54,
+    "managedNamePrefix": "[Mireya Và Lucille]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "ec25291a-85a5-4ad6-93ec-ff02efc86c0b",
+        "file": "regex-title-banner.json",
+        "label": "Mireya & Lucille - Tiêu Đề Chương"
+      },
+      {
+        "id": "21fc9b0f-2362-40cb-aa6c-31ec6a905c95",
+        "file": "regex-char-card.json",
+        "label": "Thẻ Nhân Vật Mireya & Lucille"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "562400c8-f7e3-4fc1-bc3e-861e9af2575f",
+        "file": "script-spellbook.json",
+        "forceEnabled": true,
+        "label": "Sổ Tay Pháp Thuật - Mireya & Lucille"
+      },
+      {
+        "id": "835709ed-50be-4954-b72e-a6fcd49d6323",
+        "file": "script-quest-tracker.json",
+        "forceEnabled": true,
+        "label": "Quả Cầu Theo Dõi Nhiệm Vụ - Lucille & Mireya (v2)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "hoc-vien-thap-dong-ho-nhan-vat",
+  "name": "Học Viện Tháp Đồng Hồ — Nhân Vật Mở Rộng",
+  "version": "2.4",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Gói mở rộng 6 nhân vật thuộc Học Viện Tháp Đồng Hồ (v2.4): Flor · Veluka, Nora · Devonshire, Noel · Velanst, Avril · von · Rosencrantz, Sophia · Laurel và Ann · Veluka. Toàn bộ 6 mục bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+  "managedNamePrefixes": [
+    "[Học Viện Tháp Đồng Hồ NV]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 6,
+    "expectedEnabledEntryCount": 6,
+    "managedNamePrefix": "[Học Viện Tháp Đồng Hồ NV]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc an toàn trên stat_data.partners_list.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường Đài từ xuất hiện cho toàn bộ 6 nhân vật.",
+    "6 mục Lorebook bật mặc định, giữ nguyên 29 đường dẫn ảnh gốc.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

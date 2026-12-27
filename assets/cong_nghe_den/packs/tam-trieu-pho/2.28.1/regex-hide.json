@@ -1,0 +1,17 @@
+{
+  "id": "0d26deea-2df1-46c4-9301-107d71c8e29e",
+  "scriptName": "Tâm Triều Phổ · Ẩn khối sự kiện",
+  "findRegex": "/<MindPulse\\s*>(?:(?!<\\/?MindPulse\\s*>|<(?:UpdateVariable|Update|JSONPatch|StatusPlaceHolderImpl|action_info|class_plan|state_bar|summary|memory|details|think|thinking|analysis|customized|options)\\b)[\\s\\S])*(?:<\\/MindPulse\\s*>|(?=<(?:MindPulse|UpdateVariable|Update|JSONPatch|StatusPlaceHolderImpl|action_info|class_plan|state_bar|summary|memory|details|think|thinking|analysis|customized|options)\\b)|$)/gi",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

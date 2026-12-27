@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "timii-khien-do-don",
+  "name": "Timii — Vua Hút Thù Hận",
+  "version": "0.3",
+  "description": "Nhân vật đồng hành Timii — Vua Hút Thù Hận (Tiểu Thiên Thạch hệ phòng hộ/khiêu khích tại Thành Tháp Đồng Hồ; tương thích MVU Zod 1.2.5 & CharInfo-Manager v2 với Đài từ xuất hiện và 6 ảnh iili.io; 1 mục Lorebook uid=390401 bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Timii]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi trên stat_data.partners_list và tự khởi tạo .skills, .equipment, .inventory, .attributes bằng khóa tiếng Anh chuẩn.",
+    "Chuẩn hóa CharInfo-Manager v2: chuyển khóa đài từ xuất hiện sang \"Đài từ xuất hiện\", giữ nguyên 6 ảnh iili.io hoạt động bình thường.",
+    "Việt hóa trường hiển thị cw_project_name_display trong khối poem-workshop-meta để không còn ký tự CJK.",
+    "Giữ nguyên số phiên bản gốc Workshop 0.3 và khóa uid=390401 chống xung đột."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cuong-hoa-tang-bac-sinh-menh",
+  "name": "Cường Hóa Quy Tắc Tầng Bậc Sinh Mệnh",
+  "version": "1.1.2",
+  "category": "Mở rộng",
+  "tab": "extension",
+  "description": "Cường Hóa Quy Tắc Tầng Bậc Sinh Mệnh v1.1.2: 8 mục Lorebook bật mặc định (7 thường trực + 1 cơ chế sinh sản uid=625373 dùng status_effects/Thai Kỳ). Cảnh báo: xung đột với các gói quy tắc sinh sản khác.",
+  "managedNamePrefixes": [
+    "[Tầng Bậc Sinh Mệnh]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 8,
+    "expectedEnabledEntryCount": 8,
+    "managedNamePrefix": "[Tầng Bậc Sinh Mệnh]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 8 mục Worldbook (8 mục bật mặc định), tiền tố quản lý [Tầng Bậc Sinh Mệnh]: 7 mục thường trực và 1 mục kích hoạt theo từ khóa (uid=625373).",
+    "Mục uid=625373 đã di trú sang chuẩn MVU Zod 1.2.5: ghi trực tiếp vào /partners_list/${TênNhânVật}/status_effects/Thai Kỳ hoặc /protagonist/status_effects/Thai Kỳ.",
+    "CẢNH BÁO XUNG ĐỘT: Không bật đồng thời với các gói quy tắc sinh sản / thụ thai / mang thai khác để tránh kích hoạt kép và ghi đè khóa status_effects/Thai Kỳ. Nếu dùng gói sinh sản khác, hãy tắt riêng uid=625373."
+  ]
+}

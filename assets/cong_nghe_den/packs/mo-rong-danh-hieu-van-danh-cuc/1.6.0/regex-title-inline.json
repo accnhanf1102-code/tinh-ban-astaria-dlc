@@ -1,0 +1,17 @@
+{
+  "id": "8bd13d09-be1a-4608-8081-29e6bf9c122d",
+  "scriptName": "[Vạn Danh Cục] Màu Chữ Danh Hiệu Trong Chính Văn",
+  "findRegex": "/(?!(?:(?!<(?:UpdateVariable|JSONPatch|char_info)\\b)[\\s\\S])*?</(?:UpdateVariable|JSONPatch|char_info)>)<title_name[ \\t]+level=\"(Cấp Tư Vực|Cấp Phố Phường|Cấp Tụ Lạc|Cấp Thành Thị|Cấp Địa Khu|Cấp Hành Tỉnh|Cấp Vương Quốc|Cấp Xuyên Quốc|Cấp Đại Lục|Cấp Truyền Thế|Cấp Mệnh Định)\"[ \\t]*>[ \\t]*(?![ \\t]*(?:</title_name>|$))(?![^\\r\\n]*\\[object(?: Object)?\\])([^\\r\\n<>&]{1,64}?)[ \\t]*</title_name>/g",
+  "replaceString": "<style>.twn-inline{--twn-accent:#c9dbc5;--twn-left:\"‹\";--twn-right:\"›\";color:inherit;color:color-mix(in srgb,currentColor 70%,var(--twn-accent));font-family:\"Noto Serif\",\"Georgia\",serif;font-size:1.08em;font-weight:700;letter-spacing:0;line-height:inherit;padding:0 .08em;border:0;border-radius:0;text-decoration:none;background:linear-gradient(transparent 81%,color-mix(in srgb,var(--twn-accent) 23%,transparent) 81%);overflow-wrap:anywhere;box-decoration-break:clone}.twn-inline[data-twn-tier=\"Cấp Tư Vực\"]{--twn-accent:#c9dbc5;--twn-left:\"‹\";--twn-right:\"›\"}.twn-inline[data-twn-tier=\"Cấp Phố Phường\"]{--twn-accent:#c4e2a8;--twn-left:\"「\";--twn-right:\"」\"}.twn-inline[data-twn-tier=\"Cấp Tụ Lạc\"]{--twn-accent:#b0e0d1;--twn-left:\"〈\";--twn-right:\"〉\"}.twn-inline[data-twn-tier=\"Cấp Thành Thị\"]{--twn-accent:#bdddee;--twn-left:\"《\";--twn-right:\"》\"}.twn-inline[data-twn-tier=\"Cấp Địa Khu\"]{--twn-accent:#c8cfef;--twn-left:\"❬✧\";--twn-right:\"✧❭\"}.twn-inline[data-twn-tier=\"Cấp Hành Tỉnh\"]{--twn-accent:#e2c4ef;--twn-left:\"❰✦\";--twn-right:\"✦❱\"}.twn-inline[data-twn-tier=\"Cấp Vương Quốc\"]{--twn-accent:#f0d299;--twn-left:\"⦃✶\";--twn-right:\"✶⦄\"}.twn-inline[data-twn-tier=\"Cấp Xuyên Quốc\"]{--twn-accent:#dbe4b3;--twn-left:\"⟪✷\";--twn-right:\"✷⟫\"}.twn-inline[data-twn-tier=\"Cấp Đại Lục\"]{--twn-accent:#f5ce9c;--twn-left:\"༼✺\";--twn-right:\"✺༽\"}.twn-inline[data-twn-tier=\"Cấp Truyền Thế\"]{--twn-accent:#fae3b8;--twn-left:\"꧁❦\";--twn-right:\"❦꧂\"}.twn-inline[data-twn-tier=\"Cấp Mệnh Định\"]{--twn-accent:#465f70;--twn-left:\"༒⟬✵\";--twn-right:\"✵⟭༒\"}.twn-inline-frame{display:inline-block;white-space:nowrap;font-family:\"Segoe UI Symbol\",\"Microsoft Himalaya\",\"Javanese Text\",\"Noto Sans Symbols 2\",serif;font-size:.86em;font-weight:400;line-height:1;vertical-align:.035em;color:inherit}.twn-inline-left{margin-right:.1em}.twn-inline-right{margin-left:.1em}.twn-inline-left::before{content:var(--twn-left)}.twn-inline-right::before{content:var(--twn-right)}.twn-inline[data-twn-tier=\"Cấp Đại Lục\"] .twn-inline-frame,.twn-inline[data-twn-tier=\"Cấp Truyền Thế\"] .twn-inline-frame,.twn-inline[data-twn-tier=\"Cấp Mệnh Định\"] .twn-inline-frame{font-size:.94em;vertical-align:0}@media(forced-colors:active){.twn-inline{color:CanvasText;background:none}}</style><span class=\"twn-inline\" data-twn-tier=\"$1\" title=\"$1\"><span class=\"twn-inline-frame twn-inline-left\" aria-hidden=\"true\"></span><span class=\"twn-inline-name\">$2</span><span class=\"twn-inline-frame twn-inline-right\" aria-hidden=\"true\"></span></span>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

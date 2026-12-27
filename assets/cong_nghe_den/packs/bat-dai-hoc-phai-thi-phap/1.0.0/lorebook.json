@@ -1,0 +1,53 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "displayIndex": 0,
+      "comment": "[DLC][Mở Rộng]Bát Đại Học Phái & Nguyên Lý Thi Pháp",
+      "disable": false,
+      "constant": true,
+      "selective": true,
+      "key": [],
+      "selectiveLogic": 0,
+      "keysecondary": [],
+      "scanDepth": null,
+      "vectorized": false,
+      "position": 1,
+      "role": null,
+      "depth": 4,
+      "order": 402,
+      "content": "Học lý ma pháp:\n  Tổng quan: |\n    Trải qua nhiều thế hệ, các pháp sư trong quá trình khám phá ma pháp đã dần hình thành nên vô số học thuyết. Dưới đây là lý luận được giới học thuật ma pháp đương đại công nhận rộng rãi, đồng thời cũng là nền tảng tri thức ảo thuật được giảng dạy tại Hiệp Hội Ma Pháp và các học viện ma pháp.\n\n  Nguyên lý thi pháp:\n    - Ý chí trao cho ma pháp mục đích, ma lực trao cho ma pháp sức mạnh, còn mô hình pháp thuật quyết định ma pháp tác động lên hiện thực như thế nào.\n    - Mô hình pháp thuật là cấu trúc thuật thức do người thi pháp dựa trên sự thấu hiểu của bản thân về thế giới và ma pháp mà dùng tinh thần kiến tạo nên để dẫn dắt dòng chảy ma lực. Chú văn, thủ ấn, phù văn và vật trung gian thi pháp đều có thể hỗ trợ kiến tạo và duy trì mô hình; người thi pháp thuần thục thường có thể giản lược, thậm chí bỏ qua một số công đoạn trong đó.\n    - Mô hình pháp thuật hoàn thiện đã trải qua suy diễn và kiểm chứng thực tiễn nhiều lần, cho phép người thi pháp nắm vững cách kiến tạo tái hiện ổn định hiệu quả pháp thuật tương ứng. Cải tiến mô hình sẵn có và sáng tạo mô hình mới là trọng tâm của nghiên cứu ma pháp; một số thành quả độc đáo còn được đặt theo tên người sáng tạo ra chúng.\n    - Việc duy trì pháp thuật phụ thuộc vào nguồn cung ma lực và sự ổn định của thuật thức. Giải trừ ma pháp có thể phá vỡ thuật thức đang vận hành, nhưng những sự vật đã tách khỏi sự duy trì ma lực mà tồn tại độc lập cùng hệ quả tự nhiên do pháp thuật gây ra thường vẫn được giữ lại.\n    - Bát Đại Học Phái được phân chia dựa trên nguyên lý ma pháp can thiệp hiện thực và định hướng nghiên cứu, giữa các phái thường có sự giao thoa. Cùng một mục đích có thể đạt được bằng pháp thuật của những học phái khác nhau, kèm theo điều kiện thi pháp, giới hạn và cách hóa giải cũng khác nhau.\n\n  Bát Đại Học Phái:\n\n    Học phái Biến Hóa:\n      Lý niệm: Vạn vật vốn như chính nó, còn ma pháp khiến điều ta nghĩ đi trước hiện thực.\n      Nguyên lý: |\n        Một cây sồi từ khi nảy mầm đến lúc khô héo trải qua vô số biến đổi về hình thái, kích thước và cấu tạo, nhưng vẫn luôn là cùng một cây sồi đó. Giả sử đốn hạ nó, chế thành bàn ghế, thuyền bè hay thậm chí một cây pháp trượng, vậy nó trở thành một sự vật khác từ khoảnh khắc nào?\n        Pháp sư Biến Hóa cho rằng vạn vật đều lưu giữ ghi chép về sự tồn tại của chính mình và mang quán tính duy trì sự toàn vẹn của bản thân. Hình thái, cấu tạo, tính chất cho đến mối liên hệ với thế giới bên ngoài đều được khắc ghi trong đó. Chỉ khi thấu tỏ điều gì làm nên bản thân một vật, mới biết để biến nó thành hình dung trong tâm trí thì cần viết lại điều gì và cần giữ lại điều gì.\n\n    Học phái Tố Năng:\n      Lý niệm: Vạn vật đều có thế của riêng nó; kẻ thấu lý lẽ có thể dùng sức nhỏ xíu mà lay chuyển núi sông.\n      Nguyên lý: |\n        Lôi đình tích tụ trong tầng mây, liệt hỏa say ngủ sâu trong lòng núi, dòng hải lưu ngầm ẩn dưới mặt biển tĩnh lặng — tất cả đều là sức mạnh hiện hữu khắp thế gian.\n        Pháp sư Tố Năng vừa có thể hóa ma lực bản thân thành nhiều dạng năng lượng, vừa giỏi quan sát thế vận của vạn vật, lấy ma lực làm ngòi dẫn để khơi dậy sức mạnh vượt xa bản thân, rồi mượn mô hình pháp thuật định hình và dẫn hướng dòng chảy của nó. Sức mạnh mà pháp sư đánh thức đôi khi vượt xa giới hạn họ có thể khống chế.\n\n    Học phái Phòng Hộ:\n      Lý niệm: Hễ có phân biệt trong ngoài, ắt có biên giới tồn tại.\n      Nguyên lý: |\n        Làn da ngăn cách máu thịt với thế giới bên ngoài, tường thành chia cắt đô thị với hoang dã, và giữa thế giới này với thế giới khác cũng tồn tại những giới hạn vô hình.\n        Pháp sư Phòng Hộ nghiên cứu việc thiết lập và duy trì biên giới, quy định cách sự vật trong và ngoài tác động qua lại lẫn nhau, khiến vật chất, sức mạnh hay cả ma pháp nhất định được đi qua, bị chặn đứng hoặc bị làm lệch hướng. Lớp phòng hộ càng tinh vi, càng đòi hỏi người thi pháp thấu hiểu những gì mình muốn dung nạp và khước từ.\n\n    Học phái Chú Pháp:\n      Lý niệm: Hễ có mối liên hệ, ắt có con đường để lần theo.\n      Nguyên lý: |\n        Vạn vật trên thế gian dẫu cách trở núi sông, thậm chí thuộc về những vị diện khác nhau, vẫn có thể liên kết với nhau qua tên gọi, huyết mạch, khế ước, biểu tượng và những giao thoa trong quá khứ.\n        Pháp sư Chú Pháp giỏi tìm kiếm, thiết lập và mở rộng những mối liên hệ ấy, vượt qua rào cản không gian để đưa sự vật phương xa giáng lâm nơi đây, hoặc chuyển sự vật bên cạnh tới phương kia. Độ sâu của mối liên hệ, tình cảnh ở đầu bên kia và mức độ hiểu biết về điểm đến đều ảnh hưởng tới thành bại của việc triệu hồi và truyền tống.\n\n    Học phái Tiên Tri:\n      Lý niệm: Hễ sự vật từng tồn tại, đều để lại dấu vết trên thế gian.\n      Nguyên lý: |\n        Vạn vật khi giao thoa với nhau đều để lại dấu vết, và những điều trong quá khứ cũng đang thai nghén vô số khả năng của tương lai. Pháp sư Tiên Tri mượn ma pháp mở rộng cảm tri bản thân, lần theo mối liên hệ hữu hình hoặc vô hình giữa các sự vật để dò xét bí mật, truy ngược dĩ vãng và dự kiến tương lai.\n        Dấu vết sẽ phai mờ theo năm tháng, mối liên hệ có thể bị che khuất hoặc gây hiểu lầm, còn tương lai lại không ngừng đổi thay theo lựa chọn của chúng sinh. Cách giải đọc những gì nhìn thấy xưa nay luôn là môn học vấn uyên thâm bậc nhất của Học phái Tiên Tri.\n\n    Học phái Ảo Tượng:\n      Lý niệm: Thế giới mà chúng sinh nhìn thấy đều bắt đầu từ cảm tri.\n      Nguyên lý: |\n        Ánh sáng, bóng tối, âm thanh, mùi hương và xúc giác tạo nên con đường giúp chúng sinh nhận thức thế giới. Pháp sư Ảo Tượng nghiên cứu cách sự vật chân thực hiển hiện trước giác quan, rồi dùng ma pháp tái hiện, che giấu hoặc bóp méo những biểu tượng đó.\n        Ảo tượng vừa có thể hiển hiện ra thế giới bên ngoài, vừa có thể chiếu thẳng vào giác quan của một đối tượng nhất định. Mức độ chân thực phụ thuộc vào sự thấu hiểu của người thi pháp đối với vật được nhào nặn và cơ chế cảm tri; những chi tiết bị bỏ sót thường trở thành sơ hở để nhìn thấu ảo tượng.\n\n    Học phái Hoặc Tâm:\n      Lý niệm: Dưới cùng một bầu trời sao, mỗi người đều sở hữu một thế giới của riêng mình.\n      Nguyên lý: |\n        Chúng sinh dùng ký ức để nhận thức sự vật, dùng tình cảm để trao cho nó ý nghĩa, rồi đưa ra lựa chọn giữa sự đan xen của dục vọng, niềm tin và lý trí.\n        Pháp sư Hoặc Tâm khám phá bí ẩn trong vận hành của tâm trí, mượn ma pháp cảm nhận, dẫn dắt hoặc chi phối suy nghĩ, tình cảm, ký ức và ý chí. Thuận theo tính tình và dục vọng sẵn có của mục tiêu thường đạt hiệu quả gấp đôi; càng can thiệp trái ngược với nhận thức sâu xa và niềm tin kiên định của họ thì càng dễ gặp phải sự kháng cự.\n\n    Học phái Tử Linh:\n      Lý niệm: Tim ngừng đập, linh hồn lìa khỏi thể xác — rốt cuộc cái chết bắt đầu từ khi nào?\n      Nguyên lý: |\n        Sinh mệnh, thể xác và linh hồn tuy nương tựa lẫn nhau, nhưng lại mang khả năng tồn tại độc lập. Sau khi máu thịt mục nát, linh hồn vẫn có thể vất vưởng nơi trần thế; sau khi linh hồn rời đi, di hài vẫn có thể cử động trở lại dưới sự thúc đẩy của năng lượng tiêu cực.\n        Pháp sư Tử Linh nghiên cứu sự luân chuyển và suy kiệt của sinh mệnh lực, sự tồn tại của linh hồn cùng mối liên hệ giữa nó với thể xác, từ đó nuôi dưỡng hoặc làm tàn lụi sinh mệnh, sai khiến vong linh, cảm triệu và xoa dịu vong hồn, thậm chí nối lại những liên kết đã bị cái chết cắt đứt.",
+      "useProbability": true,
+      "probability": 100,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delayUntilRecursion": false,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "extra": {},
+      "addMemo": true,
+      "matchPersonaDescription": false,
+      "matchCharacterDescription": false,
+      "matchCharacterPersonality": false,
+      "matchCharacterDepthPrompt": false,
+      "matchScenario": false,
+      "matchCreatorNotes": false,
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": null,
+      "automationId": "",
+      "ignoreBudget": false,
+      "outletName": "",
+      "triggers": [],
+      "characterFilter": {
+        "isExclude": false,
+        "names": [],
+        "tags": []
+      }
+    }
+  }
+}

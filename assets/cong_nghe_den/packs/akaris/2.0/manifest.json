@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "akaris",
+  "name": "Akaris — Thương Lưu Tinh Kiến",
+  "version": "2.0",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Akaris — Thương Lưu Tinh Kiến v2.0: 12 mục Lorebook chia thành 2 nhánh đối xứng — nhánh Thiện (6 mục bật mặc định) và nhánh Ác (6 mục tắt mặc định). Chỉ bật 1 nhánh khi chơi.",
+  "managedNamePrefixes": [
+    "[Akaris]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 12,
+    "expectedEnabledEntryCount": 6,
+    "managedNamePrefix": "[Akaris]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 12 mục Worldbook chia thành 2 nhánh song song: nhánh [Akaris Thiện] (6 mục ON mặc định) và nhánh [Akaris Ác] (6 mục OFF mặc định).",
+    "Khuyến nghị chỉ bật duy nhất 1 trong 2 nhánh (6 mục Thiện HOẶC 6 mục Ác) để tránh xung đột tính cách và tủ đồ.",
+    "Cả 2 hồ sơ nhân vật (uid=657625 và uid=380435) đều tương thích CharInfo-Manager v2 và giữ nguyên toàn bộ URL ảnh gốc."
+  ]
+}

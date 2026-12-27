@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "kieu-moc-tu-cau",
+  "name": "Kiều Mộc Tú Cầu",
+  "version": "1.0.0",
+  "description": "Nhân vật đồng hành Kiều Mộc Tú Cầu (Nhị Diệp), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Kiều Mộc Tú Cầu]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

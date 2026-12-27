@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "chu-thuat-tu-dai-chu-linh",
+  "name": "Chú Thuật Hồi Chiến - Tứ Đại Chú Linh Thiên Tai",
+  "version": "1.0.0",
+  "description": "Gói sự kiện Boss Tứ Đại Chú Linh Thiên Tai (Jogo, Hanami, Mahito, Dagon) kèm tổng cương quy tắc chiến đấu V4.3.4. Tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 5,
+    "expectedEnabledEntryCount": 5,
+    "managedNamePrefix": "[Tứ Đại Chú Linh]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

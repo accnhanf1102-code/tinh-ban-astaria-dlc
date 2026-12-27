@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "sanluoluo-hoc-vien-vu-tinh",
+  "name": "Sanluoluo — Học Viện Vụ Tinh",
+  "version": "1.2.0",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Nhân vật đồng hành Sanluoluo — Học Viện Vụ Tinh (Nhân Loại, v1.2.0, tác giả Mengxin OvO): 1 mục Lorebook EJS động tự đồng bộ kỹ năng/trang bị/túi đồ (uid=577988 bật mặc định), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Sanluoluo]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Sanluoluo]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi an toàn trên stat_data.partners_list, skills, equipment, inventory.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường 'Đài từ xuất hiện' và bảo toàn 100% URL ảnh gốc.",
+    "1 mục Lorebook uid=577988 kích hoạt bằng từ khóa Sanluo, Học Viện Vụ Tinh, khu học viện Triều Tịch, đoàn trưởng, phó bản, nhiệm vụ ẩn, chỉ huy.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

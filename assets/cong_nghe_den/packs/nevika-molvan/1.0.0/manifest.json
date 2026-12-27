@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nevika-molvan",
+  "name": "Nevika·Molvan",
+  "version": "1.0.0",
+  "description": "Nhân vật đồng hành Nevika·Molvan (Hậu duệ Gia tộc Molvan, Thứ Tịch Tử Linh Học Phái Học Viện Vụ Tinh), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Nevika Molvan]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

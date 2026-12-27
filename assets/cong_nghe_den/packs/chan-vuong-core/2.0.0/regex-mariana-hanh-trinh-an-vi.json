@@ -1,0 +1,17 @@
+{
+  "id": "2aa47ea4-db3f-4c42-8eb7-24933ef9ce18",
+  "scriptName": "Mariana · Ẩn ghi chép hành trình",
+  "findRegex": "/<!--\\s*<mariana_journey>[\\s\\S]*?<\\/mariana_journey>\\s*-->|<mariana_journey>[\\s\\S]*?(?:<\\/mariana_journey>|$)/g",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

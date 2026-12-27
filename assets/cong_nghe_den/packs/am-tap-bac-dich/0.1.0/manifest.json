@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "am-tap-bac-dich",
+  "name": "Ám Tạp Bác Dịch v0.1.0 (Rút Thẻ NPC & Thế Giới)",
+  "version": "0.1.0",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Ám Tạp Bác Dịch]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "8d9c4b2a-7e31-4f50-9b14-2a6e8c1d5f90",
+        "file": "script-am-tap-bac-dich-v0.1.0-vi.json",
+        "forceEnabled": true,
+        "label": "Động Cơ Ám Tạp Bác Dịch v0.1.0 (VI)"
+      }
+    ]
+  }
+}

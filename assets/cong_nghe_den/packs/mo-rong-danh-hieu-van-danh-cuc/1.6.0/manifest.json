@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-danh-hieu-van-danh-cuc",
+  "name": "Mở Rộng Danh Hiệu (Vạn Danh Cục)",
+  "version": "1.6.0",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 5,
+    "expectedEnabledEntryCount": 5,
+    "managedNamePrefix": "[Vạn Danh Cục]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "1e40553e-65fa-4786-a317-4ff690298430",
+        "file": "regex-title-notice.json",
+        "label": "Minh Bài Danh Hiệu Vạn Danh Cục (<title_notice>)"
+      },
+      {
+        "id": "8bd13d09-be1a-4608-8081-29e6bf9c122d",
+        "file": "regex-title-inline.json",
+        "label": "Màu Chữ Danh Hiệu Trong Chính Văn (<title_name>)"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

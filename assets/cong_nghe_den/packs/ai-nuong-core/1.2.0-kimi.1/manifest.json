@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ai-nuong-core",
+  "name": "Lõi AI Nương — Tiệc Trà Đám Mây",
+  "version": "1.2.0-kimi.1",
+  "exclusiveGroup": "system_core",
+  "mutuallyExclusiveWith": [
+    "alice-core",
+    "eyon-core",
+    "chan-vuong-core"
+  ],
+  "compatNotes": [
+    "Giữ nguyên phiên bản Raw chính xác: ai-nuong-core@1.2.0-kimi.1 (bản thử nghiệm trước preview-kimi gồm Kimi và tùy chỉnh đặt tên).",
+    "BẮT BUỘC giữ đồng bộ exclusiveGroup: \"system_core\" và danh sách mutuallyExclusiveWith đủ 3 lõi còn lại (\"alice-core\", \"eyon-core\", \"chan-vuong-core\") khớp với registry.json khi cập nhật từ Raw.",
+    "Tương thích 10/10 macro hệ thống V4.3.4 EN (system_name, system_core_name, system_core, fp_definition, leak_style, stairway_to_godhood_system_advantage, skill_acquisition_system_advantage, life_level_growth_system_advantage, exp_acquisition_system_advantage, resurrection_mechanism) qua cả setLocalVar(...) lẫn {{setvar::...::...}}.",
+    "Áp dụng tách QD1 gồm 2 entry constant: uid=0 (nội dung hệ thống, 0 <UpdateVariable>/[mvu_update]) và uid=1 ([mvu_update] self-contained EJS, đồng bộ _seeded với uid=0, tương thích MVU Zod 1.2.5).",
+    "script-teahouse.json giữ nguyên 2 URL gốc GitHub (Kuro-oxo/cloud-teahouse/preview-kimi/ và Kuro-oxo/cloud-teahouse-dlc/preview-kimi/) với tên file mã hóa RFC3986 percent-encoding, cùng 55/55 URL ảnh iili.io.",
+    "Đã nới 3 giới hạn Q11 cho tiếng Việt (ký tự dài hơn tiếng Trung): giới hạn mô tả lệnh/nhiệm vụ từ 500 lên 1000 ký tự.",
+    "Đã nhúng trực tiếp 2 gói cập nhật nóng nội dung đã Việt hóa (SFW v1.2.0-kimi.1 và DLC v1.2.0-kimi.2) vào script-teahouse.json để chặn content/channel-v2.json và pack.json tiếng Trung ghi đè từ GitHub (media nhị phân manifest.json, .webp/.png/.mp3 vẫn tải từ GitHub); đồng thời tự động xóa cache localStorage CN cũ (aigirls_lounge_content_pack_v1_preview_kimi:) khi khởi động và nới giới hạn chuỗi/mood tiếng Việt trong bộ kiểm tra pack."
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[DLC][Lõi Hệ Thống] Lõi AI Nương",
+    "conflictRules": [
+      {
+        "key": "base-he-thong-dinh-menh",
+        "namePatterns": [
+          "[Bản Gốc][Hệ Thống Định Mệnh]"
+        ],
+        "restoreOnMissingLedger": false
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a01",
+        "file": "regex-01.json",
+        "label": "[Lõi AI Nương] Dòng hội thoại"
+      },
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a02",
+        "file": "regex-02.json",
+        "label": "[Lõi AI Nương] Hội thoại đơn"
+      },
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a03",
+        "file": "regex-03.json",
+        "label": "[Lõi AI Nương] Hội thoại đôi"
+      },
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a04",
+        "file": "regex-04.json",
+        "label": "[Lõi AI Nương] Trường terminal"
+      },
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a05",
+        "file": "regex-05.json",
+        "label": "[Lõi AI Nương] Thẻ kết quả"
+      },
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a06",
+        "file": "regex-06.json",
+        "label": "[Lõi AI Nương] Báo cáo subagent"
+      },
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a07",
+        "file": "regex-07.json",
+        "label": "[Lõi AI Nương] Chủ–Phụ Chiến Đấu"
+      },
+      {
+        "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a08",
+        "file": "regex-08.json",
+        "label": "[Lõi AI Nương] Đánh dấu đặt tên"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "a9f72e10-8c34-4b1a-9d01-a191f15c0de1",
+        "file": "script-terminal.json",
+        "forceEnabled": true,
+        "label": "[DLC][Lõi AI Nương] Terminal AI Nương (VI)"
+      },
+      {
+        "id": "c7d41b9e-2f8a-4e11-9a63-88201f4c90b2",
+        "file": "script-teahouse.json",
+        "forceEnabled": true,
+        "label": "[DLC][Lõi AI Nương] Tiệc Trà Đám Mây — Bản Kimi v1.2.0-kimi.1 (VI)"
+      }
+    ]
+  }
+}

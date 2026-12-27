@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "chung-gioi-thap-cuc",
+  "name": "Chung Giới Thập Cực (Boss Thế Giới)",
+  "version": "0.6.0",
+  "description": "Gói mở rộng 10 Boss Thế Giới giáng lâm từ Tầng 6 Lv.22+, đếm ngược 6 tháng trên 10 khu vực V4.3.4, tương thích MVU Zod 1.2.5 và CharInfo-Manager VI. Gồm 12 mục Lorebook (11 bật mặc định + 1 bản vá tùy chọn tắt mặc định), chạy song song với Fiona hoặc Sa Bàn Chiến Thuật.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 14,
+    "expectedEnabledEntryCount": 12,
+    "managedNamePrefix": "[Chung Giới Thập Cực]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

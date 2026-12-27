@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bac-canh-mo-rong-northgard",
+  "name": "Bắc Cảnh Mở Rộng — Northgard",
+  "version": "1.1.2",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 24,
+    "expectedEnabledEntryCount": 24,
+    "managedNamePrefix": "[DLC][Bắc Cảnh Mở Rộng]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

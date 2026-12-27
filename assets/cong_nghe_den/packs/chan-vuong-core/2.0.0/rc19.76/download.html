@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#131f29">
+<title>Lõi Chân Vương · Cài đặt &amp; Tải xuống (CTM)</title>
+<meta name="description" content="Gói Việt hóa Lõi Chân Vương RC19.76 (2.0.0) tự host cục bộ qua Công Nghệ Đen CTM, cùng Cơ Nguyệt gặp gỡ bảy vị Anh Linh Quán Miện.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#e7c695;--milk:#fff1d3;--rule:#d4af7252;--navy:#101d26;--ink:#3c2e22;--book:"Noto Serif", "Cormorant Garamond", "Be Vietnam Pro", serif;--sans:"Be Vietnam Pro", "Inter", system-ui, sans-serif}
+body{margin:0;background:radial-gradient(ellipse at bottom,#253a42,transparent 75%),var(--navy);color:var(--milk);font:16px/1.7 var(--sans);min-height:100vh}
+a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid #ea9932;outline-offset:4px}
+svg{display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;width:1.25em;height:1.25em;flex:none}
+.wrap{width:min(1080px,89vw);margin:auto}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#15232c}
+.hero:before,.hero:after{content:"";inset:0;position:absolute;z-index:-1}
+.hero:before{background:url('https://trueking-core.pages.dev/assets/068e210b7147a19b9bcaee6b68746fa0f1dc30ccc072b2d23e830c26cadd09fd.webp') 50% 54% / cover;filter:saturate(.88)}
+.hero:after{background:linear-gradient(90deg,#0a1620f5 0%,#111d27da 25%,#121c2599 52%,#171d2512 82%),linear-gradient(180deg,#07131dc9,transparent 36%,#0c192226 67%,#101d26 100%)}
+header,.brand,nav,nav a,.eyebrow,.action,.heading,footer,.byline,.guide,.aux{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{height:76px;border-bottom:1px solid var(--rule);position:relative;z-index:2}
+.brand{gap:12px;font:600 17px var(--book);letter-spacing:.16em;color:var(--gold)}
+.brand svg{width:42px;height:42px}
+nav{gap:30px;font-size:15px}
+nav a,.guide,.aux{gap:9px}
+nav svg,.guide svg{color:var(--gold)}
+nav a:hover,.guide:hover,footer a:hover,.aux a:hover{color:#ffdea1;text-decoration:underline;text-underline-offset:6px}
+.intro{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(370px,49vh,500px);padding:48px 0 102px}
+.portrait{position:absolute;z-index:-1;height:111%;width:51%;right:0;bottom:-13%;object-fit:contain;object-position:50% 0;mask-image:linear-gradient(#000 71%,transparent 98%);filter:drop-shadow(0 10px 25px #070f1b66)}
+.eyebrow{font:14px var(--sans);text-transform:uppercase;color:var(--gold);letter-spacing:.12em;gap:12px}
+.eyebrow:before,.byline:after{content:"";height:1px;background:linear-gradient(90deg,#dfbc80,transparent);width:90px}
+.eyebrow:before{width:38px;transform:rotate(180deg)}
+h1,h2,p,ol{margin:0}
+h1{font:700 clamp(66px,6.3vw,90px)/1.22 var(--book);letter-spacing:.12em;margin:12px 0 20px;text-shadow:0 3px 16px #141318}
+.byline{color:var(--gold);gap:10px;font:600 17px var(--book);letter-spacing:.18em;margin-bottom:9px}
+.words{font:18px/1.85 var(--book);color:#fff6e5;text-shadow:0 2px 8px #020d1b;max-width:27em;letter-spacing:.04em;text-wrap:pretty}
+.guide{font-size:15px;color:var(--gold);margin-top:17px;width:fit-content}
+.download{isolation:isolate;position:relative;margin-top:-68px}
+.columns{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:24px}
+.edition{--color:#1b514f;--deep:#113d3c;position:relative;background:linear-gradient(115deg,#f4e6c9,#fffaea 51%,#efe0c1);border-radius:5px;box-shadow:0 16px 30px #010a1229,inset 0 0 32px #a2632310;color:var(--ink);padding:30px 34px 25px}
+.edition:after{position:absolute;content:"";pointer-events:none;inset:7px;border:1px solid #b9945d80;outline:1px solid #b9945d45;outline-offset:3px}
+.edition.windows{--color:#81402e;--deep:#652f23}
+.heading{gap:17px;margin-bottom:13px}
+.symbol{width:51px;height:51px;display:grid;place-items:center;color:var(--color);border:1px solid #bb9557;border-radius:50%;outline:1px solid #be985e66;outline-offset:3px;margin:3px}
+.symbol svg{height:32px;width:32px;stroke-width:1.3}
+h2{font:700 29px/1.35 var(--book);letter-spacing:.045em;color:var(--color)}
+.sub{font-size:13px;color:#755631;letter-spacing:.04em}
+.blurb{font-size:15px;line-height:1.8;min-height:3.6em;text-wrap:pretty}
+.action{padding:13px 16px;margin:20px 0 0;gap:10px;justify-content:center;font:600 17px/1.6 var(--sans);box-shadow:inset 0 0 0 3px var(--deep),inset 0 0 0 4px #efcf8966,0 3px 4px #54331029;background:linear-gradient(var(--color),var(--deep));color:#fff4d7;border-radius:4px;transition:filter .2s}
+.action:hover{filter:brightness(1.16)}
+.action small{font:14px var(--sans);letter-spacing:.04em;padding-left:14px;border-left:1px solid #f6dba56e;color:#f6dba5}
+details{font-size:15px}
+summary{list-style:none;cursor:pointer;color:var(--color);font-weight:600;display:flex;align-items:center;justify-content:space-between;padding:14px 0 0}
+summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .2s}
+details[open] summary svg{transform:rotate(180deg)}
+details[open] summary{padding-bottom:11px;border-bottom:1px solid #c1a06570}
+ol{padding:13px 0 0 1.4em}li{padding-left:.25em;margin:.32em 0}li::marker{font:italic bold 16px var(--book);color:var(--color)}
+details a{color:var(--color);text-decoration:underline;text-underline-offset:3px}
+.prep{display:flex;align-items:baseline;gap:18px;font-size:14px;color:#e0dece;margin:26px auto 24px;line-height:1.9}
+.prep b{font:600 16px var(--book);color:var(--gold);white-space:nowrap;letter-spacing:.08em}
+footer{font-size:14px;padding:18px 0 26px;color:#dcc69f;border-top:1px solid var(--rule);gap:18px;flex-wrap:wrap}
+.aux{gap:24px;flex-wrap:wrap}
+@media(max-width:960px){
+ .wrap{width:93vw}.words{max-width:47vw}.edition{padding:26px 25px 21px}.columns{gap:15px}.action{font-size:15px;padding:14px 8px;gap:7px}.action small{font-size:13px;padding-left:8px}h2{font-size:25px}.portrait{right:-3%}
+}
+@media(max-width:740px){
+ .wrap{width:91vw}header{height:59px}.brand{font-size:14px;gap:6px}.brand svg{width:30px}
+ nav{gap:13px;font-size:13px}nav a{gap:5px}
+ .intro{min-height:310px;padding:34px 0 66px}
+ .portrait{height:auto;width:64vw;right:-14vw;bottom:-27px;max-height:102%;object-position:center bottom}
+ .hero:after{background:linear-gradient(90deg,#0e1b27ee 14%,#0e1b2799 48%,#09111b10 82%),linear-gradient(0deg,#101d26,transparent 40%,#0b15208f)}
+ .eyebrow{font-size:12px;letter-spacing:.04em;gap:6px}.eyebrow:before{display:none}
+ h1{font-size:clamp(36px,10vw,62px);letter-spacing:.05em;margin:9px 0 17px}
+ .words{font:16px/1.72 var(--book);max-width:51vw;letter-spacing:0}.byline{font-size:15px}
+ .guide{margin-top:12px;font-size:14px}
+ .columns{grid-template-columns:1fr}.download{margin-top:-43px}.edition{padding:23px 25px 19px}
+ .heading{margin-bottom:8px;gap:14px}.blurb{min-height:0;font-size:14px}
+ .symbol{width:43px;height:43px}.symbol svg{width:27px;height:27px}.action{margin-top:13px;font-size:16px}
+ .prep{display:block;margin:21px auto}.prep b{display:block;margin-bottom:4px}
+ footer{font-size:13px;gap:13px}.aux{gap:17px}
+}
+@media(max-width:490px){nav svg,.brand span,.wide{display:none}.portrait{right:-17vw;width:68vw;bottom:-6px}.words{max-width:53vw}.eyebrow{font-size:11px}.edition h2{font-size:23px}}
+@media(max-width:370px){.action{font-size:14px}.edition{padding:22px 19px 20px}.heading{gap:10px}.action small{font-size:12px}.words{font-size:15px}.edition h2{font-size:21px}}
+@media(min-width:741px) and (max-height:520px){
+ header{height:47px}.intro{min-height:215px;padding:12px 0 40px}h1{font-size:42px;margin:3px 0 6px}.byline{font-size:14px;margin-bottom:2px}.words{font:14px/1.6 var(--book)}.guide{margin-top:5px;font-size:13px}.portrait{height:112%;right:-1%}.download{margin-top:-26px}.edition{padding:16px 21px 15px}.heading{gap:12px;margin-bottom:5px}h2{font-size:22px}.symbol{width:36px;height:36px}.symbol svg{width:23px;height:23px}.blurb{font-size:13px;line-height:1.55;min-height:3.1em}.action{margin-top:7px;padding:9px 6px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="display:none" aria-hidden="true">
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 2 2 5V20Q7 17 12 21Q17 17 22 20V5Q17 2 12 6V21"/></symbol>
+<symbol id="letter" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="2"/><path d="m3 7 9 7 9-7m-18 11 6-6m12 6-6-6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+<div class="hero">
+<header class="wrap">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="m5 16 9 10L24 8l10 18 9-10-5 19Q24 31 10 35ZM11 39Q24 35 37 39M8 28l7 2 3-11M40 28l-7 2-3-11M24 19l3 5-3 5-3-5Z"/><path d="M24 1v5m-2.5-2.5h5M3 10v4m-2-2h4m40-2v4m-2-2h4"/></svg><span>Quán Miện Gai</span></div>
+<nav aria-label="Chuyên mục đặc biệt">
+<a href="https://kulsetiid.github.io/true-king-roster/promo/christmas-guide-20261225.html" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#book"/></svg>Hướng dẫn của Cơ Nguyệt ↗</a>
+<a href="https://kulsetiid.github.io/true-king-roster/promo/christmas-letters-20261225.html" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#letter"/></svg>Bảy Bức Thư ↗</a>
+</nav>
+</header>
+<div class="wrap intro">
+<img class="portrait" src="https://trueking-core.pages.dev/assets/7cec004080242aa718695684565876f6d95eda45b512ebf887703108d8677f56.webp" alt="Cơ Nguyệt ngồi bên lò sưởi" fetchpriority="high">
+<div>
+<div class="eyebrow">SillyTavern · V0.3.105-RC19.76</div>
+<h1>Lõi Chân Vương</h1>
+<div class="byline">✦ Cơ Nguyệt</div>
+<p class="words">Ngài đã trở về rồi. Bản Việt hóa RC19.76 (2.0.0) được tự host cục bộ qua Công Nghệ Đen CTM.<br class="wide"> Mã nguồn, dữ liệu và giao diện đều chạy trên máy bạn; ảnh WebP vẫn tải theo nhu cầu từ máy chủ ảnh gốc.</p>
+<a class="guide" href="https://kulsetiid.github.io/true-king-roster/promo/christmas-guide-20261225.html#setup" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#book"/></svg>Lần đầu ghé thăm? Xem hướng dẫn cài đặt ↗</a>
+</div></div></div>
+<main class="wrap download" aria-label="Tải xuống &amp; Cài đặt">
+<div class="columns">
+<section class="edition">
+<div class="heading"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M10 23H8a6 6 0 1 1 0-12 9 9 0 0 1 17 2 5 5 0 1 1 0 10h-3M16 15v13m-5-5 5 5 5-5"/></svg></span><div><h2>Bản tự host CTM (VI)</h2><p class="sub">PC · Điện thoại · Server_Local :6630</p></div></div>
+<p class="blurb">Quản lý trực tiếp bởi Công Nghệ Đen (CTM) — Worldbook và 13 Regex được cài đặt đồng bộ, không tự động cập nhật nóng từ máy chủ ngoài.</p>
+<a class="action" download="script-chan-vuong-rc1976-loader-vi.json" href="../script-chan-vuong-rc1976-loader-vi.json"><svg aria-hidden="true"><use href="#save"/></svg>Tải trình nạp cục bộ VI<small>JSON · CTM 2.0.0</small></a>
+<details><summary>Cách kích hoạt trong SillyTavern<svg aria-hidden="true"><use href="#down"/></svg></summary>
+<ol><li>Khởi động <b>Server_Local</b> (cổng mặc định <code>127.0.0.1:6630</code>) và bật gói <b>chan-vuong-core@2.0.0</b> trong Công Nghệ Đen CTM.</li>
+<li>Mở thẻ nhân vật Thiên Chương Định Mệnh, làm mới trang và nhấn Tiểu Trợ Thủ. Nếu dùng trình nạp thủ công, nhập JSON ở nút trên vào Tavern Helper.</li>
+<li>Mỗi phiên SillyTavern chỉ nên bật một Lõi Chân Vương duy nhất (dùng chung UUID gốc). Trên điện thoại vui lòng xoay ngang màn hình.</li></ol>
+</details>
+</section>
+<section class="edition windows">
+<div class="heading"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="18" rx="2"/><path d="M12 23v4m8-4v4M8 27h16M3 19h26m-10-5 3-3-3-3m-6 0-3 3 3 3"/></svg></span><div><h2>Gói gốc tham khảo</h2><p class="sub">Windows 64-bit · Bản phát hành gốc</p></div></div>
+<p class="blurb">Dùng nếu bạn muốn tải toàn bộ ảnh gốc từ trang phát hành của tác giả (bản tiếng Trung). Bản Việt hóa CTM đã tự host đầy đủ mã nguồn cục bộ.</p>
+<a class="action" href="https://github.com/kulsetiid/true-king-roster/releases/download/v3-rc19.76-20261224/TrueKing-V3-RC19.76-Crown-Windows-x64.zip"><svg aria-hidden="true"><use href="#save"/></svg>Xem gói gốc Windows<small>ZIP · 1.18 GB</small></a>
+<details><summary>Lưu ý tương thích bản Việt hóa<svg aria-hidden="true"><use href="#down"/></svg></summary>
+<ol><li>Bản gốc Windows chứa ngôn ngữ tiếng Trung và kết nối cổng <code>4209</code> riêng, không cần cài kèm khi đang dùng gói CTM Việt hóa.</li>
+<li>Bản Việt hóa <code>2.0.0</code> giữ nguyên 716 URL ảnh WebP từ <code>trueking-core.pages.dev</code> và có bộ nhớ đệm ảnh 128 MB.</li>
+<li>Lịch sử trò chuyện, FP và cấu hình API luôn được lưu trong SillyTavern của bạn.</li></ol>
+<p>Tham khảo nguồn phát hành tại <a href="https://github.com/kulsetiid/true-king-roster/releases/tag/v3-rc19.76-20261224" target="_blank" rel="noopener">trang GitHub Release ↗</a>.</p>
+</details>
+</section>
+</div>
+<div class="prep"><b>Trước khi bắt đầu</b><p>Cần có Tavern Helper, EjsTemplate, MVU Zod 1.2.5 và thẻ nhân vật tương thích. Tự cấu hình kết nối mô hình AI.<br>Chỉ bật một phiên bản Lõi Chân Vương mỗi lúc; hãy sao lưu bản lưu và bản phát lại trước khi chuyển phiên bản.</p></div>
+</main>
+<footer class="wrap"><a href="https://kulsetiid.github.io/true-king-roster/promo/christmas-guide-20261225.html#sugar">✦ Điều ước Cơ Nguyệt thêm 8 điều ước mới ›</a>
+<div class="aux"><a href="index.html">Xem trước Cô Nhi Viện</a><a href="../script-chan-vuong-rc1976-loader-vi.json">Trình nạp cục bộ</a><a href="https://github.com/kulsetiid/true-king-roster/releases/tag/v3-rc19.76-20261224">Phát hành &amp; Kiểm tra ↗</a></div>
+</footer>
+</body>
+</html>

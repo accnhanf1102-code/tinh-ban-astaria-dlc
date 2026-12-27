@@ -1,0 +1,1532 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-27T05:39:01.536Z",
+  "version": "1.1.2",
+  "packCount": 99,
+  "coverCount": 39,
+  "summary": {
+    "fileCount": 379,
+    "totalBytes": 58337190,
+    "totalMB": 55.63,
+    "maxFile": "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js",
+    "maxBytes": 4712714
+  },
+  "files": {
+    "_headers": {
+      "bytes": 613,
+      "sha256": "e6c7a3c320ba9758a47ca174783dc7cd532333568bc81a80a43fd4c3d0f0116d"
+    },
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "assets/cong_nghe_den/catalog-guides.json": {
+      "bytes": 255269,
+      "sha256": "4a74348c4edc11fddab7bde68e66ebd6a5ee9e96b814b84373af9f6507a817d0"
+    },
+    "assets/cong_nghe_den/covers/akaris.webp": {
+      "bytes": 160844,
+      "sha256": "0351d6eb3d832c1e47a5ea4584318c0019a14d4217ec4e8f84460cd4ca475a9b"
+    },
+    "assets/cong_nghe_den/covers/am-tap-bac-dich.webp": {
+      "bytes": 37408,
+      "sha256": "3fb1ebf9adf0ab77a99dfaf15b0eb35ab0397d9b9d2a76ca91701767ae1faed5"
+    },
+    "assets/cong_nghe_den/covers/artoria-caster.webp": {
+      "bytes": 152008,
+      "sha256": "e3379161442cd8fd412288311634d826b6e72a249c699d80bca7b76dd7a267fb"
+    },
+    "assets/cong_nghe_den/covers/bac-canh-mo-rong-northgard.webp": {
+      "bytes": 136124,
+      "sha256": "91b9ee922e7e3b892b1287f60bea7512a18c023a1ccabea83df8527cb9d0900b"
+    },
+    "assets/cong_nghe_den/covers/che-do-giai-cap-tang-bac.webp": {
+      "bytes": 180942,
+      "sha256": "2bbc8bae5571d163ad1c8d502d28979aa948bb36fd611cbd997f04cc2d8962e2"
+    },
+    "assets/cong_nghe_den/covers/cuong-hoa-tang-bac-sinh-menh.webp": {
+      "bytes": 86052,
+      "sha256": "624f340108bba2e9a76580904a313ab32fcc1ed2bef82a0ce98ef0daed17efe0"
+    },
+    "assets/cong_nghe_den/covers/dai-luc-nam-thap-tu.webp": {
+      "bytes": 224206,
+      "sha256": "23414468260b555a1380963aa485cfd1d1def1fc4cf385460a4923078d227da7"
+    },
+    "assets/cong_nghe_den/covers/dao-dien-dai-cuong.webp": {
+      "bytes": 132804,
+      "sha256": "8f59de6354d2dba6a07b0e3d94c01285298d709bbc5624d0f01f5442eba14049"
+    },
+    "assets/cong_nghe_den/covers/doi-bat-no-le-hac-thu.webp": {
+      "bytes": 105256,
+      "sha256": "9db919ae993153460af5a18dc200da8bf1a45a69c437b2737d8de145e871bd1c"
+    },
+    "assets/cong_nghe_den/covers/dolores-ca-co-thuan-bach.webp": {
+      "bytes": 85110,
+      "sha256": "1224fe55d9c7416fc5feb293a61657061f7cf256030c5e67731eef567898349d"
+    },
+    "assets/cong_nghe_den/covers/hat-giong-anh-sang.webp": {
+      "bytes": 167680,
+      "sha256": "73ce372c242fd38387e88e0f909132cab50e1236fe6f008a346a233a302f9324"
+    },
+    "assets/cong_nghe_den/covers/ho-so-quoc-sach.webp": {
+      "bytes": 22320,
+      "sha256": "0b038df444c2266b5858a4aa33db70703984668dbc7d0d0ff92283520a826835"
+    },
+    "assets/cong_nghe_den/covers/hoc-vien-thap-dong-ho-nhan-vat.webp": {
+      "bytes": 159630,
+      "sha256": "27bf8271209b73408d76f0544bd4d208190a4e96b014274bbda97a1cd22a338f"
+    },
+    "assets/cong_nghe_den/covers/hoc-vien-vu-tinh-nhan-vat.webp": {
+      "bytes": 115316,
+      "sha256": "74e71e2b2d17b0282418b31d271c5ce784500bdf9f9a1d2c9f87af62020cf149"
+    },
+    "assets/cong_nghe_den/covers/hoshino-hikari.webp": {
+      "bytes": 118556,
+      "sha256": "a41ae30bc0290c593984b408d9e8fdd5331c605e569429f1b2ecb8eb473a651d"
+    },
+    "assets/cong_nghe_den/covers/ignota-than-quyen-gia.webp": {
+      "bytes": 60646,
+      "sha256": "3138f7f53ec9e08a34eac454a4eb17ddf26909cd5d6b236dabace204ea765fab"
+    },
+    "assets/cong_nghe_den/covers/iris-loretta-de-vere.webp": {
+      "bytes": 150550,
+      "sha256": "cc715b80e57b371fd16c7260f70afa2e77ab16fcbe58cb096f204d0e795ab8f0"
+    },
+    "assets/cong_nghe_den/covers/kephalia.webp": {
+      "bytes": 149538,
+      "sha256": "c67e6f3c69ef0ab0dcfc6262ebc939c44e9bf5a8872d62431c91bbe4503263ac"
+    },
+    "assets/cong_nghe_den/covers/kho-chua-combatpro.webp": {
+      "bytes": 47398,
+      "sha256": "f6728bb7baf2c4aaa33e9f57d3eb9b41fe9239bea91d86fe658dcba9830c9c96"
+    },
+    "assets/cong_nghe_den/covers/lila-nu-tu-te-tarot.webp": {
+      "bytes": 34780,
+      "sha256": "34a8396564d349724cbd0e2415dfbab82ca0a360781220015ebc05730cb4ba9e"
+    },
+    "assets/cong_nghe_den/covers/lilium-camellia.webp": {
+      "bytes": 131320,
+      "sha256": "8dbb20a74b40752331d45c599637304792ca442947f3014b6a88005a4f4bf562"
+    },
+    "assets/cong_nghe_den/covers/long-co-mo-rong.webp": {
+      "bytes": 115104,
+      "sha256": "a500aa27805c677aca57be7ed6b22e19da7cfb0fdb03982a7863bc07cd49135d"
+    },
+    "assets/cong_nghe_den/covers/ma-vuong-alna.webp": {
+      "bytes": 59470,
+      "sha256": "69b36afbb07b0499490f2bc6369265dd00965b3aa5dad38ace05b188d547facd"
+    },
+    "assets/cong_nghe_den/covers/masha-lu-cuu-cuoi-cung.webp": {
+      "bytes": 89490,
+      "sha256": "491c82f0c6452221a925678defcf888b51d9c58d2e0e89342d23ba4519b1fd15"
+    },
+    "assets/cong_nghe_den/covers/niduo-anh-trang-tarot.webp": {
+      "bytes": 127218,
+      "sha256": "68911e18567e112a4640c1a9297bb8996c40c289c7a0b01c327af7452f07cd38"
+    },
+    "assets/cong_nghe_den/covers/nu-than-nghien-ruou-van-huan-nhi.webp": {
+      "bytes": 154164,
+      "sha256": "dd19adb76b474dc6f80a7d7909b323b5fa76c76f1836edc6a8595e2d09b7158a"
+    },
+    "assets/cong_nghe_den/covers/odette-wach-suc-manh-tarot.webp": {
+      "bytes": 128740,
+      "sha256": "3f0b560b753d958e9ebfba2a12899fe2e2176651bd0fbc32cda6f1f0ed2423f8"
+    },
+    "assets/cong_nghe_den/covers/persephone-huyet-toc-luyen-kim.webp": {
+      "bytes": 148766,
+      "sha256": "f4baec5b2bdc85291e5ed76d41d0a0ed96ed22fda75c2637d680370fe7a1de4e"
+    },
+    "assets/cong_nghe_den/covers/sanluoluo-hoc-vien-vu-tinh.webp": {
+      "bytes": 151924,
+      "sha256": "65976c6527ed59627868fec3dedc17ebd782b0c5bb02496d4dc1ee4db9b7a3c4"
+    },
+    "assets/cong_nghe_den/covers/tam-trieu-pho.webp": {
+      "bytes": 75246,
+      "sha256": "b6a00f6817a27fb2883bfbc5fdd66620c5495d7907ec3566978833cead540d13"
+    },
+    "assets/cong_nghe_den/covers/thiet-bi-dau-cuoi-astaria.webp": {
+      "bytes": 118194,
+      "sha256": "727d8b78cba2a04411c3da1ede7f2e550d3fb7cc47c32462072b1579e3a61226"
+    },
+    "assets/cong_nghe_den/covers/thoi-hi.webp": {
+      "bytes": 126462,
+      "sha256": "0fbb4a080327cc0259e525fd2d2bb5066298a7c7cb6b16762a0862eb4035b147"
+    },
+    "assets/cong_nghe_den/covers/titania-silvana-laurent.webp": {
+      "bytes": 156208,
+      "sha256": "d3305fca3f41cb93aafde652be46571db1845e5a3f61a6591425fc60e66823fb"
+    },
+    "assets/cong_nghe_den/covers/tuyen-tap-phan-dien.webp": {
+      "bytes": 71826,
+      "sha256": "6f2cdb88e9977422d0af30d7486b181832d68734149551f7791dd1bd1d389e53"
+    },
+    "assets/cong_nghe_den/covers/ty-muoi-xac-song-di-gioi.webp": {
+      "bytes": 162278,
+      "sha256": "4d1b06db32f98cfc63cfb967803db93b7a25bd1deda9043a169260e7462295b2"
+    },
+    "assets/cong_nghe_den/covers/tylphy-phi-cong-at-chu-bai.webp": {
+      "bytes": 110290,
+      "sha256": "b207490056e42727e95136cb4e4ec859814f096415845312d800087f144cbb98"
+    },
+    "assets/cong_nghe_den/covers/vuong-do-mo-rong-aethergard.webp": {
+      "bytes": 72250,
+      "sha256": "24e047b26ee6389828cfbe559062613e6997e21561cc5d6bb9127a8f0f3996fe"
+    },
+    "assets/cong_nghe_den/covers/xia-dao-su-tieu-ma-nu.webp": {
+      "bytes": 125330,
+      "sha256": "44a037e9294b63ea5ef27e8d22b1abca51fa3dccccdfba437355db756e5cc293"
+    },
+    "assets/cong_nghe_den/covers/xuong-luyen-kim-ryza.webp": {
+      "bytes": 114736,
+      "sha256": "7b5d669a48ad845db164c26eb1024dce1b878c34dacd317292a488cafd07d3a0"
+    },
+    "assets/cong_nghe_den/manager/1.1.2/index.js": {
+      "bytes": 360358,
+      "sha256": "44fec40264e14d5a8527df3f045578dd55d6bbeba104403f120fad98c704b056"
+    },
+    "assets/cong_nghe_den/packs/aetheren-than-minh/1.0.0/lorebook.json": {
+      "bytes": 6026,
+      "sha256": "7ee4378c6795b96779a72c5fc8d1f2075d61db0d344849c1018b534ff41d7113"
+    },
+    "assets/cong_nghe_den/packs/aetheren-than-minh/1.0.0/manifest.json": {
+      "bytes": 1167,
+      "sha256": "fdcbaf45cfbb3efba44666ba3c5f9a5210122dad5ad2e32b730da56f05aa5d34"
+    },
+    "assets/cong_nghe_den/packs/aetheren-than-minh/1.0.0/regex-464f4523-9e4b-5148-9622-cc930cacda20.json": {
+      "bytes": 67646,
+      "sha256": "780d74ada82b1c1bcf72d4decb1bc57524858d907aa41e4166507c29191e61f7"
+    },
+    "assets/cong_nghe_den/packs/aetheren-than-minh/1.0.0/regex-a29f138f-5ca2-5861-aa43-a2cfd8b8aec8.json": {
+      "bytes": 69354,
+      "sha256": "9fad1e9de7a62b70cd5d8ffabb12a1ce3ee247bc6d11c28b7616fb6de9410297"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/lorebook.json": {
+      "bytes": 161223,
+      "sha256": "f0439460b3870e129f4b9d6c919d64a4fbdf393c0abf13a1866777f6237dbfe6"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/manifest.json": {
+      "bytes": 4481,
+      "sha256": "bc1c8150c1d41d9468efa678285757db929b9a7d2ae821a711b4f6f5c9b66fcd"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-01.json": {
+      "bytes": 1589,
+      "sha256": "9e6f0c9d9a5e3b95da0da5f72278c60f6b70156ea92487a9cd22695f45296387"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-02.json": {
+      "bytes": 193301,
+      "sha256": "7c553e65dde0263a262f229213b3869c0a44cc1754b6645ccc5dcf33f017707d"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-03.json": {
+      "bytes": 257480,
+      "sha256": "7f376d13aade87931db0c09570f2dcfadcc03ff57cc0d6df13993cee0d9f57a4"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-04.json": {
+      "bytes": 658,
+      "sha256": "c4a15115c9daf3c62430aa72e5f3dfeeb6b15257877c796a35ea1f42551049ca"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-05.json": {
+      "bytes": 59530,
+      "sha256": "9528a84d49f633001d29f8828eaac5d338bcb39c45aa9da74303725dbfa7c992"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-06.json": {
+      "bytes": 65316,
+      "sha256": "88a7dea67223c5c736bc4a35c82e8dac245e7b4dd229490b41992ba92404bd2c"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-07.json": {
+      "bytes": 45263,
+      "sha256": "7a913805cd771c1bcf77ad4b540aea617f756456d374396f013ae5188ce98bfb"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/regex-08.json": {
+      "bytes": 14944,
+      "sha256": "364f8e144151e30f52531ee013d5690a94fc2247e5522be4667493c490927e6a"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/script-teahouse.json": {
+      "bytes": 1118816,
+      "sha256": "626dbc93985369b536e3ef7eedfefabdf44e0d885fc0059756a2dbf02070ac6e"
+    },
+    "assets/cong_nghe_den/packs/ai-nuong-core/1.2.0-kimi.1/script-terminal.json": {
+      "bytes": 182711,
+      "sha256": "9e170bad40f494368f6628b400f8be0e591e6b26091110e925bcbaf736b9dbe5"
+    },
+    "assets/cong_nghe_den/packs/akaris/2.0/lorebook.json": {
+      "bytes": 69664,
+      "sha256": "dbaff20081203a24646d1e1674ed1d4e2b770d830bec1616d50f6e09e156a6be"
+    },
+    "assets/cong_nghe_den/packs/akaris/2.0/manifest.json": {
+      "bytes": 1397,
+      "sha256": "e4b91241a7719307d1cfcaefcf4da744580ac210a9d9a6f1859877d4dc24712d"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/lorebook.json": {
+      "bytes": 125128,
+      "sha256": "521ccea310ed13f0d224d73411a82cf582018b28d87584a3b7ee262160a968c9"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/manifest.json": {
+      "bytes": 2808,
+      "sha256": "27670b414913ee39b8743b41bc12350af2f64b2bf54c01c46b60d657feb6e2e8"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/regex-alice-ac-mong-linh-xam-nhap-vi.json": {
+      "bytes": 4237,
+      "sha256": "2142e1db05cff1405de86e832b6779203c0855407b0275d58bd8fb0b38ef772c"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/regex-alice-doi-thoai-vi.json": {
+      "bytes": 85084,
+      "sha256": "3233f891bbc9bd5b36b8bca359e8fb6f74be8bffdae9bcc53e5b1ef3ddb26d17"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/regex-alice-rut-the-vi.json": {
+      "bytes": 20990,
+      "sha256": "efa63c105d98ad2bced29686afe12e8f86a43997a4beef70ed878d71b9cd660f"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/regex-alice-sach-dong-thoai-vi.json": {
+      "bytes": 4277,
+      "sha256": "4429c7cf542e56f7d1c9795f0760c4f12e85f17bb976c89fe15742455386c211"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/regex-alice-sat-y-vi.json": {
+      "bytes": 2232,
+      "sha256": "03e08a83f8b20c734ed8b5e701988c915b64d17fb659d83a630035cf6f93a10a"
+    },
+    "assets/cong_nghe_den/packs/alice-core/1.0.1/script-alice-sen-v2.1-vi.json": {
+      "bytes": 133562,
+      "sha256": "1f7f1e66415c493825cf38ee63b24fac6e86aed1e17dbbcce7ae76cdf1ec5813"
+    },
+    "assets/cong_nghe_den/packs/am-anh-shadow-engine/1.0.0/lorebook.json": {
+      "bytes": 106255,
+      "sha256": "9da8e2a607e1ebd7a17e56c75851184ea0e3a24ef77983bafdf8ced52333677d"
+    },
+    "assets/cong_nghe_den/packs/am-anh-shadow-engine/1.0.0/manifest.json": {
+      "bytes": 1879,
+      "sha256": "43259c11a7c8385bab9138f8f12f6ad97952568ec7117da5dab794db5ee09d10"
+    },
+    "assets/cong_nghe_den/packs/am-tap-bac-dich/0.1.0/lorebook.json": {
+      "bytes": 6390,
+      "sha256": "8b93159e4ba48277afd7ff5ae2c1d3424d24e4a5c6995879395d29c73a297ff0"
+    },
+    "assets/cong_nghe_den/packs/am-tap-bac-dich/0.1.0/manifest.json": {
+      "bytes": 744,
+      "sha256": "2e20494fb2acab14d6382fbb07edabe05b097fcfe1d1a15d8c2305be28c613fe"
+    },
+    "assets/cong_nghe_den/packs/am-tap-bac-dich/0.1.0/script-am-tap-bac-dich-v0.1.0-vi.json": {
+      "bytes": 354412,
+      "sha256": "159b067e8408ed5b9a4428d5bc97b7ca3503fb13f8b363fb90ff73f2d397e388"
+    },
+    "assets/cong_nghe_den/packs/anh-xa-than-he-cuu-quoc/1.2.0/lorebook.json": {
+      "bytes": 164902,
+      "sha256": "03421a7e31e03b0fea9bd2b41bbe384616a409c441efe3a160e948cccbc1ec81"
+    },
+    "assets/cong_nghe_den/packs/anh-xa-than-he-cuu-quoc/1.2.0/manifest.json": {
+      "bytes": 776,
+      "sha256": "7eb81e6b1f03c39cded8ac374221cd3ffc7fc17ee60f40ec512b227221a17cfa"
+    },
+    "assets/cong_nghe_den/packs/aozaki-touko-gia-lam-chi-duong/2.0.0/COMPAT_NOTE.md": {
+      "bytes": 913,
+      "sha256": "62fec82d831550319575c2909f14b69d8fa1d586856899d83ef786285da9d6a2"
+    },
+    "assets/cong_nghe_den/packs/aozaki-touko-gia-lam-chi-duong/2.0.0/lorebook.json": {
+      "bytes": 38653,
+      "sha256": "580945312215e74d83aa3f0736c487527d869b07c6eb5bc8e6a234bdd28fa053"
+    },
+    "assets/cong_nghe_den/packs/aozaki-touko-gia-lam-chi-duong/2.0.0/manifest.json": {
+      "bytes": 1984,
+      "sha256": "dafd12f81f68a6b171054eace9881b2cf95bb22121425147efa5104b1dfe53be"
+    },
+    "assets/cong_nghe_den/packs/aozaki-touko-gia-lam-chi-duong/2.0.0/script-aozaki-touko-ban-loi.json": {
+      "bytes": 225585,
+      "sha256": "68acdfea760b1bce8871a0f63f41d6b74fd8bd3fe68dc10deb650a5128f12872"
+    },
+    "assets/cong_nghe_den/packs/artoria-caster/1.0/lorebook.json": {
+      "bytes": 74049,
+      "sha256": "a6c87907620dbe9e0aff0c5368e66a18aca800888fc90b254b762f6b3fa7aaad"
+    },
+    "assets/cong_nghe_den/packs/artoria-caster/1.0/manifest.json": {
+      "bytes": 1533,
+      "sha256": "6b6e469828ccc30605b7c7c7096c20b000863ad7a61d889faebb798bab722883"
+    },
+    "assets/cong_nghe_den/packs/bac-canh-mo-rong-northgard/1.1.2/lorebook.json": {
+      "bytes": 415371,
+      "sha256": "8ed05b28fa1a1c73f1831516a33c8787e7c15e9d8cc6a27a2ee0d0dc8ea5769c"
+    },
+    "assets/cong_nghe_den/packs/bac-canh-mo-rong-northgard/1.1.2/manifest.json": {
+      "bytes": 516,
+      "sha256": "ce748bf1fa02e794b07cc6fbf299b67d2afb4a14fba1a581c41b849cf2c0009d"
+    },
+    "assets/cong_nghe_den/packs/ban-do-chien-luoc-mvu/5.2.192/lorebook.json": {
+      "bytes": 137848,
+      "sha256": "7c4adea7c4bab5f012f9c8f77857cdffa2048cbe7e23f0265a1c33a5ad2a359f"
+    },
+    "assets/cong_nghe_den/packs/ban-do-chien-luoc-mvu/5.2.192/manifest.json": {
+      "bytes": 1468,
+      "sha256": "5d86b187cd5a067aded181d95cab01df8b2636d49997b05c6c0c921e6790c5aa"
+    },
+    "assets/cong_nghe_den/packs/ban-do-chien-luoc-mvu/5.2.192/regex.json": {
+      "bytes": 499,
+      "sha256": "c91ffc136551bb206dd9c6db03621e6cec8b203d3d4b66d0506aec9b071651e9"
+    },
+    "assets/cong_nghe_den/packs/ban-do-chien-luoc-mvu/5.2.192/script.json": {
+      "bytes": 1108095,
+      "sha256": "41ea65415199a9a509f6077c63ddaa0e6a3a1a1aa55f93134b8684fe5566d009"
+    },
+    "assets/cong_nghe_den/packs/ban-do-tuyen-duong-map-r14/14.1.0/lorebook.json": {
+      "bytes": 1733,
+      "sha256": "23b25a2fca1aeac9fc183b13768cb6be245d0def71338fbdad070d282c0910b8"
+    },
+    "assets/cong_nghe_den/packs/ban-do-tuyen-duong-map-r14/14.1.0/manifest.json": {
+      "bytes": 978,
+      "sha256": "7793a18348154c63c2f34e53b90a4def1da5da54c035f2986297b7c5b85ca126"
+    },
+    "assets/cong_nghe_den/packs/ban-do-tuyen-duong-map-r14/14.1.0/script-ban-do-tuyen-duong-r14-vi.json": {
+      "bytes": 83074,
+      "sha256": "65b025f99c0d6f3d0313774feb68954347a5a0277a1e9c8b464952736cd1bdb2"
+    },
+    "assets/cong_nghe_den/packs/ban-do-tuyen-duong-map-r14/14.1.0/script-va-moc-ban-do-v434-vi.json": {
+      "bytes": 160246,
+      "sha256": "c6b78fd9a4f3d1b75704f0ec223b25bc7cab13450f22f4c4599077952253734a"
+    },
+    "assets/cong_nghe_den/packs/bat-dai-hoc-phai-thi-phap/1.0.0/lorebook.json": {
+      "bytes": 11045,
+      "sha256": "ab700f4d541f651c26945c36705e4fce426caadb3a4f8fa397b5743c3406374e"
+    },
+    "assets/cong_nghe_den/packs/bat-dai-hoc-phai-thi-phap/1.0.0/manifest.json": {
+      "bytes": 684,
+      "sha256": "0054467e3aee8266146c5f2ae26361a33647de211d956bef98f683fe952a92a9"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/lorebook.json": {
+      "bytes": 1906,
+      "sha256": "2f5d08c20687ce6adc5785f34c7fd232b0d49d0b44b652bc96b8283ff96985cc"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/manifest.json": {
+      "bytes": 4100,
+      "sha256": "19ac3609d96334834feec7b6a0d7e4d26cdc38d43549e16be3600eed15147895"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/art-list.json": {
+      "bytes": 156812,
+      "sha256": "9aec52c50fe1a293bc89847a5ef740fc64f75871c344be3f26cb79855acf0650"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/asset-cache.js": {
+      "bytes": 3386,
+      "sha256": "b11b881ae6f1b7a2041f352b19dbd82bbff8a09f6cb9ad7b1f4543701b65609d"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/asset-pool.json": {
+      "bytes": 76508,
+      "sha256": "8414c10f00c377012ef8c7e76290075df69f8adf916436efa4650cc19d39763b"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/bridge/client.js": {
+      "bytes": 7528,
+      "sha256": "ddd6040bb90adf80c3a218e11a53839ff64d0810fdf2e787fc291325a48ff840"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/bridge/protocol.js": {
+      "bytes": 5458,
+      "sha256": "799f1fd7d43e63dde5d495538f98199ce5c35f12a107891b2af9a46c1cfbfdc0"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js": {
+      "bytes": 4712714,
+      "sha256": "4b5a99f910ac4ea92cc0c5672d62fa4139d6eb9e2445fa3c7e769dfb43670f9c"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-seed.json": {
+      "bytes": 3438830,
+      "sha256": "07483d030dd5d39f2a048f47c06ad689fc6effb182eed300f9a308bc4eea2751"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-style.css": {
+      "bytes": 85463,
+      "sha256": "2fee7bb0056c0ee686766c58f491fbbe655c5d5ca1ae0f4f6f3ae90149059295"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/download.html": {
+      "bytes": 14581,
+      "sha256": "55ab7c6870f01234f65187ccc8b415ad498aeda621110d4d302432145869d4a6"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/entry.js": {
+      "bytes": 8498,
+      "sha256": "448c8026322bfadd484e00e3680bbec8379f4ab858fec451dfa3d2785af9154f"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/index.html": {
+      "bytes": 4109,
+      "sha256": "ee5f8344642cc4910493f06c6af53957b4c01026087b16ea2dc8585d9f0621f6"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/modules/paper-home/home-host.js": {
+      "bytes": 14903,
+      "sha256": "80eea148748ab5e628ac797669f998e55854ac0ac90e951a7a5cf3bd784f702c"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/modules/paper-home/home-room-factory.js": {
+      "bytes": 15667,
+      "sha256": "8aa9d5eb72a7e78f6c9691c2cbd7a6f7192edd0cf48f8e81c4f5c4693160c6b1"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/modules/ui/paper-home-room.js": {
+      "bytes": 28235,
+      "sha256": "66174fb2f8470ce8e3484f8e34292da3f16b2cf456ae432fee0b727da3138893"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/pilot.css": {
+      "bytes": 4626,
+      "sha256": "0033d1c70b76f0f9a86b7c276cb0438ba59e662853facc1d399bd40476ad4aac"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/pilot.js": {
+      "bytes": 256460,
+      "sha256": "641394744cf14b7264ab28f948a00dab23aac0191c053eab74d7be89c51c1d09"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-carolyn-doi-thoai-vi.json": {
+      "bytes": 23968,
+      "sha256": "d1ea9f68c18e099dbd1fbfcd698d39f4a347172286f6010ac16c5fdf95b2b31c"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-carolyn-hu-khong-vi.json": {
+      "bytes": 3563,
+      "sha256": "daadc86382e4724d932b6627aef8a062c4fdca94ecbf07cc1ed480ad54588e09"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-carolyn-vu-trang-the-vi.json": {
+      "bytes": 974,
+      "sha256": "56649ab36fa5ab6e5ea97db6028427dfb2c1fcf614f5820aa5f28e9093b69856"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-chan-vuong-tieu-kich-truong-an-vi.json": {
+      "bytes": 1077,
+      "sha256": "f6867536ec72585c7e5ef08ed21f506b66f5d6a56c423d9f3d53eafe492662fb"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-christina-doi-thoai-vi.json": {
+      "bytes": 14083,
+      "sha256": "8b7eac7455d753dc9b107f876e1c45f4412e3b222253da5c25315890580356a4"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-co-nguyet-doi-thoai-vi.json": {
+      "bytes": 15263,
+      "sha256": "045ce055cbffb4f3551dc887d89590bca0779332b29c3ceac1c1ec0eccbd2cfb"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-co-nguyet-mon-do-an-vi.json": {
+      "bytes": 489,
+      "sha256": "8632c8f0347ddbfda222c9d9f49612bc171dc571510ff65329250da1cd331658"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-erin-doi-thoai-vi.json": {
+      "bytes": 26976,
+      "sha256": "6d311bb19938f3d82a6520da6bdb5bd60479eb7fea4cec5315814be4eeec68a0"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-livia-doi-thoai-vi.json": {
+      "bytes": 26643,
+      "sha256": "ffcca98d3b54bfd0ec92c32d6eb77b9110a9a627c01c51aecbd384bfd495fcec"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-livia-thien-su-buu-lo-an-vi.json": {
+      "bytes": 457,
+      "sha256": "7c27c88337f4e9ed0e7a327c7eea255d82bbeae147406540dcdaa38c848dc20f"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-mariana-doi-thoai-vi.json": {
+      "bytes": 37692,
+      "sha256": "14b7f4f4f9f497c36a53328796f603fc49f6129214c44e16bcd78ca71ce47bf9"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-mariana-hanh-trinh-an-vi.json": {
+      "bytes": 472,
+      "sha256": "a9de8e9e89afc09723108d680839317f674ec71a2577eeda01b33fab331a7aa5"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/regex-yelena-doi-thoai-vi.json": {
+      "bytes": 20247,
+      "sha256": "1f8d1de54b1f528fba94bdd4ab29ad1babc45b6fd58ec7404827f27ae2c37488"
+    },
+    "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/script-chan-vuong-rc1976-loader-vi.json": {
+      "bytes": 9593,
+      "sha256": "9e4cfd3c7a21caff3c86af3196bb52e695fa9af085f62ac7a8116d2fe95d167f"
+    },
+    "assets/cong_nghe_den/packs/che-do-giai-cap-tang-bac/1.0.1/lorebook.json": {
+      "bytes": 49053,
+      "sha256": "730e3c339e2929dde7be0f23d5f6c322b923af5c919f257700ff18a8fb6e9555"
+    },
+    "assets/cong_nghe_den/packs/che-do-giai-cap-tang-bac/1.0.1/manifest.json": {
+      "bytes": 1414,
+      "sha256": "1ed45ff27eab78e9b04c255befc1bd3c58dd49baec31c1d80febd72861903397"
+    },
+    "assets/cong_nghe_den/packs/chu-thuat-thap-anh-sukuna/1.0.0/lorebook.json": {
+      "bytes": 51917,
+      "sha256": "74ba5cf2d76c95dcc7ee5327ae2c6e4bcd4bc9a16a6e60993f490bd1001d90ad"
+    },
+    "assets/cong_nghe_den/packs/chu-thuat-thap-anh-sukuna/1.0.0/manifest.json": {
+      "bytes": 753,
+      "sha256": "75e6c8628f19fbdfbb59475d353cffd5c92588accc244c18104dbe40b0012987"
+    },
+    "assets/cong_nghe_den/packs/chu-thuat-tu-dai-chu-linh/1.0.0/lorebook.json": {
+      "bytes": 63144,
+      "sha256": "d86f8321323f8cd8f29cefb323313dda40d8ac19716e0a50f255687e85e280e8"
+    },
+    "assets/cong_nghe_den/packs/chu-thuat-tu-dai-chu-linh/1.0.0/manifest.json": {
+      "bytes": 740,
+      "sha256": "1c7ce8cce7dc3b09427bb4857ff77ff063f224210afc4732aecfea6a83ac5d71"
+    },
+    "assets/cong_nghe_den/packs/chung-gioi-thap-cuc/0.6.0/lorebook.json": {
+      "bytes": 840264,
+      "sha256": "af563e006bda1c47e78ea43198189535793b38b1d03331d4bc254fb61733b073"
+    },
+    "assets/cong_nghe_den/packs/chung-gioi-thap-cuc/0.6.0/manifest.json": {
+      "bytes": 867,
+      "sha256": "461abe6efc01fdb5b83f9f3e888872b24053f1da6ca10fc98075486fc99e35ef"
+    },
+    "assets/cong_nghe_den/packs/cuong-hoa-tang-bac-sinh-menh/1.1.2/lorebook.json": {
+      "bytes": 37475,
+      "sha256": "45df7d4d25306289c687e2d822c32793b9aeb88d161a245483640c88a6fd84c0"
+    },
+    "assets/cong_nghe_den/packs/cuong-hoa-tang-bac-sinh-menh/1.1.2/manifest.json": {
+      "bytes": 1679,
+      "sha256": "e263fdfad15c4e9e6a93ef937f7550e92966390d9ec7ecb9ff16000c37b732fa"
+    },
+    "assets/cong_nghe_den/packs/dac-phai-vien-zejian/0.3.0/lorebook.json": {
+      "bytes": 43820,
+      "sha256": "0aaacd7f4aab6b9c749b5af14070b251cb4fafab70bab37ce7107ca2ad3923e9"
+    },
+    "assets/cong_nghe_den/packs/dac-phai-vien-zejian/0.3.0/manifest.json": {
+      "bytes": 742,
+      "sha256": "0d689fa50c0cba73e9c17c9261a7d3f560b7bb0d073a93568c55d99fac252b79"
+    },
+    "assets/cong_nghe_den/packs/dai-luc-nam-thap-tu/2.0.0/lorebook.json": {
+      "bytes": 1122443,
+      "sha256": "e6b91d38e6bdb5b28fbd23604a71dc743d1ce8428dee052bff88c77734c08782"
+    },
+    "assets/cong_nghe_den/packs/dai-luc-nam-thap-tu/2.0.0/manifest.json": {
+      "bytes": 937,
+      "sha256": "ea945b6a2d8ad486aa96696fb2244b8ffe6424df1e9d03f750efbdac5c69c234"
+    },
+    "assets/cong_nghe_den/packs/dai-thong-linh-helbeni/1.0.0/lorebook.json": {
+      "bytes": 72339,
+      "sha256": "528d5f4f84000759950ad3787ece84266a28bc0cc24d0ec5228906bfcca842d6"
+    },
+    "assets/cong_nghe_den/packs/dai-thong-linh-helbeni/1.0.0/manifest.json": {
+      "bytes": 635,
+      "sha256": "f67e28b21c6c26d0de25bf7d7cb7b460f2ceca8e7077b9c848eeb1357d38d352"
+    },
+    "assets/cong_nghe_den/packs/dao-dien-dai-cuong/0.4.1/lorebook.json": {
+      "bytes": 181042,
+      "sha256": "82aa4a09436feb49f0ed69f6da7c8f1b4e1b6fb2336389473a5f0270c28bf6c8"
+    },
+    "assets/cong_nghe_den/packs/dao-dien-dai-cuong/0.4.1/manifest.json": {
+      "bytes": 1106,
+      "sha256": "fb8ee1a7e19faec9a51528d380b59260de217129dd39fb126a58bb074acc5583"
+    },
+    "assets/cong_nghe_den/packs/dao-dien-dai-cuong/0.4.1/script.json": {
+      "bytes": 235645,
+      "sha256": "e1745f8495b6db2e52675962473bd840b7666a321179d846a2fba8d721384207"
+    },
+    "assets/cong_nghe_den/packs/dien-dan-astaria/1.6.4/lorebook.json": {
+      "bytes": 1870,
+      "sha256": "d0d7bd703ca2c66d8861a0b2c670b76e8f7daee4483b5f8d1e1419c97aae47b9"
+    },
+    "assets/cong_nghe_den/packs/dien-dan-astaria/1.6.4/manifest.json": {
+      "bytes": 997,
+      "sha256": "eb04313e3d150aace76796cbbcb4e2234ffd57e9410aab9146d30840aa3846f8"
+    },
+    "assets/cong_nghe_den/packs/dien-dan-astaria/1.6.4/script-dien-dan-astaria-v1.6.4-vi.json": {
+      "bytes": 472760,
+      "sha256": "53cfe9bd0d57d932fa461383f314da5e1bfe5c1d836d0d5d9b5109be0061b94e"
+    },
+    "assets/cong_nghe_den/packs/do-nha-ashen-raven/1.24.0/lorebook.json": {
+      "bytes": 83505,
+      "sha256": "8f3ad456409350d944b6d0d21bc8aabd7641dc25bbf7281cc3c3417ef81efbba"
+    },
+    "assets/cong_nghe_den/packs/do-nha-ashen-raven/1.24.0/manifest.json": {
+      "bytes": 702,
+      "sha256": "ab6f8a77e2426a6c3bd114c749873162bab5b8321c43487789580116dd87c8d2"
+    },
+    "assets/cong_nghe_den/packs/doi-bat-no-le-hac-thu/1.1.6/lorebook.json": {
+      "bytes": 41293,
+      "sha256": "c2591f85f4668fd961b8f05edb15ff8e924c12b44f2e8e999b7384af3ea629db"
+    },
+    "assets/cong_nghe_den/packs/doi-bat-no-le-hac-thu/1.1.6/manifest.json": {
+      "bytes": 1313,
+      "sha256": "1b35d9edaecd9d17633c4cd39ea90c588ef563f18edb5a0866c671fcce787385"
+    },
+    "assets/cong_nghe_den/packs/dolores-ca-co-thuan-bach/1.0/lorebook.json": {
+      "bytes": 46638,
+      "sha256": "612769503ca9ce2df5b1c6f442b796515ce6212cd61554678f6fbd4848d8c72c"
+    },
+    "assets/cong_nghe_den/packs/dolores-ca-co-thuan-bach/1.0/manifest.json": {
+      "bytes": 1399,
+      "sha256": "df11dd3c654590c6d46807a906dd247f69120b5bab2ecbcf28a87313e5126ffb"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.0/workbench/dist/biography.js": {
+      "bytes": 51251,
+      "sha256": "1a7b65847619bc85861c68a6c41eebdbdde1c5dd5a893715088148a4ed8a56d8"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.0/workbench/dist/genealogy.js": {
+      "bytes": 150047,
+      "sha256": "553ebf0577b8c4c3ea4300974b58b7f43ce534928be47829de726362933782d9"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.0/workbench/dist/index.js": {
+      "bytes": 1639441,
+      "sha256": "88da9b01ee1d4a5f881c12b20696023961de21c9d84863f26c14566d4b96a7a0"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.0/workbench/dist/ruin.js": {
+      "bytes": 262772,
+      "sha256": "bc7aa005f257f85cbf79ed51f206693aaea08c0a3c540b5ea607af72d1934665"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.0/workbench/dist/timeline.js": {
+      "bytes": 44152,
+      "sha256": "3bfa3d343abd1e527d958a344ab9078911d35eeb7b6b4dbbb965085ecd9d356a"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.0/workbench/dist/workbench.js": {
+      "bytes": 1272408,
+      "sha256": "ca7f3efd6d2d14083a62f7f2b712b6de0a96058579369f0eeacf26b32fefe920"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.0/workbench/manifest.json": {
+      "bytes": 5708,
+      "sha256": "249a780c0ad55ae1d6f7f7ffd35a0d6fb0d9d81fbc0d92ca38dce53f0439d15f"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.1/lorebook.json": {
+      "bytes": 39531,
+      "sha256": "37d5ec87f2ae188f2cc90ed03b979c9e7a20425ae867bce73e9bfcf709f94e67"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.1/manifest.json": {
+      "bytes": 2023,
+      "sha256": "5c8a2b058b1e90e3de1abd7ca542236a10c554cac8472c98f53f9ab8ff7f8fee"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.1/regex-eyon-canh-buom-vi.json": {
+      "bytes": 8157,
+      "sha256": "1b0597ee7298fcbaa8f36bb377cae37fb3494480c862c5c666d66a01e7d5e5b3"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.1/regex-eyon-doi-thoai-vi.json": {
+      "bytes": 9412,
+      "sha256": "7ef31aab14a87b45c1937e9de5bd6d06a8d1ede8dc4041feb3d10a737324bc13"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.1/regex-eyon-hu-canh-vi.json": {
+      "bytes": 101223,
+      "sha256": "72018f056de7f2c37ea725b547aa1466df4077e983a7598ed558d15cd6897cfa"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.1/regex-eyon-tieu-su-vi.json": {
+      "bytes": 492578,
+      "sha256": "fbe02fc0d838c0f2d82c3943b59dd4de1f47d46a454355657ef252e2f0516d82"
+    },
+    "assets/cong_nghe_den/packs/eyon-core/1.0.1/script-eyon-workbench-loader-vi.json": {
+      "bytes": 21408,
+      "sha256": "4ade1ed055af5b8c4e5d18711ead3530d919ef415c0521c8c5c543f376f548dd"
+    },
+    "assets/cong_nghe_den/packs/fiona-combat-protocol/1.8.6/lorebook.json": {
+      "bytes": 337312,
+      "sha256": "9a3a6b5c8c4fe6adf494c9223023fe658ee39c70e2ecf30bb26ed0e79b24b0be"
+    },
+    "assets/cong_nghe_den/packs/fiona-combat-protocol/1.8.6/manifest.json": {
+      "bytes": 6384,
+      "sha256": "ec1f618b069837364182fc00e3208d7d7e27d24e223cc849de285e49de2fa1eb"
+    },
+    "assets/cong_nghe_den/packs/fiona-combat-protocol/1.8.6/regex-battle.json": {
+      "bytes": 371885,
+      "sha256": "8ed632ad53cc75a476d56926d4405686abee63dd092826e45941e29a8fee9d20"
+    },
+    "assets/cong_nghe_den/packs/fiona-combat-protocol/1.8.6/regex-status.json": {
+      "bytes": 243609,
+      "sha256": "d19527be4ed98a1829bf4ecdf171aaac98a2c7a53f1eaaf4580eabf0f10cbcdf"
+    },
+    "assets/cong_nghe_den/packs/fiona-combat-protocol/1.8.6/script-selector.json": {
+      "bytes": 1012205,
+      "sha256": "ecda4f3c229c58ab16a8ca1c252178717481f7ea4051e407193c4b2799acae52"
+    },
+    "assets/cong_nghe_den/packs/fiona-combat-protocol/1.8.6/script-toc.json": {
+      "bytes": 853385,
+      "sha256": "1949350b0cd86fbd37f5a1a30f01b121cfd4aae1beb48119f07c5420d8538611"
+    },
+    "assets/cong_nghe_den/packs/gia-toc-de-vere/1.0.0/lorebook.json": {
+      "bytes": 31900,
+      "sha256": "0b79b95fc823797133cb24496e56e829c3801eef8d45d37502d2455eac7a6599"
+    },
+    "assets/cong_nghe_den/packs/gia-toc-de-vere/1.0.0/manifest.json": {
+      "bytes": 694,
+      "sha256": "3c2f63935b90d2e06aab1f6cf2a310baf3435b38f8898f4c7bcc76c1611971d6"
+    },
+    "assets/cong_nghe_den/packs/giai-khop-ngu-phap-v2/0.2.0/lorebook.json": {
+      "bytes": 66069,
+      "sha256": "75ac433163a2dccfeaf9054a5505150c1166c0cefc14a983ee410aaf49d2a8a5"
+    },
+    "assets/cong_nghe_den/packs/giai-khop-ngu-phap-v2/0.2.0/manifest.json": {
+      "bytes": 2417,
+      "sha256": "1f68b0f1a3983f315c4e95cc25e2b52bfd3a346fd15cccd14564b1703a41dcf0"
+    },
+    "assets/cong_nghe_den/packs/hat-giong-anh-sang/1.1.0/lorebook.json": {
+      "bytes": 170678,
+      "sha256": "e76204e6d63803524a95cba48bec633d4a5a0b9ac7f841a065f06b0ae51143db"
+    },
+    "assets/cong_nghe_den/packs/hat-giong-anh-sang/1.1.0/manifest.json": {
+      "bytes": 1968,
+      "sha256": "6c5e215f73ee7c69b1123b86023abb7297a5f840c47e0b9f4c7d56a90feae389"
+    },
+    "assets/cong_nghe_den/packs/ho-so-quoc-sach/0.18.3/COMPAT_NOTE.md": {
+      "bytes": 3533,
+      "sha256": "2dc6257b234e3087e3f45cea166d211e4f49345f30a6b4453e40acb07a8be8e6"
+    },
+    "assets/cong_nghe_den/packs/ho-so-quoc-sach/0.18.3/manifest.json": {
+      "bytes": 2928,
+      "sha256": "12fe26b47599365373db6f3ced7c695e3b70946490b67b075d91f3668f07e529"
+    },
+    "assets/cong_nghe_den/packs/ho-so-quoc-sach/0.18.3/regex-1-news-card.json": {
+      "bytes": 68568,
+      "sha256": "8175bdf7fb1a4044d5c62d71474f5aab3101a641515cf997b978a248bc40fd90"
+    },
+    "assets/cong_nghe_den/packs/ho-so-quoc-sach/0.18.3/regex-2-hide-old.json": {
+      "bytes": 409,
+      "sha256": "7322fb7d2d1ccc30f9737651b912c4da2fa3cdf85a8d723ac7d7829ee3c9492a"
+    },
+    "assets/cong_nghe_den/packs/ho-so-quoc-sach/0.18.3/regex-3-strip-prompt.json": {
+      "bytes": 421,
+      "sha256": "1684f0fbd14cb298de98376e8e0c888883f423629819bff0766d6c47cba4d125"
+    },
+    "assets/cong_nghe_den/packs/ho-so-quoc-sach/0.18.3/script.json": {
+      "bytes": 1070827,
+      "sha256": "3f5a5f4a6b88544ac6f81579071ff8058270d143ae259f5dba4c4944c9578331"
+    },
+    "assets/cong_nghe_den/packs/hoang-tu-dia-nguc-androsia/1.23.0/lorebook.json": {
+      "bytes": 159484,
+      "sha256": "3f6c18f8e2959115e6791fbac3527a4dcd24bd481e6b229050500a7b98c965ea"
+    },
+    "assets/cong_nghe_den/packs/hoang-tu-dia-nguc-androsia/1.23.0/manifest.json": {
+      "bytes": 752,
+      "sha256": "2cec1ff0e553ca693ee0b72a4708c913f69b4f75f99cd4301c520d446c7d633d"
+    },
+    "assets/cong_nghe_den/packs/hoc-vien-thap-dong-ho-nhan-vat/2.4/lorebook.json": {
+      "bytes": 196112,
+      "sha256": "77dcd7d933c1798002ebb1c4dbdba01266e9212e8b611f636948c1b800a6316d"
+    },
+    "assets/cong_nghe_den/packs/hoc-vien-thap-dong-ho-nhan-vat/2.4/manifest.json": {
+      "bytes": 1473,
+      "sha256": "d20eeda15a82bcbd9127dca6712d99f7155371469674195ae426e0a0bfdef8b9"
+    },
+    "assets/cong_nghe_den/packs/hoc-vien-vu-tinh-nhan-vat/2.4.1/lorebook.json": {
+      "bytes": 323393,
+      "sha256": "10958e9c0ca185cc5f7022c1df72ab39ddd9dbf692a150144d0d759efafa7c40"
+    },
+    "assets/cong_nghe_den/packs/hoc-vien-vu-tinh-nhan-vat/2.4.1/manifest.json": {
+      "bytes": 1412,
+      "sha256": "ae8265321fe1ce0e82989a3497025d530f0b2b4b3138807037589fcf60b9ea6e"
+    },
+    "assets/cong_nghe_den/packs/hoshino-hikari/1.2.0/lorebook.json": {
+      "bytes": 288146,
+      "sha256": "c1398f40d2d71d6a9c9db7d825441195baa3aaecda1dc16b2b3e5024595b14dd"
+    },
+    "assets/cong_nghe_den/packs/hoshino-hikari/1.2.0/manifest.json": {
+      "bytes": 845,
+      "sha256": "58126131cb9285f3f468173797d28650213630dc36ae4b76d2475fdcc7977af8"
+    },
+    "assets/cong_nghe_den/packs/ignota-than-quyen-gia/1.2.1/lorebook.json": {
+      "bytes": 30990,
+      "sha256": "e7a85daf43e22697a3920cf24c69bc9d252c25b3bc1b9691d91822371139e25d"
+    },
+    "assets/cong_nghe_den/packs/ignota-than-quyen-gia/1.2.1/manifest.json": {
+      "bytes": 1448,
+      "sha256": "e416ebfaa044786b3cedfc138b1f9e5ffd877deda2c1b983bb31ec89add1e41d"
+    },
+    "assets/cong_nghe_den/packs/iris-loretta-de-vere/2.0.0/lorebook.json": {
+      "bytes": 30191,
+      "sha256": "af564bdb7d6144c18790104881bb290efd5d449fec942ceffd340262684d839e"
+    },
+    "assets/cong_nghe_den/packs/iris-loretta-de-vere/2.0.0/manifest.json": {
+      "bytes": 1405,
+      "sha256": "296379c4545a4f42ce2793c767aff695f241817a1bc5cb6b0b29172b32a3720e"
+    },
+    "assets/cong_nghe_den/packs/kephalia/1.0.1/lorebook.json": {
+      "bytes": 60043,
+      "sha256": "28fb2354f77c975b815933191e7b7363a3902e9b746d4a650fa5f747b257326e"
+    },
+    "assets/cong_nghe_den/packs/kephalia/1.0.1/manifest.json": {
+      "bytes": 1666,
+      "sha256": "57dcfcad682d9fbb01dfeb22fa20b93cc2ea4bbccadeb55feddfed41931b74a8"
+    },
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/lorebook.json": {
+      "bytes": 206276,
+      "sha256": "850682cb9bd8eb8facb409ef7137d9f8cc3ac91f3671d1fe016df290ade9333e"
+    },
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/manifest.json": {
+      "bytes": 2146,
+      "sha256": "5a5ba4557f02618ff6be45f1db59b5835ebedb253334b5048e1c2a46a5fec95e"
+    },
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/regex-status.json": {
+      "bytes": 1014139,
+      "sha256": "d35aa1a234cafe004957af59a8a5389814ec7da184b099fc4133a4b458cbe1ba"
+    },
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/script.json": {
+      "bytes": 241213,
+      "sha256": "8e8bd8dcaff96f7edecb9402ce6191e0c88cf490b325eede2dbf4b25bf6771e5"
+    },
+    "assets/cong_nghe_den/packs/kieu-moc-tu-cau/1.0.0/lorebook.json": {
+      "bytes": 16308,
+      "sha256": "9534c248cd66cdf2a3c0d53f410a7cc868e0a893ebddb76b6f7937c0d102698b"
+    },
+    "assets/cong_nghe_den/packs/kieu-moc-tu-cau/1.0.0/manifest.json": {
+      "bytes": 619,
+      "sha256": "7441ed49a41a1a75d5098361bc4532e5473ae6ae1609d619d262cad87d7c5af6"
+    },
+    "assets/cong_nghe_den/packs/kirino-bang-ma-phap-thieu-nu/1.0.0/COMPAT_NOTE.md": {
+      "bytes": 1839,
+      "sha256": "5f56af14374e6e8063da8edcae9cc3c9495fbc74d8459c708b83c8e221740a2c"
+    },
+    "assets/cong_nghe_den/packs/kirino-bang-ma-phap-thieu-nu/1.0.0/lorebook.json": {
+      "bytes": 21018,
+      "sha256": "61d9c9a5b3c2560bc91d131d568d17c12dba0660d50e43bc16f7e789df42beb7"
+    },
+    "assets/cong_nghe_den/packs/kirino-bang-ma-phap-thieu-nu/1.0.0/manifest.json": {
+      "bytes": 1454,
+      "sha256": "4ab1bf8afed9391bfbe9d034bab4a82cc1b50a6de73f2826977fb1cbacaf852b"
+    },
+    "assets/cong_nghe_den/packs/ky-sinh-di-bien-yaya/1.0.0/lorebook.json": {
+      "bytes": 155813,
+      "sha256": "90ff75471cef4ecffa94f065af168463cfb1197b8aefe1aae1ba2aa3c54fe41b"
+    },
+    "assets/cong_nghe_den/packs/ky-sinh-di-bien-yaya/1.0.0/manifest.json": {
+      "bytes": 802,
+      "sha256": "322467e468020556b5be8e724369fb06fb2797be9bace794b509aced2a99e1ad"
+    },
+    "assets/cong_nghe_den/packs/lila-nu-tu-te-tarot/1.1.0/lorebook.json": {
+      "bytes": 28940,
+      "sha256": "29463b4a64ed78519a6a83264ee8dda503fd605ef13594b9dda20d13edf3fc9a"
+    },
+    "assets/cong_nghe_den/packs/lila-nu-tu-te-tarot/1.1.0/manifest.json": {
+      "bytes": 1464,
+      "sha256": "584687578a5ee26bb580fdb6c76a51e60672c9bec211ac154399c54d31f5ad9b"
+    },
+    "assets/cong_nghe_den/packs/lilium-camellia/2.0.0/lorebook.json": {
+      "bytes": 23882,
+      "sha256": "605778130aa0416d55abda555bff672f454ec70618747b155335b892f53fbf98"
+    },
+    "assets/cong_nghe_den/packs/lilium-camellia/2.0.0/manifest.json": {
+      "bytes": 1267,
+      "sha256": "d3a9317f60c6314c80eb43e7f83bb2fe08507367ef843c2e3af918f0269b1f85"
+    },
+    "assets/cong_nghe_den/packs/long-co-mo-rong/1.0.3/lorebook.json": {
+      "bytes": 342103,
+      "sha256": "1a89cd348fd86feb41ccbd7592f9d95c71edf7a8ab208a894bb39fcdc3e1fb73"
+    },
+    "assets/cong_nghe_den/packs/long-co-mo-rong/1.0.3/manifest.json": {
+      "bytes": 2040,
+      "sha256": "4fa054c2a25d73964ec901d2aa18b9565492100aaf3c4557c3c7eb3145bbe723"
+    },
+    "assets/cong_nghe_den/packs/long-mien-chi-dia/0.1.1117/lorebook.json": {
+      "bytes": 147049,
+      "sha256": "2d0cfb2b84f56320590e97368e36bb10534cd1ff39340216ec5c099edbfb46c1"
+    },
+    "assets/cong_nghe_den/packs/long-mien-chi-dia/0.1.1117/manifest.json": {
+      "bytes": 741,
+      "sha256": "e242245de41b8ba2e00f81bd4f0b40eab0166ef70bdddac75f0d6bd682208e7f"
+    },
+    "assets/cong_nghe_den/packs/ma-nu-duc-vong-tina-tarot/1.0.0/lorebook.json": {
+      "bytes": 16955,
+      "sha256": "b0a3ad8f55e43f9ab3321e95a49a003adf821010bcd6aeb2a3331e720e4264de"
+    },
+    "assets/cong_nghe_den/packs/ma-nu-duc-vong-tina-tarot/1.0.0/manifest.json": {
+      "bytes": 673,
+      "sha256": "44d835b5598858c00a8050dde26b976831076706100cdd5fcfe2cfe4f1cd52e9"
+    },
+    "assets/cong_nghe_den/packs/ma-phap-bat-dinh-luan/1.0.0/lorebook.json": {
+      "bytes": 28893,
+      "sha256": "67fe1c40f4a2db2ebd38559f41aadf1fe2c4fc469eadd691d6663216ac3d90cd"
+    },
+    "assets/cong_nghe_den/packs/ma-phap-bat-dinh-luan/1.0.0/manifest.json": {
+      "bytes": 712,
+      "sha256": "f40275a15915853e254a16a6977391a53372a15674d96c2ac055dd2442b436b0"
+    },
+    "assets/cong_nghe_den/packs/ma-thuat-su-ysera-raven-tarot/1.0.0/lorebook.json": {
+      "bytes": 25385,
+      "sha256": "c4f78f8d534e36927b20c5c03c1b2ea0a2358c0e7e21c62c70c4adef8a97ab26"
+    },
+    "assets/cong_nghe_den/packs/ma-thuat-su-ysera-raven-tarot/1.0.0/manifest.json": {
+      "bytes": 685,
+      "sha256": "2da23c95cfc4090356e9a121bbbc2d28145bf344fcaeef737fe7174e43439307"
+    },
+    "assets/cong_nghe_den/packs/ma-vuong-alna/2026.10.6/lorebook.json": {
+      "bytes": 292129,
+      "sha256": "fb890731d932e419149d560f80ac8e72a69ca37eb970be6e774acfc4b97723ee"
+    },
+    "assets/cong_nghe_den/packs/ma-vuong-alna/2026.10.6/manifest.json": {
+      "bytes": 1608,
+      "sha256": "e40774aabf769b72a28cd1fc019d4f640c0c3e929e13ce17703baa56d656d1b2"
+    },
+    "assets/cong_nghe_den/packs/marianne-seraphiel/1.0.0/lorebook.json": {
+      "bytes": 44110,
+      "sha256": "efc57f666de145930442652c61ff68e436c0d8d33adda1d5d454766e6a95a2e2"
+    },
+    "assets/cong_nghe_den/packs/marianne-seraphiel/1.0.0/manifest.json": {
+      "bytes": 704,
+      "sha256": "c8d88c30342eef169d33afea410513737d8dac3f92f0b95718deba9113083aea"
+    },
+    "assets/cong_nghe_den/packs/masha-lu-cuu-cuoi-cung/1.0.0/lorebook.json": {
+      "bytes": 17882,
+      "sha256": "2687cac7e09af66aa788dc9391f5670f89bda562e679e7d1adb2633d64aa1305"
+    },
+    "assets/cong_nghe_den/packs/masha-lu-cuu-cuoi-cung/1.0.0/manifest.json": {
+      "bytes": 1467,
+      "sha256": "66f0ff8c3fc6908fcecb857f80c6b08ab2261e4700cc5cdb87d009f6618441e0"
+    },
+    "assets/cong_nghe_den/packs/milia-atrox/0.0.13/lorebook.json": {
+      "bytes": 64670,
+      "sha256": "a80abd03fb14eee277a012c90e0cd9727ed6717a104b4a9b52fd8ffaf8c2f85c"
+    },
+    "assets/cong_nghe_den/packs/milia-atrox/0.0.13/manifest.json": {
+      "bytes": 713,
+      "sha256": "14869af0a50d6ea7a38d13c2c99e389a5f8fb628858ac747efed9b3c2247beb6"
+    },
+    "assets/cong_nghe_den/packs/mireya-va-lucille/2.0.0/lorebook.json": {
+      "bytes": 2116537,
+      "sha256": "41c8e908e919d70759d536d5cfb2fbd5d8f1cc599726abb5164b8c46a27f873d"
+    },
+    "assets/cong_nghe_den/packs/mireya-va-lucille/2.0.0/manifest.json": {
+      "bytes": 1314,
+      "sha256": "d49d75e5f5e264e5aa69dae82182cbd5802050ada4856281b87fa05b981b8281"
+    },
+    "assets/cong_nghe_den/packs/mireya-va-lucille/2.0.0/regex-char-card.json": {
+      "bytes": 85975,
+      "sha256": "4077c3f23499a320df1e83402ad1610bb18d73771bf77d400df6433faffc0627"
+    },
+    "assets/cong_nghe_den/packs/mireya-va-lucille/2.0.0/regex-title-banner.json": {
+      "bytes": 4865,
+      "sha256": "5290d0a2cd67e61cef4a011e115d8e8a7a32ec37203a614e0ed24f4d5b7781de"
+    },
+    "assets/cong_nghe_den/packs/mireya-va-lucille/2.0.0/script-quest-tracker.json": {
+      "bytes": 133858,
+      "sha256": "091650a87efb4998ae7f179f9b54f9ab2f460ebfaabbb77da05acd912ae1ad0a"
+    },
+    "assets/cong_nghe_den/packs/mireya-va-lucille/2.0.0/script-spellbook.json": {
+      "bytes": 558714,
+      "sha256": "eed5eebf5d3f35e5ee31b4d46161259779b96310aec20ab8edde8526a84c5726"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-danh-hieu-van-danh-cuc/1.6.0/lorebook.json": {
+      "bytes": 70951,
+      "sha256": "0b7c92f5dcebe11a9e2ab31f97ed311ea223b56e4fa94e7963479ed02ecc1fa3"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-danh-hieu-van-danh-cuc/1.6.0/manifest.json": {
+      "bytes": 891,
+      "sha256": "03e5c929c72d34173db9dea688dc26aa37ce8ec0009f0e7e7926dbd8436d9aa9"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-danh-hieu-van-danh-cuc/1.6.0/regex-title-inline.json": {
+      "bytes": 3590,
+      "sha256": "a183ab5f7b777b22ff90ba6e55909da9b31fde9a6af4cdfc2cafd5a51943b611"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-danh-hieu-van-danh-cuc/1.6.0/regex-title-notice.json": {
+      "bytes": 122811,
+      "sha256": "8564a70fc84da7003996ee37fe52751421b84f3a7cf122596b14fb8aa53461cd"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-hoc-vien-vu-tinh/1.0.0/lorebook.json": {
+      "bytes": 46058,
+      "sha256": "5fea525d9576eea9139739808892ae52ca50858a1bf27399dd5a221ed4490f02"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-hoc-vien-vu-tinh/1.0.0/manifest.json": {
+      "bytes": 725,
+      "sha256": "ffa35a14b69b308a72f504a3eebdf96ba6df1a9f3b900e115f254f1fce41b54d"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/loader.js": {
+      "bytes": 14188,
+      "sha256": "a1c038ad62b0abcb1bb775a2fb2e6d21c1e11099fb0517e0809c245e577dfa37"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/manifest.json": {
+      "bytes": 3719,
+      "sha256": "059b335d2cebb3de8382c4836c53c4638113f37737e1caa1cfcfbb2d57bd881e"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/ai.chan.js": {
+      "bytes": 14681,
+      "sha256": "d8d24b0ef996868e439bdd04df2ead5bd122881b1776ce528d16de621319813d"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/ai.css.js": {
+      "bytes": 15692,
+      "sha256": "69a8c3aabefd608125ad2eb5cdcc318f9909c9f459f6c773ca53b493130a5d5b"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/ai.settings.js": {
+      "bytes": 13643,
+      "sha256": "fe85843850ebc9d8fb0c06526df23d941bac6bf37306b85646c5f6ec1124f5bb"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/core.js": {
+      "bytes": 314940,
+      "sha256": "c67988aec454acc890764e4c810f344c80a1d54604a13842ea17456eaf7e86b3"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/diplo.css.js": {
+      "bytes": 11726,
+      "sha256": "08c9123a79936247a638d14bcf7f4449486db4fcd21c6a8ba9c9b786b5b862e7"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/diplo.ui.js": {
+      "bytes": 44302,
+      "sha256": "e6a78a413e957de38800c8c63650ff5771b039a4487db4bca59f9b23609bf833"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/focus.css.js": {
+      "bytes": 17459,
+      "sha256": "db9a95a5b91002c74c23cc7f598d6d68c82be1d3d3e93577edeb5f334ac81f9e"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/focus.data.js": {
+      "bytes": 465587,
+      "sha256": "11744b3de20d19ca6cf770e8f26302f462ec372a18c76901b76a13f15fc53e89"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/focus.ui.js": {
+      "bytes": 41297,
+      "sha256": "894032dddc20b69b4ae5fea1fbfd20bf5d45eec6a778ec726bb5a77558a603fc"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/gov.js": {
+      "bytes": 17864,
+      "sha256": "0cd395da80c76c634cbd477607d89b1227774a4f0c1e42d7ab2e107c47f02cb6"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/policy.css.js": {
+      "bytes": 23376,
+      "sha256": "38b6749ce3f8aca570d9d0695fd73333439a29fcecd882a18739700af75d1cb3"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/policy.data.js": {
+      "bytes": 22242,
+      "sha256": "dee106fdf80b43fbcdc25d77350cd4f7cd7aed9385f7fead139994000e5b6b7a"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/policy.ui.js": {
+      "bytes": 30483,
+      "sha256": "2ddd1e47bcbd70c09b32704f9d8e8ffa7610a11587c720ba455d53c2a8f97714"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/prompts/diplomacy.js": {
+      "bytes": 30674,
+      "sha256": "db8ca2ea655f402b2413af2b8045ce81d74de7a997b329eec9f3e3e789b5fef9"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/prompts/focus.js": {
+      "bytes": 15695,
+      "sha256": "61c9aa660823866f3840a675b25e7443e3fe0ee550f45f0f932a5daa74f12874"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/prompts/policy.js": {
+      "bytes": 9364,
+      "sha256": "4d1a631655ed55ebbfa21a7ab5dd35c4f61331ce0d264039271ad85f49149b99"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/fief-ledger/modules/worldbook.js": {
+      "bytes": 37105,
+      "sha256": "dd599bfc0653a6aedcb5d978e3c6b16796a2a9266c57611d3c7314551f5ade7a"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/lorebook.json": {
+      "bytes": 82753,
+      "sha256": "8084cb38e337151329783be9d446bfe720a3041f639807c1dcbaf8140425ff39"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/manifest.json": {
+      "bytes": 1746,
+      "sha256": "e86abd63dd90a1c5eab37a683a3bda0ad9b52b3124eed087c53a74d2b69ef06f"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/regex-fief-build.json": {
+      "bytes": 25312,
+      "sha256": "6cf608b186daebd66e1844420c3b7b54661055c027714bd931e6c9ff7974e375"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/regex-fief-domain.json": {
+      "bytes": 40868,
+      "sha256": "47e014730f7e73795bbb5cb62eb6667849c7baaa61470660461308d2f3750d0e"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/regex-fief-report.json": {
+      "bytes": 30962,
+      "sha256": "c4898fc26d931819384a900aa306dc9ec6819b7cc707c5462806b11e078c250e"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-lanh-dia/10.0.0/script-fief-ledger.json": {
+      "bytes": 15294,
+      "sha256": "f9171bad5abdb388a829b7a024f42d1358e17f32c51ff02b9570033b1d8f6405"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-ma-vat-nuong/1.0.2/lorebook.json": {
+      "bytes": 33006,
+      "sha256": "ef798230ae2ffd0bf13d253e5adea57a6f4cd97b64858577d1f0f5aa0475b4aa"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-ma-vat-nuong/1.0.2/manifest.json": {
+      "bytes": 739,
+      "sha256": "c1cbb2f8b77d8bf8ab2cb67cebec8b4c41c361ab152746ab125483585e29e802"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-mao-hiem-gia/1.0.0/lorebook.json": {
+      "bytes": 356291,
+      "sha256": "3c33600dee7eb065e9c5c0b4e1f17bf036df22b8c16168bffe02f4ee0ee7e547"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-mao-hiem-gia/1.0.0/manifest.json": {
+      "bytes": 2987,
+      "sha256": "472855feb46442cebf3a17a529e83f07231d5c100f2915eb3e6012a52810abdd"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-mao-hiem-gia/1.0.0/regex-guild-board.json": {
+      "bytes": 29787,
+      "sha256": "0a0407f98d5874a104476d52515342eaf2c91603ed19365f107883db71387c79"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-mao-hiem-gia/1.0.0/regex-guild-receipt.json": {
+      "bytes": 41443,
+      "sha256": "39416947fc3227055b36a57b02076ea979d4da5dc09fd2c4b84e4d8219f22f14"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-mao-hiem-gia/1.0.0/regex-kalzes-panel.json": {
+      "bytes": 34863,
+      "sha256": "1bfcf9e7b5a50a47f76a6244f8b1ba3fae42baf5ee070fb8f4274ef566e0aec5"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-mao-hiem-gia/1.0.0/script-adventurer-handbook.json": {
+      "bytes": 107748,
+      "sha256": "4a2740011205383b8431efc01171ecfebdebe69bf480d0ac60a299693f0ecc82"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-nhiem-vu-su-thi-trpg/1.5.0/lorebook.json": {
+      "bytes": 118201,
+      "sha256": "fe46e049a2503e0249fd44b058855ed69b37b3d80a0f40b86490032ae04416c6"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-nhiem-vu-su-thi-trpg/1.5.0/manifest.json": {
+      "bytes": 951,
+      "sha256": "54b1b16ef805140739e6c6e4f5d049a36823fa37b6b078886b87f71b80ea78e9"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-quy-tac-vu-khi-vat-ly/1.1.0/lorebook.json": {
+      "bytes": 52536,
+      "sha256": "d9c351a9406c253febecbd772b1a4b1ab62d7f91ca8e4e26ca020b4e51f24bad"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-quy-tac-vu-khi-vat-ly/1.1.0/manifest.json": {
+      "bytes": 815,
+      "sha256": "5345005eaf110b47c1ac540feb3bd25ad58c01fc4af95f11eda4e8bac3d9e6e2"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-thoi-tiet-thien-tuong/2.2.4/lorebook.json": {
+      "bytes": 1520079,
+      "sha256": "4cff2275405d06368ff5978f2403c434c97d52214dcf43767c7d22064e217b6a"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-thoi-tiet-thien-tuong/2.2.4/manifest.json": {
+      "bytes": 2833,
+      "sha256": "a4773fe3cc480e832cfa506a471cbe8c43b05490775c93a982a07494b5fde4dd"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-thoi-tiet-thien-tuong/2.2.4/runtime/astaria-world.js": {
+      "bytes": 3510131,
+      "sha256": "7735c5ea8a337ea9903fcc14bf638f167af2c9ff90b596d64f1a19bbcdb702bb"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-thoi-tiet-thien-tuong/2.2.4/script-du-bao-thien-tuong-v2.2.4-vi.json": {
+      "bytes": 6351,
+      "sha256": "0d1229e531364c36487ed24959770620659a9cff323e7a05e3021bd1e902ebcc"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-toc-rong/1.0.0/lorebook.json": {
+      "bytes": 160197,
+      "sha256": "33f3d7d156218381826973a962ba68dc8a67393d4f6d6a9ee7cbd001671f4ca4"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-toc-rong/1.0.0/manifest.json": {
+      "bytes": 4219,
+      "sha256": "3acf74c8db1907eb5247113f0b72d7e06ef1dae1b8d157897f95f95e2dcf9af6"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-truy-na-san-ban/1.0.0/lorebook.json": {
+      "bytes": 63202,
+      "sha256": "fadea02f35e8a3b69fe76983082136aef8eb279dfdb095f5a4b8d62b6bffdd47"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-truy-na-san-ban/1.0.0/manifest.json": {
+      "bytes": 1150,
+      "sha256": "6271363a6d46b9a8cbe50576ab0a030d281666f420ce07642cfade0f4cafedd7"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-truy-na-san-ban/1.0.0/regex-hunt-board.json": {
+      "bytes": 42517,
+      "sha256": "174f0fb3e02d4be98984cd1642c3c875af1c54995a399b0c5a658ce9ce2d0e22"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-truy-na-san-ban/1.0.0/regex-hunt-hidden.json": {
+      "bytes": 511,
+      "sha256": "721dc7ef8ffe15c96291e7a29ac81cec7552ea87d5d56d00653730d99895e97f"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-truy-na-san-ban/1.0.0/regex-hunt-notes.json": {
+      "bytes": 14030,
+      "sha256": "8011da53d1356718d44b037576d5f558d11b59b003a536f5a91b0cdacd91165d"
+    },
+    "assets/cong_nghe_den/packs/mo-rong-truy-na-san-ban/1.0.0/regex-hunt-result.json": {
+      "bytes": 13639,
+      "sha256": "75706f0ed7616f6eba391502a692ad184c298bb61396cca01241dc0f32005f51"
+    },
+    "assets/cong_nghe_den/packs/nevika-molvan/1.0.0/lorebook.json": {
+      "bytes": 49665,
+      "sha256": "a8007a64a1b5937b923d43f9db71d4c1e82eb8d1a2f03219a94a1c0b740f0c68"
+    },
+    "assets/cong_nghe_den/packs/nevika-molvan/1.0.0/manifest.json": {
+      "bytes": 716,
+      "sha256": "d4e24ddcb23c661b3ee399044103cd35327552025a85c8b64f62862127140865"
+    },
+    "assets/cong_nghe_den/packs/ngan-mong-dem-he/1.1.0/lorebook.json": {
+      "bytes": 82020,
+      "sha256": "0e535fd51fb5331ca0cc504a93e146a982a8df1be1c42ef81dfa7d1652381ccb"
+    },
+    "assets/cong_nghe_den/packs/ngan-mong-dem-he/1.1.0/manifest.json": {
+      "bytes": 789,
+      "sha256": "ca49aa9ccd8247eec032211225ef74a8247d0f72f6be0d05161b80b2f2e2fa36"
+    },
+    "assets/cong_nghe_den/packs/nhan-vat-linh-di-tan/1.0.0/lorebook.json": {
+      "bytes": 21965,
+      "sha256": "db092da8b3cf37f11722cdfd7fcfb73f63361d7eb9f1e51d3c9deee446a0143e"
+    },
+    "assets/cong_nghe_den/packs/nhan-vat-linh-di-tan/1.0.0/manifest.json": {
+      "bytes": 697,
+      "sha256": "8542b781157c2b0eced66088dc5b725d93ec9fdac5c5c62544e731d265150433"
+    },
+    "assets/cong_nghe_den/packs/niduo-anh-trang-tarot/1.2.0/lorebook.json": {
+      "bytes": 19860,
+      "sha256": "c313954e7ee6de991b90384ad198dcf4ebc5de140ab71543942f3e442e5ca5bf"
+    },
+    "assets/cong_nghe_den/packs/niduo-anh-trang-tarot/1.2.0/manifest.json": {
+      "bytes": 1435,
+      "sha256": "eb70c034eda3b3bd11650e88c160b7de8b4fccc2626e662770d412a0f1ba272d"
+    },
+    "assets/cong_nghe_den/packs/nu-phap-su-mac-no-eleanor/2.0.0/lorebook.json": {
+      "bytes": 229408,
+      "sha256": "29a28e9547e4be1548c57087a79bbd22cb08e6f3930f49d2b688bdb4ee90e659"
+    },
+    "assets/cong_nghe_den/packs/nu-phap-su-mac-no-eleanor/2.0.0/manifest.json": {
+      "bytes": 741,
+      "sha256": "52a173a8b76381d506755746225820c36196f94b5034111d2ff3b8bc30acb4fe"
+    },
+    "assets/cong_nghe_den/packs/nu-than-nghien-ruou-van-huan-nhi/1.0.1/lorebook.json": {
+      "bytes": 88644,
+      "sha256": "24104c4fd80863ee100f394bd3f1e757916df250b2c41eaf439e5194e20e2850"
+    },
+    "assets/cong_nghe_den/packs/nu-than-nghien-ruou-van-huan-nhi/1.0.1/manifest.json": {
+      "bytes": 1619,
+      "sha256": "629b905e179109146e5ca37ce4c5ec33e62671894fbb8ed7a3e125563cad14e8"
+    },
+    "assets/cong_nghe_den/packs/odette-wach-suc-manh-tarot/1.1.0/lorebook.json": {
+      "bytes": 27472,
+      "sha256": "0e54ffd2db8f87d14748b256245c7033b75eb43bc024ef91691d03d2f200b11d"
+    },
+    "assets/cong_nghe_den/packs/odette-wach-suc-manh-tarot/1.1.0/manifest.json": {
+      "bytes": 1593,
+      "sha256": "2aab5a3a4fec840a91dd05278d293e5628508cbcad9154abcf625bca4d7632e8"
+    },
+    "assets/cong_nghe_den/packs/orika-morfelit/1.00/COMPAT_NOTE.md": {
+      "bytes": 2920,
+      "sha256": "aade9a168799efd1d10c6ec867f98d7bc9429768e6a26ea0031591e642cc9300"
+    },
+    "assets/cong_nghe_den/packs/orika-morfelit/1.00/lorebook.json": {
+      "bytes": 226404,
+      "sha256": "d1176192df126ed6b4516471189ed2cf56f3b37b5cd81b036ffe82c039ab4fdc"
+    },
+    "assets/cong_nghe_den/packs/orika-morfelit/1.00/manifest.json": {
+      "bytes": 1729,
+      "sha256": "70e4e930efe13c613065bc4e9392fb6ee8bd9e4eb355ee82169b3a066d7a7d9a"
+    },
+    "assets/cong_nghe_den/packs/persephone-huyet-toc-luyen-kim/1.0.4/lorebook.json": {
+      "bytes": 43787,
+      "sha256": "57d10e811c018ca5b302da14b499d4a676e41f471af9d89dd69e5c462a591030"
+    },
+    "assets/cong_nghe_den/packs/persephone-huyet-toc-luyen-kim/1.0.4/manifest.json": {
+      "bytes": 1405,
+      "sha256": "fb623a9df03138138cd2671581349ba8edf29382476981e570fa971deb75f2d8"
+    },
+    "assets/cong_nghe_den/packs/ra-soat-thoi-gian/1.1.0/lorebook.json": {
+      "bytes": 3305,
+      "sha256": "f97a38e60288cf86229d6c43bb54f77a18afbb65b0b7f7ce2eb5abfd07e2eed0"
+    },
+    "assets/cong_nghe_den/packs/ra-soat-thoi-gian/1.1.0/manifest.json": {
+      "bytes": 696,
+      "sha256": "b19835ba7789b07f05658251bec51e518a590295e35577b1e32852b2015e63e8"
+    },
+    "assets/cong_nghe_den/packs/remy-vesper/1.1/lorebook.json": {
+      "bytes": 32988,
+      "sha256": "d04d8fa318f0759c3398d4855f4551b07829eae873fd815a9a7df1b3939c15db"
+    },
+    "assets/cong_nghe_den/packs/remy-vesper/1.1/manifest.json": {
+      "bytes": 1434,
+      "sha256": "3d458808b094e123c3dcb929dfe5f8f98a593fa0b17567dd19c1b996df4257ee"
+    },
+    "assets/cong_nghe_den/packs/sanluoluo-hoc-vien-vu-tinh/1.2.0/lorebook.json": {
+      "bytes": 41394,
+      "sha256": "4d0b53e0d619b1cbff69fbfc2a13d73228bf6544d48250f8f2bfef80dc9cb32f"
+    },
+    "assets/cong_nghe_den/packs/sanluoluo-hoc-vien-vu-tinh/1.2.0/manifest.json": {
+      "bytes": 1597,
+      "sha256": "faf058e7f25cfff324f04bb7e3a0ee89abd7e06e835a4ec2ebf0aaeb1b7ceafe"
+    },
+    "assets/cong_nghe_den/packs/su-kien-thong-nhat-astaria/1.1.0/lorebook.json": {
+      "bytes": 19607,
+      "sha256": "cd1cef75672ae805cf751c198976418b5db1ee2d88b3bb085c61065e0184fba7"
+    },
+    "assets/cong_nghe_den/packs/su-kien-thong-nhat-astaria/1.1.0/manifest.json": {
+      "bytes": 990,
+      "sha256": "73ceb846b36874baa2f980637c50b5b9284a65e7b8312d0a3e9687d0a483cfe9"
+    },
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/lorebook.json": {
+      "bytes": 203834,
+      "sha256": "13a165fdf309bf675c859ad724ff6f259810db0467a196d0005ca1d0350b6885"
+    },
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/manifest.json": {
+      "bytes": 2494,
+      "sha256": "1c81af8cc887cf7aafac802e7d306053a784482e6306dd810985ef1a07ee3a6e"
+    },
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/regex-hide.json": {
+      "bytes": 775,
+      "sha256": "a0a09c3d30316a770877a37b22d9bda36f7c1000c7ce55f2166da0ed8f24a11f"
+    },
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/regex-nohist.json": {
+      "bytes": 788,
+      "sha256": "b65bcd2188ec257a579c4285cf24cd3bc6e8d1b7fb03124c6fa1b22d3e4a0be3"
+    },
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/script.json": {
+      "bytes": 2793987,
+      "sha256": "009cfc6592888f9ff1074ea28330ffd611c72956fecd3d09e5c758a42b05d010"
+    },
+    "assets/cong_nghe_den/packs/thanh-vu-si-freya-cornell/1.0.0/lorebook.json": {
+      "bytes": 115716,
+      "sha256": "c66e900cd90b5af5f6d247619529be260b6cfb0867b2b6e2c57a2e83556c8bc9"
+    },
+    "assets/cong_nghe_den/packs/thanh-vu-si-freya-cornell/1.0.0/manifest.json": {
+      "bytes": 710,
+      "sha256": "4a99375bbe1aa2b5b422665cba23aecf98a0788574099c7bab5b74d5f705d863"
+    },
+    "assets/cong_nghe_den/packs/thau-kinh-tam-thanh/0.1.0/lorebook.json": {
+      "bytes": 5170,
+      "sha256": "f17e566646aabb3a066f77da2ac789121c5698b0a732d3d22284522e9855d935"
+    },
+    "assets/cong_nghe_den/packs/thau-kinh-tam-thanh/0.1.0/manifest.json": {
+      "bytes": 1652,
+      "sha256": "43ae984671c81f2c728e8d4324e86246857207baecfdbd257c9f5fcacc2bfb8a"
+    },
+    "assets/cong_nghe_den/packs/thau-kinh-tam-thanh/0.1.0/regex-01ef76a8-1172-43da-a8b4-1ef23016f514.json": {
+      "bytes": 5852,
+      "sha256": "67a30f26bfeda63b31ca23162fc3b9be365de17fffaaf1a61353754547322382"
+    },
+    "assets/cong_nghe_den/packs/thau-kinh-tam-thanh/0.1.0/regex-aa0dce02-b330-499b-8787-761687af60cf.json": {
+      "bytes": 7995,
+      "sha256": "d36f093482f59ce041593d76517c968511f65d1ef38048cdf5e7bdfc7f66e665"
+    },
+    "assets/cong_nghe_den/packs/thau-kinh-tam-thanh/0.1.0/regex-b519d856-aa20-40f2-9b41-9ca099d02c43.json": {
+      "bytes": 2468,
+      "sha256": "dfd4c1ca988af636af5ef38f156b6de28180d4cb26dcd4826ed091ef48a740e5"
+    },
+    "assets/cong_nghe_den/packs/thau-kinh-tam-thanh/0.1.0/script.json": {
+      "bytes": 16624,
+      "sha256": "3d9b356c2ced8a77ce46cfd4b7e21125f0d4310c04b5c5066bfb6374dc02cebc"
+    },
+    "assets/cong_nghe_den/packs/thi-luyen-tinh-ho-enmosolon/1.2.1/lorebook.json": {
+      "bytes": 337809,
+      "sha256": "aad2c97e275ceffc6bf06148e526e2fab10e95270e1062f8cab173aa1eaa6e7e"
+    },
+    "assets/cong_nghe_den/packs/thi-luyen-tinh-ho-enmosolon/1.2.1/manifest.json": {
+      "bytes": 715,
+      "sha256": "24869cea9493be58cd1e4c7d7b4e44a226dce29ca5f763a8bdc1e2749ce4bc27"
+    },
+    "assets/cong_nghe_den/packs/thi-luyen-tinh-ho-enmosolon/1.2.1/script-enmosolon-panel.json": {
+      "bytes": 72503,
+      "sha256": "a7a0f5676ec773f101bd33e6190eba903fe3d869514f34cce965672f8c6e94df"
+    },
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/lorebook.json": {
+      "bytes": 52490,
+      "sha256": "01ea767e5e2463e393f3a46b0000da1efd68efe7fe5e0f184802804a8a1f544c"
+    },
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/manifest.json": {
+      "bytes": 1317,
+      "sha256": "b176dfc010b4309d01f11fbe19bfe7de09bb97cb873cdbebcba3fb5cc6d059c2"
+    },
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/runtime/astaria-terminal.js": {
+      "bytes": 3134672,
+      "sha256": "5e9ee0d00cfb12e719aa53bb2ec2263be1f9f717f76492837dcfd39b5e87f535"
+    },
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/script-thiet-bi-dau-cuoi-astaria-v1.4.6-vi.json": {
+      "bytes": 6771,
+      "sha256": "aecc5cb0b1b9c326b66d3e5355954b496a13250ca405ecaca713fa304a36eb64"
+    },
+    "assets/cong_nghe_den/packs/thoi-hi/1.0.2/lorebook.json": {
+      "bytes": 40058,
+      "sha256": "230778faa19d55b7d85322ba518ce7d848689d4ee3b0843ded70b6917f98aea6"
+    },
+    "assets/cong_nghe_den/packs/thoi-hi/1.0.2/manifest.json": {
+      "bytes": 1449,
+      "sha256": "5fd72e7ecd9786133226899f53c4aa5e235f2ac548ef16ceea163cffabbf94a0"
+    },
+    "assets/cong_nghe_den/packs/thuy-huyen-ishixi4n/1.0.0/lorebook.json": {
+      "bytes": 33329,
+      "sha256": "781417f7db0c5771af6e62c76719bf0786b358ae58ba062d23d554001b607a38"
+    },
+    "assets/cong_nghe_den/packs/thuy-huyen-ishixi4n/1.0.0/manifest.json": {
+      "bytes": 723,
+      "sha256": "15be341b65a3ca9c9d9e7ed06fe610727cd4ec2fb42018110b8cb5b0de459915"
+    },
+    "assets/cong_nghe_den/packs/timii-khien-do-don/0.3/COMPAT_NOTE.md": {
+      "bytes": 1758,
+      "sha256": "06d0be9ca2366c4fdbbaad6149b5bc0080bbf77ee253b62c29ced0301bced9f0"
+    },
+    "assets/cong_nghe_den/packs/timii-khien-do-don/0.3/lorebook.json": {
+      "bytes": 30546,
+      "sha256": "79434fdaffda46eb7ce7588f2e51684053035d0c205c4aa747b612aaff3434f1"
+    },
+    "assets/cong_nghe_den/packs/timii-khien-do-don/0.3/manifest.json": {
+      "bytes": 1413,
+      "sha256": "258a06218c3682613df1db11df979b0ba173aa23b4dc935e8bb273e6663129d8"
+    },
+    "assets/cong_nghe_den/packs/titania-silvana-laurent/1.0/lorebook.json": {
+      "bytes": 56743,
+      "sha256": "925a8be0505291cadc56fa07ba7ba0ca4cfb1be4c8453eff9bbe95b30be813ae"
+    },
+    "assets/cong_nghe_den/packs/titania-silvana-laurent/1.0/manifest.json": {
+      "bytes": 1503,
+      "sha256": "1ec78c5780f693b561cc70ec1066a1f90281065d1c13013de775e18aac396fd6"
+    },
+    "assets/cong_nghe_den/packs/to-nhen-thanh-nu-lucia/3.3.0/lorebook.json": {
+      "bytes": 111735,
+      "sha256": "73be2ad81c20763e8228404828324d7c21e035cae69d6a25e8127dcb11a781e8"
+    },
+    "assets/cong_nghe_den/packs/to-nhen-thanh-nu-lucia/3.3.0/manifest.json": {
+      "bytes": 731,
+      "sha256": "4a236598a734ffdccc0145901dfe09c3817c48ccdcbe7b59f4ad224862f14395"
+    },
+    "assets/cong_nghe_den/packs/to-nhen-thanh-nu-lucia/3.3.0/script-lucia-bgm.json": {
+      "bytes": 34084,
+      "sha256": "7787ea69428fd31adaf9d435bdc98ebabad1cbe677c984d0e4523d5709e6df8f"
+    },
+    "assets/cong_nghe_den/packs/tro-ly-nhiem-vu/3.17.1/lorebook.json": {
+      "bytes": 1227892,
+      "sha256": "df8e5ddd949832fce1106040474af173ab85f1d8cf71965c9fa088b2e8a939be"
+    },
+    "assets/cong_nghe_den/packs/tro-ly-nhiem-vu/3.17.1/manifest.json": {
+      "bytes": 1773,
+      "sha256": "fdacd67e6c9b485baa4f7653d891e74e73d75368a07ad88da29e3048deafa179"
+    },
+    "assets/cong_nghe_den/packs/tro-ly-nhiem-vu/3.17.1/runtime/quest-assistant.js": {
+      "bytes": 1177375,
+      "sha256": "29755d88349b1991ef288d0f3590436b98433a7da48494aa407c3242e5f2257c"
+    },
+    "assets/cong_nghe_den/packs/tro-ly-nhiem-vu/3.17.1/script-tro-ly-nhiem-vu-v3.17.1-vi.json": {
+      "bytes": 6081,
+      "sha256": "7b4d02d6df273d3dcdc2f60915155210d06cd54e42c4e3a5c01b6f0bb706348a"
+    },
+    "assets/cong_nghe_den/packs/tu-an-chung-yen/1.0.0/lorebook.json": {
+      "bytes": 205083,
+      "sha256": "ff259414765540a9d8914cf4f63eb27a44143893cd8705fcae172eea807ef2e8"
+    },
+    "assets/cong_nghe_den/packs/tu-an-chung-yen/1.0.0/manifest.json": {
+      "bytes": 786,
+      "sha256": "2162fd2201dc93620d6e83684552c8e41aeebb368cf70938fc2b16ae890441bf"
+    },
+    "assets/cong_nghe_den/packs/tuyen-tap-phan-dien/2.8.1/lorebook.json": {
+      "bytes": 668526,
+      "sha256": "2e453e4fafb0a150d014c3feaf87338d0d2f92722a2d81bbd4dfe5bb63dedeb9"
+    },
+    "assets/cong_nghe_den/packs/tuyen-tap-phan-dien/2.8.1/manifest.json": {
+      "bytes": 1870,
+      "sha256": "e242ca097ca664a819c24a92b3bbc20b2edb18e101964694a4e09281666dea5c"
+    },
+    "assets/cong_nghe_den/packs/ty-muoi-xac-song-di-gioi/1.0/lorebook.json": {
+      "bytes": 50724,
+      "sha256": "060c5ba292b96ff70397adab9d0830a996709da8d056b20f166410e701e93d6a"
+    },
+    "assets/cong_nghe_den/packs/ty-muoi-xac-song-di-gioi/1.0/manifest.json": {
+      "bytes": 1716,
+      "sha256": "533e1ebc29573cef19dc79097bdf0a738ecb107a8f11391cb56d7c09cbec0763"
+    },
+    "assets/cong_nghe_den/packs/tylphy-phi-cong-at-chu-bai/1.0.4/lorebook.json": {
+      "bytes": 41575,
+      "sha256": "bb004444cefacc9ba285fe1b7ef9d4d7de9c871c87361adc76a63a16b416163e"
+    },
+    "assets/cong_nghe_den/packs/tylphy-phi-cong-at-chu-bai/1.0.4/manifest.json": {
+      "bytes": 1337,
+      "sha256": "baad182fb06c499b76fe435341a3fb2605b70eaf167f2b1956de7be7c9005abd"
+    },
+    "assets/cong_nghe_den/packs/vuong-do-mo-rong-aethergard/1.3.7/lorebook.json": {
+      "bytes": 531593,
+      "sha256": "45d345aa8ec6f8a171bd586406ca5dbe2df5dbf5841be6997309f63927e0333a"
+    },
+    "assets/cong_nghe_den/packs/vuong-do-mo-rong-aethergard/1.3.7/manifest.json": {
+      "bytes": 518,
+      "sha256": "4d29914d5d94c2d93af8b6f34712f93322eb3f64c8bfe75dfd4a69916028e3b2"
+    },
+    "assets/cong_nghe_den/packs/xia-dao-su-tieu-ma-nu/1.6/lorebook.json": {
+      "bytes": 52711,
+      "sha256": "b4110431449ae8be573bf9595ce4e9152d24febebc9cceb2fd41b549a2f91fa2"
+    },
+    "assets/cong_nghe_den/packs/xia-dao-su-tieu-ma-nu/1.6/manifest.json": {
+      "bytes": 1237,
+      "sha256": "2dc952dd4d8452ab04d732ab33880e3a865509f56df84de431b8bce3b215073a"
+    },
+    "assets/cong_nghe_den/packs/xuong-luyen-kim-ryza/1.0.1/lorebook.json": {
+      "bytes": 26558,
+      "sha256": "1dd1bb74efbc0d6809423ec31d08c6ec3d41a1cc9d9c4517a1c59615819696f5"
+    },
+    "assets/cong_nghe_den/packs/xuong-luyen-kim-ryza/1.0.1/manifest.json": {
+      "bytes": 1239,
+      "sha256": "b61ddb0d1df94b166c78ec2714856ee9ab4ca36b3ebdc260e73560a52368da45"
+    },
+    "assets/cong_nghe_den/packs/yen-diet-long-co-ilimes/1.7.0/lorebook.json": {
+      "bytes": 198060,
+      "sha256": "ea9822c31c42be65d07f0d1f3f6c7a2268b830d1309f191ecad80267b331ca58"
+    },
+    "assets/cong_nghe_den/packs/yen-diet-long-co-ilimes/1.7.0/manifest.json": {
+      "bytes": 746,
+      "sha256": "1680741154063fa7b5072c506dd3be100b7902deefd7268715461b317aaf20b0"
+    },
+    "assets/cong_nghe_den/packs/yoizuki-chie-lycoris/1.0.0/COMPAT_NOTE.md": {
+      "bytes": 2598,
+      "sha256": "0172ea39751bc0006035980a7c2255bd3f3e1a864d422eac740b0304617a4d34"
+    },
+    "assets/cong_nghe_den/packs/yoizuki-chie-lycoris/1.0.0/lorebook.json": {
+      "bytes": 141205,
+      "sha256": "e5c568ac104eeec506f14a3cfcf118bc8b25d6d2b84906fdcb60861714089720"
+    },
+    "assets/cong_nghe_den/packs/yoizuki-chie-lycoris/1.0.0/manifest.json": {
+      "bytes": 1979,
+      "sha256": "f617f2c1fe6cf0b40f6cb0d1a1702805b4b061c5676753c7247a634ee943bf79"
+    },
+    "assets/cong_nghe_den/registry.json": {
+      "bytes": 91055,
+      "sha256": "a2a1ba3a179df4aff5a5c616f0f0dd6ae679f1231eb2d074732bf32ac6475ddc"
+    },
+    "index.html": {
+      "bytes": 5696,
+      "sha256": "9405cba162d8dc8cfa48a0116f9d14577f2faaba979557be5dd77db88ffb5417"
+    },
+    "README.md": {
+      "bytes": 1401,
+      "sha256": "49036bd170441f0ca0d85b7c7db15f89dd0d26c5f213f1a26fa63df15158cec9"
+    }
+  }
+}

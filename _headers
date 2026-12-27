@@ -1,0 +1,20 @@
+/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Access-Control-Allow-Headers: *
+  X-Content-Type-Options: nosniff
+
+/assets/cong_nghe_den/registry.json
+  Cache-Control: public, max-age=60, must-revalidate
+
+/assets/cong_nghe_den/catalog-guides.json
+  Cache-Control: public, max-age=60, must-revalidate
+
+/assets/cong_nghe_den/manager/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/assets/cong_nghe_den/covers/*
+  Cache-Control: public, max-age=2592000, immutable
+
+/assets/cong_nghe_den/packs/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

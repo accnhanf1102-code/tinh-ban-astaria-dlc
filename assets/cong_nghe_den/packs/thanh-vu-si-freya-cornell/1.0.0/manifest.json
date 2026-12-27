@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "thanh-vu-si-freya-cornell",
+  "name": "Thánh Vũ Sĩ Freya Cornell",
+  "version": "1.0.0",
+  "description": "Nhân vật Freya Cornell (Thánh Vũ Sĩ Song Thần Tuyển / Học Giả Du Hành) cùng sự kiện giải cứu Bình Minh Và Lệch Hướng. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 3,
+    "managedNamePrefix": "[Freya Cornell]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

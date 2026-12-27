@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "thuy-huyen-ishixi4n",
+  "name": "Thủy Huyền (Chiến Pháp Sư Ma Giới)",
+  "version": "1.0.0",
+  "description": "Nhân vật Chiến Pháp Sư Ma Giới Thủy Huyền (ISHIXI4N / Tri Nguyên): 1 mục chính bật mặc định + 1 bản cũ tắt mặc định. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Thủy Huyền]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

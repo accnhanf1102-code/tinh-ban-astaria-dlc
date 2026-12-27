@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nu-phap-su-mac-no-eleanor",
+  "name": "Nữ Pháp Sư Mắc Nợ (Eleanor)",
+  "version": "2.0.0",
+  "description": "Nhân vật Eleanor (Nữ Pháp Sư Mắc Nợ, Học Viện Vụ Tinh) cùng hệ thống nhiệm vụ trả nợ, hồi hương và xây dựng xưởng chế tạo. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Eleanor Mắc Nợ]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": 999,
+  "id": "8a4e91c2-3d7f-4b16-9e2a-5c0f1d8b6a04",
+  "scriptName": "[Lõi AI Nương] Trường terminal",
+  "findRegex": "/(?:(>)|^|\\r?\\n+)[ \\t]*(Nhiệm vụ|Sản phẩm|Đầu ra|Kế hoạch|Nhật ký|Quá trình|Báo cáo|Thu hoạch)[ \\t]*:[ \\t]*([^\\r\\n<]+)(?=[ \\t]*(?:[\\r\\n]+[^<]*)?<\\/(?:term|report)>)/gi",
+  "replaceString": "$1<div class=\"ai-kv\" data-k=\"$2\"><span class=\"ai-kv-k\">$2</span><div class=\"ai-kv-v\">$3</div></div>"
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "alice-core",
+  "name": "Lõi Alice — Tiên Cảnh Vĩnh Hằng (Hệ Thống SEN v2.1)",
+  "version": "1.0.1",
+  "exclusiveGroup": "system_core",
+  "mutuallyExclusiveWith": [
+    "eyon-core",
+    "chan-vuong-core",
+    "ai-nuong-core"
+  ],
+  "compatNotes": [
+    "BẮT BUỘC giữ đồng bộ exclusiveGroup: \"system_core\" và danh sách mutuallyExclusiveWith đủ cả 3 lõi còn lại (\"eyon-core\", \"chan-vuong-core\", \"ai-nuong-core\") khớp với registry.json khi cập nhật từ Raw."
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[DLC][Lõi Hệ Thống] Lõi Alice",
+    "conflictRules": [
+      {
+        "key": "dinh-menh-truu-tap-uid33",
+        "expectedBaseUid": 33,
+        "namePatterns": [
+          "[DLC][Mở Rộng][Định Mệnh Trừu Tạp]"
+        ]
+      },
+      {
+        "key": "base-he-thong-dinh-menh",
+        "namePatterns": [
+          "[Bản Gốc][Hệ Thống Định Mệnh]"
+        ],
+        "restoreOnMissingLedger": false
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "b4e8f2a1-7c3d-4e95-9a12-6f0c8d4e15b1",
+        "file": "regex-alice-doi-thoai-vi.json",
+        "label": "[Alice] Giao Diện Đối Thoại"
+      },
+      {
+        "id": "b4e8f2a1-7c3d-4e95-9a12-6f0c8d4e15b2",
+        "file": "regex-alice-ac-mong-linh-xam-nhap-vi.json",
+        "label": "[Alice] Ác Mộng Linh Xâm Nhập"
+      },
+      {
+        "id": "b4e8f2a1-7c3d-4e95-9a12-6f0c8d4e15b3",
+        "file": "regex-alice-sat-y-vi.json",
+        "label": "[Alice] Sát Ý Bò Trườn"
+      },
+      {
+        "id": "b4e8f2a1-7c3d-4e95-9a12-6f0c8d4e15b4",
+        "file": "regex-alice-sach-dong-thoai-vi.json",
+        "label": "[Alice] Sách Cổ Tích"
+      },
+      {
+        "id": "b4e8f2a1-7c3d-4e95-9a12-6f0c8d4e15b5",
+        "file": "regex-alice-rut-the-vi.json",
+        "label": "[Alice] Rút Thẻ Định Mệnh (Màn Đen)"
+      }
+    ],
+    "conflictRules": [
+      {
+        "key": "base-dinh-menh-truu-tap",
+        "ids": [
+          "c9472880-7a0a-4920-953c-d259de77ff8a"
+        ],
+        "excludeIds": [
+          "b4e8f2a1-7c3d-4e95-9a12-6f0c8d4e15b5"
+        ],
+        "namePatterns": [
+          "định mệnh trừu tạp"
+        ],
+        "findRegexIncludes": "<state_bar>",
+        "requireDestinationDisplay": true,
+        "requireNonEmptyReplace": true
+      }
+    ]
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "b4e8f2a1-7c3d-4e95-9a12-6f0c8d4e15a1",
+        "file": "script-alice-sen-v2.1-vi.json",
+        "forceEnabled": true,
+        "label": "Alice — Hệ Thống Giá Trị SEN v2.1 (VI)"
+      }
+    ]
+  }
+}

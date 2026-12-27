@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "lilium-camellia",
+  "name": "Lilium · Camellia — Chủ Tiệm Hoa Thụ Hải Vô Tận",
+  "version": "2.0.0",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Nhân vật Lilium · Camellia v2.0.0: 1 mục Lorebook bật mặc định, dùng EJS động tương thích MVU Zod 1.2.5 (stat_data.partners_list).",
+  "managedNamePrefixes": [
+    "[Lilium Camellia]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Lilium Camellia]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 1 mục Worldbook (uid=11181 bật mặc định), tiền tố quản lý [Lilium Camellia].",
+    "Đã di trú hoàn toàn logic EJS động sang stat_data.partners_list chuẩn MVU Zod 1.2.5 (hỗ trợ cả trạng thái chưa gặp và đã gặp).",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

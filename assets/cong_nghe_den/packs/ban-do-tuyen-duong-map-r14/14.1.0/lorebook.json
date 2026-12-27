@@ -1,0 +1,52 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "displayIndex": 0,
+      "comment": "[Công Nghệ Đen][Bản Đồ] Ghi Chú Bản Đồ Tuyến Đường r14.1",
+      "disable": true,
+      "constant": false,
+      "selective": true,
+      "key": [],
+      "selectiveLogic": 0,
+      "keysecondary": [],
+      "scanDepth": null,
+      "vectorized": false,
+      "position": 1,
+      "role": null,
+      "depth": 4,
+      "order": 601,
+      "content": "Gói Công Nghệ Đen: Bản Đồ Tuyến Đường (ban-do-tuyen-duong-map-r14 v14.1.0).\n- Mục này được tắt sẵn (disable: true) để không tiêu tốn token AI.\n- Gói cung cấp lớp phủ hiển thị tuyến đường di chuyển, vị trí hiện tại (stat_data.world.location) và dữ liệu 159 mốc bản đồ chuẩn hóa V4.3.4 khớp với đồ thị địa lý runtime_geo_compact_data.",
+      "useProbability": true,
+      "probability": 100,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delayUntilRecursion": false,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "addMemo": true,
+      "matchPersonaDescription": false,
+      "matchCharacterDescription": false,
+      "matchCharacterPersonality": false,
+      "matchCharacterDepthPrompt": false,
+      "matchScenario": false,
+      "matchCreatorNotes": false,
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": null,
+      "automationId": "",
+      "ignoreBudget": false,
+      "outletName": "",
+      "triggers": [],
+      "characterFilter": {
+        "isExclude": false,
+        "names": [],
+        "tags": []
+      }
+    }
+  }
+}

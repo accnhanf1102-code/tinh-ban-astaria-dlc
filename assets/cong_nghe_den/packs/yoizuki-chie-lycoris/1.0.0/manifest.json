@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "yoizuki-chie-lycoris",
+  "name": "Yoizuki Chie · Lycoris",
+  "version": "1.0.0",
+  "description": "Nhân vật đồng hành Yoizuki Chie · Lycoris (Huyết Tộc Thân Vương song hình thái Xích Quỷ <-> Bỉ Ngạn Chi Hoa, cơ chế Quan Tài Huyết, nâng cấp Thần Thoại Đệ Lục Giai; tương thích MVU Zod 1.2.5 & CharInfo-Manager v2; 4 mục Lorebook uid=390201..390204 bật mặc định, cảnh báo high-token).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 4,
+    "expectedEnabledEntryCount": 4,
+    "managedNamePrefix": "[DLC][Nhân Vật][Yoizuki Chie]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: chuyển khóa quan hệ sang stat_data.partners_list, cấp bậc sang life_tier, hiệu ứng trạng thái sang status_effects, kỹ năng/trang bị sang skills/equipment.",
+    "Chuyển cờ ẩn kỹ năng cũ sang _hidden (boolean) để tương thích giao diện 1.2.5 khi đồng bộ song hình thái oni <-> flower.",
+    "Cập nhật biểu thức nhận diện thẻ chiến đấu sang bộ tiêu đề tiếng Việt chuẩn V4.3.4 ({Suy diễn tài nguyên tiền chiến}, {Tổng quan chiến huống}, {Tổng quan chiến sự}, {Thứ tự hành động}, {Hành động chiến thuật}, {Hành động tấn công}, {Kết toán chiến đấu}).",
+    "Chuẩn hóa hàm phân tích cấp bậc (parseTierNum) nhận diện cả số 1..7 lẫn từ Hán-Việt/tiếng Việt (nhất..thất, một..bảy) để kích hoạt nâng cấp Thần Thoại Đệ Lục Giai.",
+    "Chuẩn hóa CharInfo-Manager v2 với \"Đài từ xuất hiện\" và giữ nguyên 2 ảnh i.ibb.co còn hoạt động cùng số phiên bản gốc 1.0.0."
+  ]
+}

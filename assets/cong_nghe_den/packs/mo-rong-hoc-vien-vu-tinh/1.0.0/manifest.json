@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-hoc-vien-vu-tinh",
+  "name": "Mở Rộng Học Viện Vụ Tinh",
+  "version": "1.0.0",
+  "description": "Mở rộng hệ thống Học Viện Vụ Tinh: quy tắc cấp bậc & ký túc xá, định luận đạo sư, chu kỳ lịch trình, danh sách đạo sư tinh anh và định luận chiết khấu.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 5,
+    "expectedEnabledEntryCount": 5,
+    "managedNamePrefix": "[Học Viện Vụ Tinh]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

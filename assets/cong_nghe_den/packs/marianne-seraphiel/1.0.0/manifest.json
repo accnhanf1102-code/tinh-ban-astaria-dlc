@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "marianne-seraphiel",
+  "name": "Marianne Seraphiel",
+  "version": "1.0.0",
+  "description": "Nhân vật đồng hành Marianne Seraphiel (tương thích MVU Zod 1.2.5 & CharInfo-Manager v2 với Đài từ xuất hiện và 10 ảnh i.ibb.co; 1 mục Lorebook uid=431717 bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Marianne]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

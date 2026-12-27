@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tinh Bàn Astaria v1.1.2 — Kho DLC Trực Tuyến</title>
+  <style>
+    :root {
+      --bg-deep: #070b18;
+      --bg-card: rgba(16, 23, 46, 0.86);
+      --border: rgba(148, 178, 255, 0.22);
+      --text: #eef3ff;
+      --muted: #9eb0d6;
+      --accent: #7aa7ff;
+      --gold: #f0cf86;
+      --ok: #5fe0b0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 15%, rgba(122, 167, 255, 0.22), transparent 42%),
+        radial-gradient(circle at 80% 80%, rgba(240, 207, 134, 0.14), transparent 38%),
+        linear-gradient(160deg, #060914 0%, #0d1530 55%, #070b18 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .panel {
+      width: 100%;
+      max-width: 760px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(95, 224, 176, 0.12);
+      border: 1px solid rgba(95, 224, 176, 0.35);
+      color: var(--ok);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--ok);
+      box-shadow: 0 0 10px var(--ok);
+    }
+    h1 {
+      margin: 18px 0 8px;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.2;
+      color: #ffffff;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat {
+      padding: 16px;
+      border-radius: 12px;
+      background: rgba(9, 14, 30, 0.65);
+      border: 1px solid rgba(148, 178, 255, 0.16);
+    }
+    .stat .label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .stat .value {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    .links {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .link-card {
+      display: block;
+      text-decoration: none;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(122, 167, 255, 0.25);
+      background: rgba(122, 167, 255, 0.08);
+      color: var(--text);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .link-card:hover {
+      border-color: var(--accent);
+      background: rgba(122, 167, 255, 0.16);
+    }
+    .link-card strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 2px;
+      color: var(--accent);
+    }
+    .link-card span {
+      font-size: 13px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .note {
+      margin: 0;
+      padding-top: 16px;
+      border-top: 1px solid rgba(148, 178, 255, 0.14);
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    code {
+      background: rgba(148, 178, 255, 0.12);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #dce8ff;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <div class="badge"><span class="dot"></span>Trạng thái hoạt động · CDN Trực tuyến</div>
+    <h1>Tinh Bàn Astaria v1.1.2</h1>
+    <p class="subtitle">
+      Kho tài nguyên DLC Việt hóa trực tuyến dành cho Thiên Chương Định Mệnh V4.3.4.
+      Hỗ trợ tải nhanh qua Cloudflare Pages và bản dự phòng GitHub Pages với CORS mở cho SillyTavern.
+    </p>
+    <section class="stats" aria-label="Thống kê kho tài nguyên">
+      <div class="stat">
+        <div class="label">Phiên bản Trình quản lý</div>
+        <div class="value">v1.1.2</div>
+      </div>
+      <div class="stat">
+        <div class="label">Gói DLC hoạt động</div>
+        <div class="value">99 gói DLC</div>
+      </div>
+      <div class="stat">
+        <div class="label">Ảnh bìa tối ưu</div>
+        <div class="value">39 ảnh bìa WebP</div>
+      </div>
+    </section>
+    <section class="links" aria-label="Liên kết máy chủ">
+      <a class="link-card" href="https://tinh-ban-astaria.pages.dev/assets/cong_nghe_den/registry.json" target="_blank" rel="noopener noreferrer">
+        <strong>Cloudflare Pages (Máy chủ chính)</strong>
+        <span>https://tinh-ban-astaria.pages.dev/assets/cong_nghe_den</span>
+      </a>
+      <a class="link-card" href="https://accnhanf1102-code.github.io/tinh-ban-astaria-dlc/assets/cong_nghe_den/registry.json" target="_blank" rel="noopener noreferrer">
+        <strong>GitHub Pages (Bản dự phòng)</strong>
+        <span>https://accnhanf1102-code.github.io/tinh-ban-astaria-dlc/assets/cong_nghe_den</span>
+      </a>
+    </section>
+    <p class="note">
+      Điểm kiểm tra: <code>assets/cong_nghe_den/registry.json</code> ·
+      <code>assets/cong_nghe_den/catalog-guides.json</code> ·
+      <code>manifest-online.json</code>.<br />
+      Kho này chỉ phục vụ trình quản lý Tinh Bàn Astaria và các gói DLC mở rộng, không chứa mã nguồn hoặc tài nguyên lõi của Card gốc.
+    </p>
+  </main>
+</body>
+</html>

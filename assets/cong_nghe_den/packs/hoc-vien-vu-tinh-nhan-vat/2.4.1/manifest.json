@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "hoc-vien-vu-tinh-nhan-vat",
+  "name": "Học Viện Vụ Tinh — Nhân Vật Mở Rộng",
+  "version": "2.4.1",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Gói mở rộng Học Viện Vụ Tinh (v2.4.1): 14 mục Lorebook bật mặc định gồm 8 nhân vật, 5 mục NSFW đi kèm và 1 mục chủng tộc Ảnh Ma (bật cùng Melis). Tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+  "managedNamePrefixes": [
+    "[Học Viện Vụ Tinh NV]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 14,
+    "expectedEnabledEntryCount": 14,
+    "managedNamePrefix": "[Học Viện Vụ Tinh NV]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc an toàn trên stat_data.partners_list.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường Đài từ xuất hiện cho cả 8 nhân vật.",
+    "Bao gồm 8 nhân vật, 5 mục NSFW đi kèm và chủng tộc Ảnh Ma (uid=175844, bật cùng Melis).",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

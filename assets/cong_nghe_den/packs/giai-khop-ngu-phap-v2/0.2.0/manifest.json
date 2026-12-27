@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "giai-khop-ngu-phap-v2",
+  "name": "Ngữ Pháp Giải Khớp v2",
+  "version": "0.2.0",
+  "description": "Bộ quy tắc giải khớp ngữ pháp v0.2.0 (3 mục Lorebook constant bật mặc định): tự tắt bản gốc uid=43 (Tạo Nhân Vật), uid=51 (Giới Hạn Hiệu Quả Phẩm Chất) và thay thế Fiona uid=4 (Giới Hạn Hiệu Quả Phẩm Chất) & uid=9 (Đa Dạng Hóa Hiệu Quả).",
+  "compatNotes": [
+    "Giữ nguyên phiên bản Raw gốc (0.2.0); không tự tăng số phiên bản ngoài Raw.",
+    "Khi nâng cấp từ bản Raw, bắt buộc bảo toàn allowCrossDlc: true và targetDlcId: \"fiona-combat-protocol\" trên cả hai quy tắc fiona_quality_effect_cap (uid=4) và fiona_effect_diversification (uid=9).",
+    "Chi tiết xem tại 05_Cap_Nhat/DLC_VietHoa_Dot_29_NewSmall8/COMPAT_NOTE.md."
+  ],
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 3,
+    "managedNamePrefix": "Tạo Nhân Vật (Bản Giải Khớp)",
+    "conflictRules": [
+      {
+        "key": "base_character_creation",
+        "expectedBaseUid": 43,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]tạo nhân vật"
+        ]
+      },
+      {
+        "key": "base_quality_effect_cap",
+        "expectedBaseUid": 51,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]giới hạn hiệu quả phẩm chất"
+        ]
+      },
+      {
+        "key": "fiona_quality_effect_cap",
+        "expectedBaseUid": 4,
+        "allowCrossDlc": true,
+        "targetDlcId": "fiona-combat-protocol",
+        "namePatterns": [
+          "[dlc][mở rộng][giao thức chiến đấu phức tạp & toàn diện][giới hạn hiệu quả phẩm chất]"
+        ]
+      },
+      {
+        "key": "fiona_effect_diversification",
+        "expectedBaseUid": 9,
+        "allowCrossDlc": true,
+        "targetDlcId": "fiona-combat-protocol",
+        "namePatterns": [
+          "[dlc][mở rộng][giao thức chiến đấu phức tạp & toàn diện][quy tắc đa dạng hóa hiệu quả kỹ năng trang bị đạo cụ & đăng thần trường giai]"
+        ]
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

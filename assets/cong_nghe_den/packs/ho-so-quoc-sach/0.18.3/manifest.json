@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "ho-so-quoc-sach",
+  "name": "Hồ Sơ Quốc Sách v0.18.3",
+  "version": "0.18.3",
+  "description": "Hồ Sơ Quốc Sách v0.18.3 (tương thích MVU Zod 1.2.5): gói Script + Regex (không có Lorebook) diễn tiến Cây Quốc Sách ngầm sau mỗi lượt truyện thông qua API bên ngoài, kèm thẻ <TinNhanhQuocSach/> đọc stat_data.news và national_focus.news_bar. Gồm 1 Script TavernHelper (bóng nổi + menu Đũa Thần, giao diện Shadow DOM, đồ thị Canvas) và 3 Regex (hiển thị thẻ tin nhanh, ẩn tầng cũ từ độ sâu >= 5, gỡ khỏi ngữ cảnh).",
+  "mutuallyExclusiveWith": [],
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "5b0e3f5a-8f2d-4c21-9d0a-6f1c2e7a4b01",
+        "file": "regex-1-news-card.json",
+        "label": "Thẻ Tin Nhanh Quốc Sách"
+      },
+      {
+        "id": "5b0e3f5a-8f2d-4c21-9d0a-6f1c2e7a4b03",
+        "file": "regex-2-hide-old.json",
+        "label": "Ẩn Tin Nhanh Quốc Sách Tầng Cũ"
+      },
+      {
+        "id": "5b0e3f5a-8f2d-4c21-9d0a-6f1c2e7a4b02",
+        "file": "regex-3-strip-prompt.json",
+        "label": "Gỡ Tin Nhanh Quốc Sách Khỏi Ngữ Cảnh"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "3f6c2a9e-5d41-4b8a-9e07-1c2d8b4f6a13",
+        "file": "script.json",
+        "forceEnabled": true,
+        "label": "[DLC][Hồ Sơ Quốc Sách] Hồ Sơ Quốc Sách v0.18.3 (VI)"
+      }
+    ]
+  },
+  "compatNotes": [
+    "Gói thuần Script + Regex (không có Lorebook tĩnh); Tinh Bàn Astaria 1.1.0 đã được cập nhật trong loader-client.mjs và installer.mjs để nạp, kiểm định và gỡ gói 0-Lorebook nguyên bản.",
+    "Tương thích MVU Zod 1.2.5: đọc world.time, world.location, news và ghi nhánh anh em national_focus (kèm national_focus.news_bar). Không còn phụ thuộc khóa cũ tiếng Trung.",
+    "Đồng bộ thẻ <TinNhanhQuocSach/> giữa script.json và cả 3 tệp Regex (hiển thị tầng mới maxDepth=4, ẩn tầng cũ minDepth=5, gỡ khỏi ngữ cảnh promptOnly=true).",
+    "Hàm storyDay() đã hỗ trợ định dạng ngày tháng tiếng Việt của V4.3.4 (bao gồm Kỷ nguyên Phục Hưng, Năm/Tháng/Ngày, thứ trong tuần, giờ:phút) và ISO.",
+    "Nhãn dữ liệu stat_data.news dùng khóa tiếng Việt/chuẩn hóa; phông chữ Be Vietnam Pro và Lora; đặt host.lang = \"vi\" và dùng bố cục văn bản ngang chuẩn.",
+    "Đã nới rộng giới hạn độ dài tiếng Việt trong .max() và đối tượng limits (description: 360, choice: 180, detailed: 4, resolvedEvents: 2, progress: 3).",
+    "Giữ tiền tố sách thế giới động bookPrefix = \"HoSoQuocSach-\" và thẻ chỉ dẫn GUIDANCE_TAG = \"ChiDanQuocSach\" hoàn toàn không chứa CJK."
+  ]
+}

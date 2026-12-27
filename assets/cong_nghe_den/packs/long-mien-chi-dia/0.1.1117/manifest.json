@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "long-mien-chi-dia",
+  "name": "Long Miên Chi Địa Và Vô Miên Chi Long",
+  "version": "0.1.1117",
+  "description": "Chuỗi sự kiện lớn tại Đông Duy Lâm Hải & Sơn Mạch Long Tích xoay quanh Vảy Rồng Đỏ Cam Ảm Đạm, Helia · Ignis và Diệu Nhật Long Cơ Hestia (6 mục Lorebook bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 8,
+    "expectedEnabledEntryCount": 8,
+    "managedNamePrefix": "[Long Miên Chi Địa]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

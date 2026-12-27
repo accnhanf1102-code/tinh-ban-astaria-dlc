@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "dai-luc-nam-thap-tu",
+  "name": "Đại Lục Nam Thập Tự",
+  "version": "2.0.0",
+  "description": "Gói mở rộng địa lý, thế lực, lịch sử, ma vật, nhân vật & sự kiện Đại Lục Nam Thập Tự v2.0.0 (tương thích Thiên Chương Định Mệnh V4.3.4 & MVU Zod 1.2.5): 133 mục Lorebook (124 bật mặc định, 9 tắt sẵn, 13 constant, 31 mục EJS đã biên dịch qua, 19 nhân vật có Đài từ xuất hiện). Tách biệt hoàn toàn với Thiết bị đầu cuối Astaria.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 140,
+    "expectedEnabledEntryCount": 126,
+    "managedNamePrefix": "[WS][DLC][Nam Thập Tự]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

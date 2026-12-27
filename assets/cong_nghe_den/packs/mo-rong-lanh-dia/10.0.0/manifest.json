@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-lanh-dia",
+  "name": "Mở Rộng Lãnh Địa v10",
+  "version": "10.0.0",
+  "description": "Gói mở rộng quản trị lãnh địa v10.0.0 (WB v1.0.21, 8 bậc quy mô thêm Vị Diện): 7 mục Lorebook [Mở Rộng Lãnh Địa] (tất cả 7 mục bật mặc định theo bản gốc v1.0.21, đã tách riêng Sự Kiện Thống Nhất Astaria sang gói su-kien-thong-nhat-astaria 1.1.0), 3 Regex giao diện HTML phiên bản A (<fief_domain>, <fief_build>, <fief_report>), và 1 Script Hồ Sơ Lãnh Địa v0.9.97 (Local VI) tự lưu trữ 17 module tại Server_Local. Tương thích MVU Zod 1.2.5 và Thiên Chương Định Mệnh V4.3.4.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 12,
+    "expectedEnabledEntryCount": 12,
+    "managedNamePrefix": "[Mở Rộng Lãnh Địa]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "fief:fief_domain:display",
+        "file": "regex-fief-domain.json",
+        "label": "Tổng Quan Lãnh Địa (<fief_domain>)"
+      },
+      {
+        "id": "fief:fief_build:display",
+        "file": "regex-fief-build.json",
+        "label": "Quy Hoạch Xây Dựng (<fief_build>)"
+      },
+      {
+        "id": "fief:fief_report:display",
+        "file": "regex-fief-report.json",
+        "label": "Quyết Toán Hàng Tháng (<fief_report>)"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "fief-ledger",
+        "file": "script-fief-ledger.json",
+        "forceEnabled": true,
+        "label": "Hồ Sơ Lãnh Địa v0.9.97 (Local VI)"
+      }
+    ]
+  }
+}

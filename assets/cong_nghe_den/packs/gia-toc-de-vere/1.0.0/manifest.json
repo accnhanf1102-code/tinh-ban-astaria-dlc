@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "gia-toc-de-vere",
+  "name": "Gia Tộc De Vere (Eleanor & Reinhardt)",
+  "version": "1.0.0",
+  "description": "Bộ đôi nhân vật Gia Tộc De Vere (Thành Ngân Phàm / Pháo Đài Phong Bạo): Eleanor de Vere và Reinhardt de Vere. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Gia Tộc De Vere]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "am-anh-shadow-engine",
+  "name": "Âm Ảnh (Shadow Engine)",
+  "version": "1.0.0",
+  "category": "Mở Rộng",
+  "tab": "extension",
+  "description": "Động cơ bầu không khí kỳ bí Âm Ảnh (Shadow Engine v1.0.0): 2 mục Worldbook EJS động (Động Cơ Chính + Kho Tông Giọng 62 sắc thái, bật mặc định), tự động điều tiết nhịp điệu dị văn, tin đồn, sự kiện vĩ mô và tình huống hiếm theo địa điểm/thời gian.",
+  "managedNamePrefixes": [
+    "[DLC][Mở Rộng][Âm Ảnh]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[DLC][Mở Rộng][Âm Ảnh]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc stat_data.world.time, stat_data.world.location, stat_data.events.signals và fallback an toàn cho stat_data.events.random_calamity / Tai Ách Ngẫu Nhiên.",
+    "Giữ nguyên 100% các khóa engine liên thông: globalThis.__astariaShadowTurn, shadow_turn_state, shadow_hit_turns, shadow_big_turns, shadow_rare_turns, shadow_gap_turns, astaria_weather_inject, astaria_creature_inject, astaria_inject_material, astaria_book_inject, astaria_inject_extensions.",
+    "2 mục Worldbook (uid 1, 2; order 810, 811; constant: true; position: 4; depth: 1) bật mặc định, bản địa hóa đầy đủ regex nhận diện ngữ cảnh và địa danh tiếng Việt.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói mở rộng nào khác."
+  ]
+}

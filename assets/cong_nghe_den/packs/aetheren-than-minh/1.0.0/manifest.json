@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "aetheren-than-minh",
+  "name": "Thần Minh Aetheren",
+  "version": "1.0.0",
+  "description": "Làm đẹp biểu hiện kỹ năng, chú ngữ, thi ca & bi văn Thần Minh Aetheren (<ae-skill>, <ae-spell>, <ae-poem>): 1 mục Lorebook constant và 2 Regex HTML/CSS/SVG.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Mở Rộng][Làm Đẹp]Biểu Hiện Kỹ Năng & Thi Ca Thần Minh Aetheren",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "464f4523-9e4b-5148-9622-cc930cacda20",
+        "file": "regex-464f4523-9e4b-5148-9622-cc930cacda20.json",
+        "label": "Thần Minh Aetheren - Biểu Hiện Kỹ Năng & Chú Ngữ"
+      },
+      {
+        "id": "a29f138f-5ca2-5861-aa43-a2cfd8b8aec8",
+        "file": "regex-a29f138f-5ca2-5861-aa43-a2cfd8b8aec8.json",
+        "label": "Thần Minh Aetheren - Biểu Hiện Thi Ca & Bi Văn"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

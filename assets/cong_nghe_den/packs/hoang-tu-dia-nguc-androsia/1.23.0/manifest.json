@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "hoang-tu-dia-nguc-androsia",
+  "name": "Hoàng Tử Địa Ngục Androsia (Ác Mộng Xâm Lăng)",
+  "version": "1.23.0",
+  "description": "Nhân vật \"Hoàng Tử Địa Ngục\" Androsia de Lorde (AP), hệ thống tạo vật triệu hồi và tuyến sự kiện tùy chọn Ác Mộng Xâm Lăng. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 7,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Androsia]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

@@ -1,0 +1,1803 @@
+{
+  "schemaVersion": 1,
+  "managerLatestVersion": "1.1.2",
+  "updatedAt": "2026-12-27T05:36:18.698Z",
+  "tabs": [
+    {
+      "id": "system_core",
+      "label": "Lõi Hệ Thống",
+      "description": "Các gói DLC Lõi Hệ Thống rời (Lõi Alice, Lõi Eyon, Lõi Chân Vương, Lõi AI Nương).",
+      "order": 1
+    },
+    {
+      "id": "extension",
+      "label": "Mở Rộng",
+      "description": "Mở rộng hệ thống, khu vực, quy tắc thế giới, thần hệ và thí luyện.",
+      "order": 2
+    },
+    {
+      "id": "event",
+      "label": "Sự Kiện",
+      "description": "Boss thế giới và các chuỗi sự kiện lớn trên đại lục.",
+      "order": 3
+    },
+    {
+      "id": "character",
+      "label": "Nhân Vật",
+      "description": "Nhân vật đồng hành, gia tộc và tuyến nhiệm vụ cá nhân.",
+      "order": 4
+    },
+    {
+      "id": "dark_tech",
+      "label": "Công Nghệ Đen",
+      "description": "Hệ thống chiến đấu chuyên sâu và cơ chế giao diện phức tạp.",
+      "order": 5
+    }
+  ],
+  "exclusiveGroups": {
+    "system_core": {
+      "label": "Lõi Hệ Thống",
+      "hint": "Khóa độc quyền: chỉ được bật 1 Lõi Hệ Thống rời tại cùng một thời điểm. Hãy tắt gói đang bật trước khi chọn gói khác."
+    }
+  },
+  "packs": [
+    {
+      "id": "alice-core",
+      "name": "Lõi Alice — Tiên Cảnh Vĩnh Hằng (Hệ Thống SEN v2.1)",
+      "version": "1.0.1",
+      "category": "Lõi Hệ Thống",
+      "tab": "system_core",
+      "sortOrder": 1,
+      "summary": "Gói Lõi Hệ Thống rời Alice (Hệ Thống Giá Trị SEN v2.1 · Tiên Cảnh Vĩnh Hằng): 1 mục Lorebook constant (tự tắt toàn bộ 22 mục [Bản Gốc][Hệ Thống Định Mệnh] và uid=33 Định Mệnh Trừu Tạp), 5 Regex giao diện & rút thẻ (tự tắt Regex gốc <state_bar>), và 1 Script SEN v2.1 (tương thích MVU Zod 1.2.5).",
+      "manifestPath": "packs/alice-core/1.0.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [
+        "eyon-core",
+        "chan-vuong-core",
+        "ai-nuong-core"
+      ],
+      "exclusiveGroup": "system_core",
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/3ca3d824-5f29-4382-8e2e-22739cd70028/cover.png?v=2026-10-07T14%3A21%3A38.183Z",
+      "contentHash": "2d7c2018a756"
+    },
+    {
+      "id": "eyon-core",
+      "name": "Lõi Eyon — Bàn Làm Việc Lịch Sử β1.9.4",
+      "version": "1.0.1",
+      "category": "Lõi Hệ Thống",
+      "tab": "system_core",
+      "sortOrder": 2,
+      "summary": "Gói Lõi Hệ Thống rời Eyon (Bàn Làm Việc Lịch Sử β1.9.4 · runtime 0.15.2): 1 mục Lorebook constant (uid=0, Truy Nguyên Lịch Sử, Thám Hiểm Hư Cảnh, Gia Phả Tông Tộc, Khế Ước Định Mệnh; tự tắt toàn bộ 22 mục [Bản Gốc][Hệ Thống Định Mệnh]), 4 Regex giao diện, và 1 Script Thin Loader tự host workbench tại Server_Local (:16635).",
+      "manifestPath": "packs/eyon-core/1.0.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [
+        "alice-core",
+        "chan-vuong-core",
+        "ai-nuong-core"
+      ],
+      "exclusiveGroup": "system_core",
+      "thumbnail": "https://raw.githubusercontent.com/hanhaichuan0525-cloud/EyonAssets/main/mood/%E4%BC%8A%E9%9B%8D%E5%A4%B4%E5%83%8F_bright.png",
+      "contentHash": "a74c8b909580"
+    },
+    {
+      "id": "chan-vuong-core",
+      "name": "Lõi Chân Vương RC19.76 — Nhà Hát Giấy v3 (V0.3.105)",
+      "version": "2.0.0",
+      "category": "Lõi Hệ Thống",
+      "tab": "system_core",
+      "sortOrder": 30,
+      "summary": "Gói Lõi Hệ Thống rời Lõi Chân Vương RC19.76 (Nhà Hát Giấy v3 · build V0.3.105-RC19.76-VI, 7 Anh Linh Quán Miện: Cơ Nguyệt, Carolyn, Yelena, Christina, Erin & Tương Cà, Livia, Mariana): 1 mục Lorebook constant (uid=0, true_king_v2.prompt_payload; tự tắt toàn bộ 22 mục [Bản Gốc][Hệ Thống Định Mệnh]), 13 Regex giao diện đối thoại & ẩn tiểu kịch trường, 1 Script trình nạp RC19.76 và 16 tệp runtime/Nhà Hát Giấy tự host tại Server_Local (716 ảnh WebP trên trueking-core.pages.dev, thêm 8 nhãn dán ước nguyện mới). Bản 1.0.0 (RC16) được giữ nguyên vẹn.",
+      "manifestPath": "packs/chan-vuong-core/2.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [
+        "alice-core",
+        "eyon-core",
+        "ai-nuong-core"
+      ],
+      "exclusiveGroup": "system_core",
+      "thumbnail": "https://raw.githubusercontent.com/kulsetiid/true-king-home-v3/4ad51ce7611b40fc54337a4a966a8f85b0ac90ca/assets/fd77e2e2234c92b54675d299d6be271c6c378732fdfa067d95bcb712ac5fb4b0.webp",
+      "cover": "https://kulsetiid.github.io/true-king-roster/paper-home-v3/20261011-paper-home-network-v1/assets/0ce8d1aeacc4e9784f03263d5d56001ebcd64414df8d6fca6af733be502915f2.webp",
+      "contentHash": "6964a8a9ab7a"
+    },
+    {
+      "id": "ai-nuong-core",
+      "name": "Lõi AI Nương — Tiệc Trà Đám Mây",
+      "version": "1.2.0-kimi.1",
+      "category": "Lõi Hệ Thống",
+      "tab": "system_core",
+      "sortOrder": 40,
+      "summary": "Gói Lõi Hệ Thống rời Lõi AI Nương (Tiệc Trà Đám Mây v1.2.0-kimi.1 · bản thử nghiệm trước preview-kimi gồm Kimi và tùy chỉnh đặt tên): 2 mục Lorebook constant tách theo QD1 (tự tắt toàn bộ 22 mục [Bản Gốc][Hệ Thống Định Mệnh]), 8 Regex giao diện đối thoại/terminal/chiến đấu (126/126 ảnh iili.io), và 2 Script (Terminal AI Nương + Tiệc Trà Đám Mây độc lập, tương thích MVU Zod 1.2.5).",
+      "manifestPath": "packs/ai-nuong-core/1.2.0-kimi.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [
+        "alice-core",
+        "eyon-core",
+        "chan-vuong-core"
+      ],
+      "exclusiveGroup": "system_core",
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/b2df0348-c7de-42cc-b47e-1d8cb69ee351/cover.png?v=2026-12-08T10%3A02%3A24.754Z",
+      "contentHash": "01d806fa2776"
+    },
+    {
+      "id": "fiona-combat-protocol",
+      "name": "Giao Thức Chiến Đấu Fiona",
+      "version": "1.8.6",
+      "category": "Chiến đấu & Giao diện",
+      "tab": "dark_tech",
+      "sortOrder": 10,
+      "summary": "Nâng cấp toàn diện hệ thống chiến đấu & sản xuất v1.8.6 (thuần VI/EN & MVU Zod 1.2.5, 0 CJK, 0 fullwidth, tắt auto-update CDN): 14 mục Lorebook (+Minh Văn, +Tọa Độ Chiến Trường 2D mặc định tắt; tự tắt 9 mục gốc trùng lặp), 2 Regex làm đẹp (DLC 1.8.6 giải mã & Việt hóa Base64 HTML battle parser + Thanh Trạng Thái DLC v1.6.2, tự tắt regex cũ 1582ce84-31ff-4272-9c65-d312921c75e5 và không ghi đè Kho Chứa COMBATPRO 20b30892-cd42-414a-a90a-b20a44f0b685), 2 Script hỗ trợ (Mục lục hiệp v1.6.9 & Bộ chọn hành động v1.6.9).",
+      "manifestPath": "packs/fiona-combat-protocol/1.8.6/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/819cb54c-7448-42ce-9955-62bcf46e7e99/cover.png?v=2026-12-08T13%3A48%3A54.952Z",
+      "contentHash": "4726c9dd77fc"
+    },
+    {
+      "id": "ban-do-tuyen-duong-map-r14",
+      "name": "Bản Đồ Tuyến Đường (map-r14.1 & Vá Mốc V4.3.4)",
+      "version": "14.1.0",
+      "category": "Bản đồ & Điều hướng",
+      "tab": "dark_tech",
+      "sortOrder": 30,
+      "summary": "Lớp phủ hiển thị mạng lưới tuyến đường di chuyển trên bản đồ OpenSeadragon (tương thích MVU Zod 1.2.5 & stat_data.world.location) kèm nút bấm Vá 159 Mốc Bản Đồ V4.3.4 đồng bộ 6 tên địa danh khớp 100% load_compact.js. Chạy song song được với Fiona.",
+      "manifestPath": "packs/ban-do-tuyen-duong-map-r14/14.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/0a1a703d-ee82-4857-9b13-b7738ec09fcb/cover.png?v=2026-11-01T05%3A54%3A55.882Z",
+      "contentHash": "09ff43f0d275"
+    },
+    {
+      "id": "chung-gioi-thap-cuc",
+      "name": "Chung Giới Thập Cực (Boss Thế Giới)",
+      "version": "0.6.0",
+      "category": "Boss Thế Giới & Sự Kiện",
+      "tab": "event",
+      "sortOrder": 10,
+      "summary": "Gói mở rộng 10 Boss Thế Giới giáng lâm từ Tầng 6 Lv.22+, đếm ngược 6 tháng trên 10 khu vực V4.3.4: 12 mục Lorebook [Chung Giới Thập Cực] (11 bật mặc định + 1 bản vá tùy chọn tắt mặc định), chạy song song với Fiona.",
+      "manifestPath": "packs/chung-gioi-thap-cuc/0.6.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/gLSrXk5p/22-28-15-908102202.png",
+      "contentHash": "f56f8f71e4ec"
+    },
+    {
+      "id": "mo-rong-ma-vat-nuong",
+      "name": "Mở Rộng Ma Vật Nương (Quy Tắc Hóa Thân)",
+      "version": "1.0.2",
+      "category": "Quy tắc thế giới",
+      "tab": "extension",
+      "sortOrder": 20,
+      "summary": "Quy tắc xúc xắc ẩn biến kẻ địch phi trí tuệ thành Ma Vật Nương (40% bật mặc định, kèm 2 mức 5% và 20% tắt mặc định).",
+      "manifestPath": "packs/mo-rong-ma-vat-nuong/1.0.2/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/1d5c2ccb-62af-439b-9e91-28d692fcb3bd/cover.png?v=2026-12-06T18%3A09%3A19.035Z",
+      "contentHash": "b87124887ccd"
+    },
+    {
+      "id": "nhan-vat-linh-di-tan",
+      "name": "Tản■■ (Nhân Vật Linh Dị)",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 130,
+      "summary": "Nhân vật đồng hành hệ Linh Dị Tản■■ (A Tản / Quỷ Tản), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+      "manifestPath": "packs/nhan-vat-linh-di-tan/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://files.catbox.moe/enptgq.png",
+      "cover": "https://files.catbox.moe/giiuy4.png",
+      "contentHash": "9a4c7846ef98"
+    },
+    {
+      "id": "gia-toc-de-vere",
+      "name": "Gia Tộc De Vere (Eleanor & Reinhardt)",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 120,
+      "summary": "Bộ đôi nhân vật Gia Tộc De Vere (Thành Ngân Phàm / Pháo Đài Phong Bạo): Eleanor de Vere và Reinhardt de Vere.",
+      "manifestPath": "packs/gia-toc-de-vere/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/0LZxwZ0/image.png",
+      "cover": "https://i.ibb.co/0p7ynw8k/5.png",
+      "contentHash": "7c08d1ec5a9b"
+    },
+    {
+      "id": "thuy-huyen-ishixi4n",
+      "name": "Thủy Huyền (Chiến Pháp Sư Ma Giới)",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 110,
+      "summary": "Nhân vật Chiến Pháp Sư Ma Giới Thủy Huyền (ISHIXI4N / Tri Nguyên): 1 mục chính bật mặc định + 1 bản cũ tắt mặc định.",
+      "manifestPath": "packs/thuy-huyen-ishixi4n/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/BHkwMhh7/file-000000003e4c82068deb609ea31d0b97.png",
+      "contentHash": "c55d8db6be9d"
+    },
+    {
+      "id": "dac-phai-vien-zejian",
+      "name": "Đặc Phái Viên Zejian Sandriel",
+      "version": "0.3.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 100,
+      "summary": "Đặc Phái Viên Đế Quốc Augustim — Zejian Sandriel tại Aethergard: 1 mục nhân vật bật mặc định + 1 mục kim chỉ nam triệu hồi tắt mặc định.",
+      "manifestPath": "packs/dac-phai-vien-zejian/0.3.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/N6QSRMhf/Comfy-UI-00048.png",
+      "contentHash": "6ea3d2a94851"
+    },
+    {
+      "id": "milia-atrox",
+      "name": "Milia Atrox (Ma Vương Đang Trưởng Thành)",
+      "version": "0.0.13",
+      "category": "Nhân vật & Sự kiện",
+      "tab": "character",
+      "sortOrder": 70,
+      "summary": "Nhân vật Milia Atrox và sự kiện mở màn từ Ám Vực, hỗ trợ phân nhánh Tuyến Ma Vương Từ Bi / Tuyến Ám Vực Chi Chủ.",
+      "manifestPath": "packs/milia-atrox/0.0.13/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://files.catbox.moe/pp2vtp.png",
+      "cover": "https://files.catbox.moe/a7v9c7.png",
+      "contentHash": "c3bc09e8282a"
+    },
+    {
+      "id": "do-nha-ashen-raven",
+      "name": "Độ Nha Ashen Raven",
+      "version": "1.24.0",
+      "category": "Nhân vật & Triệu hồi",
+      "tab": "character",
+      "sortOrder": 80,
+      "summary": "Nhân vật \"Độ Nha\" Ashen Raven (Pháp Hoàn Borens / Vùng Đất Cao Chiếu Vụ / Cảng Vụ Tinh) cùng hệ thống tạo vật triệu hồi.",
+      "manifestPath": "packs/do-nha-ashen-raven/1.24.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/dJ5Mf3cc/image.png",
+      "cover": "https://i.ibb.co/xqcgjw1Y/SDXL-03372.png",
+      "contentHash": "7ec264cc83b8"
+    },
+    {
+      "id": "nu-than-nghien-ruou-van-huan-nhi",
+      "name": "Nữ Thần Nghiện Rượu Femme Soule & Vạn Ma Điện",
+      "version": "1.0.1",
+      "category": "Nhân vật & Sự kiện",
+      "tab": "character",
+      "sortOrder": 30,
+      "summary": "Bổ sung nhân vật Femme Soule (Nữ Thần Nghiện Rượu), chuỗi sự kiện Dẫn Nhập & Vạn Ma Điện (dùng biến riêng events.femme_soule_stage tránh xung đột) và Kho Vũ Khí Thất Tông Tội (4 mục bật mặc định).",
+      "manifestPath": "packs/nu-than-nghien-ruou-van-huan-nhi/1.0.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/nu-than-nghien-ruou-van-huan-nhi.webp",
+      "cover": "covers/nu-than-nghien-ruou-van-huan-nhi.webp",
+      "contentHash": "46040a55e01e"
+    },
+    {
+      "id": "dai-thong-linh-helbeni",
+      "name": "Đại Thống Lĩnh Helbeni",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 90,
+      "summary": "Bổ sung nhân vật Helbeni (Đại Thống Lĩnh Đế Quốc Augustim tại Aethergard), tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+      "manifestPath": "packs/dai-thong-linh-helbeni/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/r2bSjHQr/03-45-58-45472134.png",
+      "contentHash": "ddf70148b9a6"
+    },
+    {
+      "id": "thanh-vu-si-freya-cornell",
+      "name": "Thánh Vũ Sĩ Freya Cornell",
+      "version": "1.0.0",
+      "category": "Nhân vật & Sự kiện",
+      "tab": "character",
+      "sortOrder": 60,
+      "summary": "Bổ sung nhân vật Freya Cornell (Thánh Vũ Sĩ Song Thần Tuyển / Học Giả Du Hành) và sự kiện gặp gỡ giải cứu khi nguy kịch (2 mục bật mặc định).",
+      "manifestPath": "packs/thanh-vu-si-freya-cornell/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://bee-reg-ab.imagency.cn/mr/202611/12/6af5dc6c5cace.png",
+      "contentHash": "758d808b302b"
+    },
+    {
+      "id": "hoang-tu-dia-nguc-androsia",
+      "name": "Hoàng Tử Địa Ngục Androsia (Ác Mộng Xâm Lăng)",
+      "version": "1.23.0",
+      "category": "Nhân vật & Sự kiện",
+      "tab": "character",
+      "sortOrder": 40,
+      "summary": "Bổ sung nhân vật Androsia de Lorde và tạo vật triệu hồi (2 mục bật mặc định), kèm 3 mục sự kiện Ác Mộng Xâm Lăng / Ác Mộng Linh tắt sẵn để người chơi tự bật theo ý.",
+      "manifestPath": "packs/hoang-tu-dia-nguc-androsia/1.23.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/q3DmJm6x/SDXL-07227.png",
+      "contentHash": "168fa8904615"
+    },
+    {
+      "id": "nu-phap-su-mac-no-eleanor",
+      "name": "Nữ Pháp Sư Mắc Nợ (Eleanor)",
+      "version": "2.0.0",
+      "category": "Nhân vật & Tuyến Nhiệm Vụ",
+      "tab": "character",
+      "sortOrder": 50,
+      "summary": "Bổ sung nhân vật Eleanor (Nữ Pháp Sư Mắc Nợ tốt nghiệp Học Viện Vụ Tinh) với chuỗi nhiệm vụ trả nợ, hồi hương Trấn Lưu Ly và lập xưởng chế tạo riêng (tách biệt hoàn toàn với Eleanor de Vere).",
+      "manifestPath": "packs/nu-phap-su-mac-no-eleanor/2.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/rf70Hgt3/Etouxiang.png",
+      "cover": "https://i.ibb.co/tpN1hs75/Elihui.png",
+      "contentHash": "a43f2d221030"
+    },
+    {
+      "id": "ky-sinh-di-bien-yaya",
+      "name": "Ký Sinh Dị Biến (Yaya)",
+      "version": "1.0.0",
+      "category": "Sự kiện Thế giới & Nhân vật",
+      "tab": "event",
+      "sortOrder": 20,
+      "summary": "Chuỗi sự kiện thế giới 8 giai đoạn Ký Sinh Dị Biến (từ Rơi Vỏ đến Viễn Chinh tại Thành Nova · Valentia & Thụ Hải Vô Tận), đồ giám 8 sinh vật Dị Biến và đồng hành Yaya (12 mục Lorebook, 11 bật mặc định, uid=10 tắt sẵn).",
+      "manifestPath": "packs/ky-sinh-di-bien-yaya/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/G3ThqtNV/nai-32.png",
+      "cover": "https://i.ibb.co/XfVB2Tdq/nai-30.png",
+      "contentHash": "0361ba810498"
+    },
+    {
+      "id": "long-mien-chi-dia",
+      "name": "Long Miên Chi Địa Và Vô Miên Chi Long",
+      "version": "0.1.1117",
+      "category": "Sự kiện Lớn & Nhân vật",
+      "tab": "event",
+      "sortOrder": 30,
+      "summary": "Chuỗi sự kiện lớn tại Đông Duy Lâm Hải & Sơn Mạch Long Tích xoay quanh Vảy Rồng Đỏ Cam Ảm Đạm, Helia · Ignis và Diệu Nhật Long Cơ Hestia (6 mục Lorebook bật mặc định).",
+      "manifestPath": "packs/long-mien-chi-dia/0.1.1117/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/85f10613-4037-488d-a022-e2d886d8edb3/cover.png?v=2026-11-17T16%3A56%3A05.640Z",
+      "contentHash": "0f3b8307f03c"
+    },
+    {
+      "id": "anh-xa-than-he-cuu-quoc",
+      "name": "Ảnh Xà Thần Hệ Và Cửu Quốc",
+      "version": "1.2.0",
+      "category": "Thần Hệ, Thần Tuyển & Sự kiện",
+      "tab": "extension",
+      "sortOrder": 30,
+      "summary": "Bổ sung tôn giáo Cổ Thần Xà Lịch Sử · Lekurga, 8 vị thần Ảnh Xà cho hệ thống Thần Tuyển Giả, Thánh Nữ Iyon và chuỗi sự kiện Ảnh Xà Cửu Quốc sau khi đăng thần (13 mục Lorebook bật mặc định).",
+      "manifestPath": "packs/anh-xa-than-he-cuu-quoc/1.2.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://files.catbox.moe/r98umf.png",
+      "cover": "https://files.catbox.moe/czjkdf.png",
+      "contentHash": "b1ced2fb7f51"
+    },
+    {
+      "id": "yen-diet-long-co-ilimes",
+      "name": "Yên Diệt Long Cơ Ilimes Và Bảo Khố",
+      "version": "1.7.0",
+      "category": "Nhân vật & Sự kiện",
+      "tab": "character",
+      "sortOrder": 20,
+      "summary": "Nhân vật Yên Diệt Long Cơ · Ilimes, chuỗi sự kiện Bảo Khố Của Long Cơ (tương thích null cốt lõi), 4 Tứ Phương Thần Khí và trạng thái sau khi hoàn thành sự kiện phục hồi (4 mục Lorebook bật mặc định).",
+      "manifestPath": "packs/yen-diet-long-co-ilimes/1.7.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/DgDqLYQy/inpaint-00015.png",
+      "contentHash": "c4509ad58449"
+    },
+    {
+      "id": "tu-an-chung-yen",
+      "name": "Tứ Ấn Chung Yên",
+      "version": "1.0.0",
+      "category": "Nhân vật & Chuỗi Sự kiện",
+      "tab": "event",
+      "sortOrder": 40,
+      "summary": "4 nhân vật Tứ Ấn (Bạch Miện · Christine, Xích Nhận · Aresa, Hắc Thực · Famina, Hôi Liêm · Morrigan) cùng 4 chuỗi sự kiện riêng tại Aethergard, Trấn Hồng Diệp, Thành Ngân Phàm và Đầm Lầy Bi Minh (12 mục Lorebook bật mặc định).",
+      "manifestPath": "packs/tu-an-chung-yen/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://files.catbox.moe/qq3sdt.png",
+      "contentHash": "89954b85cd1e"
+    },
+    {
+      "id": "to-nhen-thanh-nu-lucia",
+      "name": "Tơ Nhện Và Thánh Nữ Khung Vòm (Lucia)",
+      "version": "3.3.0",
+      "category": "Nhân vật, Sự kiện & Âm nhạc",
+      "tab": "event",
+      "sortOrder": 50,
+      "summary": "Nhân vật Lucia, chuỗi sự kiện 6 màn Tơ Nhện Và Thánh Nữ Khung Vòm cùng Script Máy Phát Nhạc Toàn Cục Trận Chiến Định Mệnh v3.3 tự động phát và dừng BGM theo cốt truyện (2 mục Lorebook bật mặc định + 1 Script forceEnabled).",
+      "manifestPath": "packs/to-nhen-thanh-nu-lucia/3.3.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://pic1.imgdb.cn/i/034lIDQTjfRUs9bSK3iVVN.png",
+      "contentHash": "d90f36d7e64e"
+    },
+    {
+      "id": "thi-luyen-tinh-ho-enmosolon",
+      "name": "Thí Luyện Tinh Hồ (Enmosolon)",
+      "version": "1.2.1",
+      "category": "Nhân vật, Thí luyện & Giao diện",
+      "tab": "extension",
+      "sortOrder": 40,
+      "summary": "Nhân vật Enmosolon · Star Arc · Genoni, hệ thống Thí Luyện 6 cấp độ cùng Script Bảng Nhật Ký Thí Luyện Tinh Hồ thêm nút xem tiến độ trực tiếp từ stat_data (2 mục Lorebook bật mặc định + 1 Script forceEnabled).",
+      "manifestPath": "packs/thi-luyen-tinh-ho-enmosolon/1.2.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/b9d5fd4f-e5ea-4744-864e-79b79f9ae945/cover.png?v=2026-12-07T19%3A09%3A26.742Z",
+      "contentHash": "0aedfb817a50"
+    },
+    {
+      "id": "mo-rong-mao-hiem-gia",
+      "name": "Mở Rộng Mạo Hiểm Giả",
+      "version": "1.0.0",
+      "category": "Hệ Thống, Khu Vực & Giao Diện",
+      "tab": "extension",
+      "sortOrder": 10,
+      "summary": "Mở rộng toàn diện Công Hội Mạo Hiểm Giả, Thành Phố Phong Ấn Kalzes, Vô Tận Địa Thành 13 tầng (L01..L13) và Hội Săn Bắn Thú Minh tại Kalashlias: 55 mục Lorebook (tự tắt 5 mục V4.3.4 xung đột uid=58, 437, 454, 455, 456), 3 Regex HTML và 1 Script Sổ Tay Mạo Hiểm Giả forceEnabled.",
+      "manifestPath": "packs/mo-rong-mao-hiem-gia/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/f4a75d46-d0aa-4c8d-9ced-c8399da87c73/cover.png?v=2026-11-18T15%3A46%3A54.854Z",
+      "contentHash": "15a7c9574bf0"
+    },
+    {
+      "id": "mireya-va-lucille",
+      "name": "Mireya & Lucille·Vera (Gói Hợp Nhất)",
+      "version": "2.0.0",
+      "category": "Nhân Vật, Pháp Thuật & Nhiệm Vụ",
+      "tab": "character",
+      "sortOrder": 10,
+      "summary": "Gói hợp nhất Mireya·Hurst & Lucille·Vera: 75 mục Lorebook (54 bật mặc định / 21 tắt sẵn), 2 Regex đa thẻ (Mireya & Lucille) và 2 Script quả cầu nổi (Sổ Tay Pháp Thuật & Quả Cầu Theo Dõi Nhiệm Vụ v2).",
+      "manifestPath": "packs/mireya-va-lucille/2.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/F4KHZb4v/1501-1094852940099581-ori-00001.png",
+      "cover": "https://i.ibb.co/4R1N7V3T/1230-433880083816508-ori-00001.jpg",
+      "contentHash": "799de1f68216"
+    },
+    {
+      "id": "kieu-moc-tu-cau",
+      "name": "Kiều Mộc Tú Cầu",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 140,
+      "summary": "Nhân vật đồng hành Kiều Mộc Tú Cầu (1 mục Lorebook bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện).",
+      "manifestPath": "packs/kieu-moc-tu-cau/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/TMc7JCWG/Screenshot-2026-11-25-00-29-31-150-com-sora214-plana-app-edit.jpg",
+      "cover": "https://i.ibb.co/DgTqqMv5/plana-20261125-003948-807-gen000000000184-687136396.png",
+      "contentHash": "8fadaae276a1"
+    },
+    {
+      "id": "ma-nu-duc-vong-tina-tarot",
+      "name": "Ma Nữ Dục Vọng Tina (Tarot)",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 150,
+      "summary": "Nhân vật đồng hành Tina thuộc Chuỗi Ấn Tượng Tarot (1 mục Lorebook bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2).",
+      "manifestPath": "packs/ma-nu-duc-vong-tina-tarot/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/MQN7HQW/nai-28.png",
+      "cover": "https://i.ibb.co/1JRzbGJL/nai-24.png",
+      "contentHash": "54005f4d983b"
+    },
+    {
+      "id": "ma-thuat-su-ysera-raven-tarot",
+      "name": "Ma Thuật Sư Ysera Raven (Tarot)",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 160,
+      "summary": "Nhân vật đồng hành Ysera Raven thuộc Chuỗi Ấn Tượng Tarot (1 mục Lorebook bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2).",
+      "manifestPath": "packs/ma-thuat-su-ysera-raven-tarot/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/vyCzLpk/nai-38.png",
+      "cover": "https://i.ibb.co/pvbqdVYs/c32431eb-0240-42f3-ac33-51cb7f56d227.png",
+      "contentHash": "679f4070b7e2"
+    },
+    {
+      "id": "mo-rong-hoc-vien-vu-tinh",
+      "name": "Mở Rộng Học Viện Vụ Tinh",
+      "version": "1.0.0",
+      "category": "Mở rộng Học viện",
+      "tab": "extension",
+      "sortOrder": 50,
+      "summary": "Mở rộng Học Viện Vụ Tinh với 5 mục Lorebook bật mặc định: cấp bậc & ký túc xá, đạo sư tinh anh, chu kỳ lịch trình học viện và chiết khấu.",
+      "manifestPath": "packs/mo-rong-hoc-vien-vu-tinh/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/20e16104-f829-43d7-bfb1-778da38f94ea/cover.png?v=2026-11-27T04%3A24%3A23.361Z",
+      "contentHash": "3438161b24af"
+    },
+    {
+      "id": "mo-rong-quy-tac-vu-khi-vat-ly",
+      "name": "Mở Rộng Quy Tắc Vũ Khí Vật Lý",
+      "version": "1.1.0",
+      "category": "Mở rộng Chiến đấu",
+      "tab": "extension",
+      "sortOrder": 60,
+      "summary": "Quy tắc tạo & chiến đấu vũ khí vật lý (2 mục Lorebook bật mặc định tự động thích ứng Fiona / Bản Nguyên Bản qua getwi).",
+      "manifestPath": "packs/mo-rong-quy-tac-vu-khi-vat-ly/1.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/61941054-f9ae-4550-ad2d-fa58aa689cac/cover.png?v=2026-11-01T05%3A55%3A16.415Z",
+      "contentHash": "30387320fc47"
+    },
+    {
+      "id": "mo-rong-nhiem-vu-su-thi-trpg",
+      "name": "Mở Rộng Nhiệm Vụ Sử Thi & Tự Sự TRPG",
+      "version": "1.5.0",
+      "category": "Hệ thống & Tự sự",
+      "tab": "extension",
+      "sortOrder": 70,
+      "summary": "Bản nâng cấp 1.5.0 với 12 mục Lorebook [Nhiệm Vụ Sử Thi & TRPG] (12/12 bật mặc định: 11 constant + uid=9 selective): chỉ dẫn tự sự TRPG, kho module đa nguồn, kiểm định phi chiến đấu & chuyên trường lĩnh vực, phá vách Hư Hải, thiết luật chống thu thập, giao thức suy diễn & trình diễn sân khấu Thiếu Nữ☆Ca Kịch, Mưu Đồ & Đồng Hồ Hủy Diệt (Arkham Horror), hệ thống con module và nhiệm vụ ngắn.",
+      "manifestPath": "packs/mo-rong-nhiem-vu-su-thi-trpg/1.5.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/20cf5714-a251-4661-a1f5-9584e779858a/cover.jpg?v=2026-12-09T05%3A26%3A44.057Z",
+      "contentHash": "4daaa383d627"
+    },
+    {
+      "id": "chu-thuat-tu-dai-chu-linh",
+      "name": "Chú Thuật Hồi Chiến - Tứ Đại Chú Linh Thiên Tai",
+      "version": "1.0.0",
+      "category": "Boss & Chú Linh",
+      "tab": "event",
+      "sortOrder": 60,
+      "summary": "Gói sự kiện Boss Tứ Đại Chú Linh Thiên Tai (Jogo, Hanami, Mahito, Dagon) kèm tổng cương quy tắc chiến đấu V4.3.4 (5 mục Lorebook bật mặc định).",
+      "manifestPath": "packs/chu-thuat-tu-dai-chu-linh/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/bb2d0d2c-d630-4af3-82f1-c15718c86163/cover.jpg?v=2026-11-11T16%3A11%3A07.682Z",
+      "contentHash": "e24362580fa6"
+    },
+    {
+      "id": "chu-thuat-thap-anh-sukuna",
+      "name": "Chú Thuật Hồi Chiến - Thập Ảnh Sukuna",
+      "version": "1.0.0",
+      "category": "Boss & Sự kiện",
+      "tab": "event",
+      "sortOrder": 70,
+      "summary": "Gói sự kiện Quyết Chiến Thập Ảnh Sukuna & Mahoraga kèm EJS 6 giai đoạn chuẩn stat_data.events.signals (3 mục Lorebook bật mặc định).",
+      "manifestPath": "packs/chu-thuat-thap-anh-sukuna/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/64dcad9f-a591-4638-bf58-27f387fa2117/cover.jpg?v=2026-11-12T05%3A18%3A18.306Z",
+      "contentHash": "ec7bba9aa035"
+    },
+    {
+      "id": "mo-rong-thoi-tiet-thien-tuong",
+      "name": "Mở Rộng Thời Tiết Và Thiên Tượng",
+      "version": "2.2.4",
+      "category": "Mở rộng Thiên tượng",
+      "tab": "extension",
+      "sortOrder": 80,
+      "summary": "Astaria · Thế Giới v2.2.4 (thuần MVU Zod 1.2.5, 0 CJK, 0 CN fallback, 0 dấu câu toàn chiều rộng, đã tắt hoàn toàn CDN live): Worldbook tổng tập 11 mục (10 bật mặc định, uid=38 tắt sẵn, uid=218/219 bộ điều phối tai ách EJS/JS; chứa 104 Thiên Tượng, 80 Hiện Tượng, 77 Sinh Vật, 56 Thực Vật, 42 Vật Liệu, 30 Sách) và Thin Loader UUID a7c3f8d2-... nạp runtime/astaria-world.js tự host tại Server_Local :6630. Vẫn giữ nguyên bản cũ 1.0.0/1.1.0/1.2.0/2.2.3.",
+      "manifestPath": "packs/mo-rong-thoi-tiet-thien-tuong/2.2.4/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/0b6687e6-85bc-4e43-bdb3-d5fdd377fc00/cover.png?v=2026-12-12T09%3A24%3A16.281Z",
+      "contentHash": "133d2f74f94f"
+    },
+    {
+      "id": "mo-rong-truy-na-san-ban",
+      "name": "Mở Rộng Truy Nã Săn Bắn",
+      "version": "1.0.0",
+      "category": "Mở rộng Công hội",
+      "tab": "extension",
+      "sortOrder": 90,
+      "summary": "Gói mở rộng Truy Nã Săn Bắn & Đồ Giám Thợ Săn: 8 mục Lorebook (kích hoạt theo giấy phép săn bắn, Công hội hoặc khu vực hoang dã chuẩn Location_Name.json) và 4 Regex giao diện/ẩn gửi (<hunt_board>, <hunt_notes>, <hunt_result>).",
+      "manifestPath": "packs/mo-rong-truy-na-san-ban/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/ac6a96da-8380-4c2c-93d2-074bf749a5ab/cover.webp?v=2026-11-02T08%3A58%3A23.160Z",
+      "contentHash": "021835f469ec"
+    },
+    {
+      "id": "mo-rong-danh-hieu-van-danh-cuc",
+      "name": "Mở Rộng Danh Hiệu (Vạn Danh Cục)",
+      "version": "1.6.0",
+      "category": "Hệ thống & Danh hiệu",
+      "tab": "extension",
+      "sortOrder": 100,
+      "summary": "Gói mở rộng Danh Hiệu & Cơ Quan Vạn Danh Cục: 5 mục Lorebook (11 cấp truyền bá danh hiệu, sự kiện ngẫu nhiên 1d20 đồng bộ stat_data.events.title_random_event & task_list) và 2 Regex (<title_notice>, <title_name>).",
+      "manifestPath": "packs/mo-rong-danh-hieu-van-danh-cuc/1.6.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/9f5baa90-7586-4f3a-9d5f-8a6982eec047/cover.png?v=2026-11-07T11%3A02%3A47.233Z",
+      "contentHash": "bc1cf6f12652"
+    },
+    {
+      "id": "mo-rong-lanh-dia",
+      "name": "Mở Rộng Lãnh Địa v10",
+      "version": "10.0.0",
+      "category": "Mở rộng Quản trị",
+      "tab": "extension",
+      "sortOrder": 110,
+      "summary": "Gói mở rộng quản trị lãnh địa v10.0.0 (WB v1.0.21, 8 bậc quy mô thêm Vị Diện): 7 mục Lorebook [Mở Rộng Lãnh Địa] (7/7 bật mặc định), 3 Regex giao diện HTML phiên bản A (<fief_domain>, <fief_build>, <fief_report>), và 1 Script Hồ Sơ Lãnh Địa v0.9.97 (Local VI, loader v14) tự lưu trữ 17 module tại Server_Local.",
+      "manifestPath": "packs/mo-rong-lanh-dia/10.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/ff6f568e-e75d-4bfb-9591-4b81c9d3f794/cover.png?v=2026-12-11T10%3A01%3A13.113Z",
+      "contentHash": "2c5da27631c0"
+    },
+    {
+      "id": "su-kien-thong-nhat-astaria",
+      "name": "Sự Kiện Thống Nhất Astaria",
+      "version": "1.1.0",
+      "category": "Sự kiện Lớn",
+      "tab": "event",
+      "sortOrder": 80,
+      "summary": "Chuỗi sự kiện lớn Thống Nhất Astaria 7 giai đoạn theo dõi 10 quốc gia chuẩn stat_data.events.signals và stat_data.events.unify_astaria (1 mục Lorebook constant bật mặc định, WB v1.0.21: 8 bậc quy mô thêm Vị Diện, tôn hiệu mặc định \"Đế Hoàng Astaria\").",
+      "manifestPath": "packs/su-kien-thong-nhat-astaria/1.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local",
+        "Mở Rộng Lãnh Địa v10"
+      ],
+      "mutuallyExclusiveWith": [],
+      "contentHash": "bd7dbf697a54"
+    },
+    {
+      "id": "dien-dan-astaria",
+      "name": "Diễn Đàn Astaria (Diễn Đàn Định Mệnh v1.6.4)",
+      "version": "1.6.4",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 40,
+      "summary": "Diễn Đàn Định Mệnh v1.6.4 (Astaria, thuần MVU Zod 1.2.5, 0 CJK, không còn CN adapter, mã chuyên mục ASCII): giao diện diễn đàn giả lập trực tiếp trên SillyTavern (nút Diễn Đàn Định Mệnh), hỗ trợ chế độ Công Khai / Ngầm, API độc lập và tạo ảnh st-chatu8 (1 mục Lorebook ghi chú tắt sẵn + 1 Script bật sẵn). Vẫn giữ nguyên bản cũ 1.6.3.",
+      "manifestPath": "packs/dien-dan-astaria/1.6.4/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/e34d22ca-7b46-45c9-be0f-773ae8e03c7b/cover.png?v=2026-11-12T17%3A01%3A11.571Z",
+      "contentHash": "03e85e8f7408"
+    },
+    {
+      "id": "tro-ly-nhiem-vu",
+      "name": "Trợ Lý Nhiệm Vụ (Bảng Tình Báo & Thiên Truyện)",
+      "version": "3.17.1",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 50,
+      "summary": "Trợ Lý Nhiệm Vụ độc lập phiên bản v3.17.1 (thuần MVU Zod 1.2.5, 0 CJK, 0 CN fallback, đã tắt auto-update jsDelivr/GitHub CDN): Thiên Truyện Cốt Truyện, Ràng Buộc, Dư Ba thường trực/có thời hạn, Ghi Chú, Giai Thoại và tự host nội bộ tại Server_Local :6630 (2 mục Lorebook constant [mvu_plot] + Thin Loader UUID 2879257f-... + runtime/quest-assistant.js). Vẫn giữ nguyên bản cũ 1.0.0/1.2.0/1.4.4/3.17.0.",
+      "manifestPath": "packs/tro-ly-nhiem-vu/3.17.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/db4a7bd5-0526-4e71-b91b-e5342b9a2323/cover.png?v=2026-12-10T15%3A21%3A47.000Z",
+      "contentHash": "bdf86c781701"
+    },
+    {
+      "id": "hoshino-hikari",
+      "name": "\"Ánh Sao U Ám\" Hoshino Hikari",
+      "version": "1.2.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 170,
+      "summary": "Gói nhân vật đồng hành \"Ánh Sao U Ám\" & \"Ánh Sao Tỏa Sáng\" Hoshino Hikari v1.2.0 (4 biến thể Worldbook: mặc định bật bản Ánh Sao U Ám, 3 biến thể tắt mặc định gồm Ánh Sao Tỏa Sáng và 2 biến thể đặc biệt), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/hoshino-hikari/1.2.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/hoshino-hikari.webp",
+      "cover": "covers/hoshino-hikari.webp",
+      "contentHash": "3c1c5a12b110"
+    },
+    {
+      "id": "nevika-molvan",
+      "name": "Nevika·Molvan",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 180,
+      "summary": "Nhân vật đồng hành Nevika·Molvan (Hậu duệ Gia tộc Molvan, Thứ Tịch Tử Linh Học Phái Học Viện Vụ Tinh), tương thích MVU Zod 1.2.5 (stat_data.partners_list) và CharInfo-Manager v2 với Đài từ xuất hiện (1 mục Lorebook bật mặc định).",
+      "manifestPath": "packs/nevika-molvan/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://img.cdn1.vip/i/6b0ad1160c503_1795870998.webp",
+      "cover": "https://img.cdn1.vip/i/6b0ad116898aa_1795870998.webp",
+      "contentHash": "a55361ed7b1d"
+    },
+    {
+      "id": "mo-rong-toc-rong",
+      "name": "Mở Rộng Làm Lại Tộc Rồng",
+      "version": "1.0.0",
+      "category": "Mở rộng thế giới & Sinh thái",
+      "tab": "extension",
+      "sortOrder": 120,
+      "summary": "Bản mở rộng làm lại toàn diện hệ thống Tộc Rồng (Cự Long/Phi Long/Á Long), Luật Linh, cơ chế Long Miên & hóa hình, Bắc Cảnh Long Duệ, Đại Lục Kemosh, Hàn Quang Tôn Chủ · Karyon và Tai Ách Chi Dực · Amboka (21 mục Lorebook bật mặc định, thay thế chuẩn xác 19 mục gốc V4.3.4). Chạy song song được với Long Miên Chi Địa.",
+      "manifestPath": "packs/mo-rong-toc-rong/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/3cf1d9d3-92ef-4d5f-b7f3-e0f15522c3f3/cover.png?v=2026-11-30T17%3A04%3A14.293Z",
+      "contentHash": "e1960e861a91"
+    },
+    {
+      "id": "am-tap-bac-dich",
+      "name": "Ám Tạp Bác Dịch v0.1.0 (Rút Thẻ NPC & Thế Giới)",
+      "version": "0.1.0",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 60,
+      "summary": "Script rút thẻ phản lối mòn cho NPC và diễn biến thế giới (không tốn thêm API). Gồm 2 mục Lorebook [Ám Tạp Bác Dịch] (1 bật sẵn <am_tap_tong_tac>, 1 tắt sẵn [DarkCardsPool]) và 1 Script động cơ tương thích MVU Zod 1.2.5 (stat_data.partners_list) cùng Preset Prime 2.1.1.",
+      "manifestPath": "packs/am-tap-bac-dich/0.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/am-tap-bac-dich.webp",
+      "cover": "covers/am-tap-bac-dich.webp",
+      "contentHash": "34e95a92a01d"
+    },
+    {
+      "id": "marianne-seraphiel",
+      "name": "Marianne Seraphiel",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 190,
+      "summary": "Nhân vật đồng hành Marianne Seraphiel (tương thích MVU Zod 1.2.5 & CharInfo-Manager v2 với Đài từ xuất hiện và 10 ảnh i.ibb.co; 1 mục Lorebook uid=431717 bật mặc định).",
+      "manifestPath": "packs/marianne-seraphiel/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/cSRztgkb/07-X-576.png",
+      "cover": "https://i.ibb.co/V0dsNKx7/07-X-1474201005.png",
+      "contentHash": "d9cfaf9b38b0"
+    },
+    {
+      "id": "ngan-mong-dem-he",
+      "name": "Ngân Mộng Đêm Giữa Hạ",
+      "version": "1.1.0",
+      "category": "Sự kiện",
+      "tab": "event",
+      "sortOrder": 110,
+      "summary": "Kỳ quan Ngân Mộng định kỳ toàn đại lục (bản Bạch Trú Trạch Mộng v1.1, tương thích MVU Zod 1.2.5): 2 mục Lorebook (uid=0 bật mặc định, uid=1 công tắc test tắt mặc định).",
+      "manifestPath": "packs/ngan-mong-dem-he/1.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/6741f9e0-c0a6-408b-a1e7-7107d0c03328/cover.png?v=2026-12-12T09%3A24%3A01.392Z",
+      "contentHash": "b1aa983c43a9"
+    },
+    {
+      "id": "ma-phap-bat-dinh-luan",
+      "name": "Ma Pháp Bất Định Luận",
+      "version": "1.0.0",
+      "category": "Mở rộng hệ thống",
+      "tab": "extension",
+      "sortOrder": 130,
+      "summary": "Tổng luận & nguyên tắc tự sự Ma Pháp Bất Định Luận cùng ví dụ các lưu phái (2 mục Lorebook bật mặc định: uid=0 constant, uid=1 selective).",
+      "manifestPath": "packs/ma-phap-bat-dinh-luan/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "contentHash": "dcfa1db41cc4"
+    },
+    {
+      "id": "bat-dai-hoc-phai-thi-phap",
+      "name": "Bát Đại Học Phái & Nguyên Lý Thi Pháp",
+      "version": "1.0.0",
+      "category": "Mở rộng hệ thống",
+      "tab": "extension",
+      "sortOrder": 140,
+      "summary": "Hướng dẫn nguyên lý thi pháp cơ bản của 8 đại học phái ma pháp (1 mục Lorebook constant bật mặc định).",
+      "manifestPath": "packs/bat-dai-hoc-phai-thi-phap/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "contentHash": "faf2c287a611"
+    },
+    {
+      "id": "ra-soat-thoi-gian",
+      "name": "Rà Soát Tính Hợp Lý Thời Gian",
+      "version": "1.1.0",
+      "category": "Mở rộng hệ thống",
+      "tab": "extension",
+      "sortOrder": 150,
+      "summary": "Quy tắc [mvu_update] rà soát tính hợp lý của thời gian trôi qua trong lượt tự sự (1 mục Lorebook constant bật mặc định).",
+      "manifestPath": "packs/ra-soat-thoi-gian/1.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/1cec20b7-fe89-4634-9aa1-cce560c2f2bc/cover.png?v=2026-12-06T15%3A27%3A45.070Z",
+      "contentHash": "5815caa36ff6"
+    },
+    {
+      "id": "giai-khop-ngu-phap-v2",
+      "name": "Ngữ Pháp Giải Khớp v2",
+      "version": "0.2.0",
+      "category": "Mở rộng hệ thống",
+      "tab": "extension",
+      "sortOrder": 160,
+      "summary": "Bộ quy tắc giải khớp ngữ pháp v0.2.0 (3 mục Lorebook constant bật mặc định): tự tắt bản gốc uid=43 (Tạo Nhân Vật), uid=51 (Giới Hạn Hiệu Quả Phẩm Chất) và thay thế Fiona uid=9 (Đa Dạng Hóa Hiệu Quả).",
+      "manifestPath": "packs/giai-khop-ngu-phap-v2/0.2.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "contentHash": "51f8173bd299"
+    },
+    {
+      "id": "thau-kinh-tam-thanh",
+      "name": "Thấu Kính Tâm Thanh",
+      "version": "0.1.0",
+      "category": "Mở rộng giao diện",
+      "tab": "extension",
+      "sortOrder": 170,
+      "summary": "Gói tâm thanh nhân vật <mind_voice> v0.1.0 (tương thích MVU Zod 1.2.5): 1 mục Lorebook [mvu_plot], 3 Regex (cắt lịch sử + gấp khúc sóng nguyệt ẩn đầy đủ/đang tạo) và 1 Script TavernHelper.",
+      "manifestPath": "packs/thau-kinh-tam-thanh/0.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "contentHash": "8ea1cf8fd1dd"
+    },
+    {
+      "id": "aetheren-than-minh",
+      "name": "Thần Minh Aetheren",
+      "version": "1.0.0",
+      "category": "Mở rộng giao diện",
+      "tab": "extension",
+      "sortOrder": 180,
+      "summary": "Làm đẹp biểu hiện kỹ năng, chú ngữ, thi ca & bi văn Thần Minh Aetheren (<ae-skill>, <ae-spell>, <ae-poem>): 1 mục Lorebook constant và 2 Regex HTML/CSS/SVG.",
+      "manifestPath": "packs/aetheren-than-minh/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/8bf5e09e-9e44-4afc-87f4-913e0d62967b/cover.png?v=2026-12-11T14%3A57%3A01.304Z",
+      "contentHash": "78738e7a1e78"
+    },
+    {
+      "id": "dao-dien-dai-cuong",
+      "name": "Đạo Diễn Đại Cương — Sổ Ký Mệnh Đồ v0.4.1",
+      "version": "0.4.1",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 70,
+      "summary": "Đạo Diễn Đại Cương (ruaji - Sổ Ký Mệnh Đồ v0.4.1, tương thích MVU Zod 1.2.5): Sương mù Bộ-Quyển-Chương, biến cố xoắn ốc lượn sóng và hậu nhật đàm cuối quyển. Gồm 2 mục Lorebook [mvu_plot] constant (bật mặc định) và 1 Script TavernHelper.",
+      "manifestPath": "packs/dao-dien-dai-cuong/0.4.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/dao-dien-dai-cuong.webp",
+      "cover": "covers/dao-dien-dai-cuong.webp",
+      "contentHash": "39a640cf6948"
+    },
+    {
+      "id": "ban-do-chien-luoc-mvu",
+      "name": "Lớp Bản Đồ Chiến Lược MVU v5.2.192",
+      "version": "5.2.192",
+      "category": "Mở rộng hệ thống",
+      "tab": "extension",
+      "sortOrder": 190,
+      "summary": "Lớp Bản Đồ Chiến Lược MVU v4.5.74 / v5.2.192 (thuần MVU Zod 1.2.5): quy tắc thế trận bản đồ chiến lược, chiến lực, hệ số cường hóa trang bị, lãnh địa, giao chiến và chỉ mục tọa độ địa lý. Gồm 3 mục Lorebook (9737, 9738 [mvu_update], 19000), 1 Regex ẩn prompt và 1 Script TavernHelper (33 biểu tượng/huy hiệu base64, 19 huy hiệu quân đoàn, dấu hiệu phe phái và gom nhóm điểm đánh dấu).",
+      "manifestPath": "packs/ban-do-chien-luoc-mvu/5.2.192/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/3b0092c8-437c-465b-a3f3-b0db33ae9638/cover.png?v=2026-12-12T16%3A58%3A03.793Z",
+      "contentHash": "62e1e1481fd7"
+    },
+    {
+      "id": "kho-chua-combatpro",
+      "name": "Kho Chứa COMBATPRO v2.1.0.5",
+      "version": "2.1.0.5",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 80,
+      "summary": "Hệ thống Kho Chứa, Tài Sản & Ví Nhân Vật COMBATPRO v2.1.0.5 (thuần MVU Zod 1.2.5, 0 CJK, 0 CN fallback, không khóa độc quyền với Fiona): 2 mục Lorebook [mvu_update] (bật mặc định), 1 Regex Thanh Trạng Thái (tự tắt cả 3 regex Thanh Trạng Thái khác: Base, Fiona v1.6.1, Fiona v1.5 cũ), 1 Script Quản Lý Kho Chứa v2.1.0.5.",
+      "manifestPath": "packs/kho-chua-combatpro/2.1.0.5/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/kho-chua-combatpro.webp",
+      "cover": "covers/kho-chua-combatpro.webp",
+      "contentHash": "b24d425880dd"
+    },
+    {
+      "id": "dai-luc-nam-thap-tu",
+      "name": "Đại Lục Nam Thập Tự",
+      "version": "2.0.0",
+      "category": "Mở rộng nội dung",
+      "tab": "extension",
+      "sortOrder": 200,
+      "summary": "Gói mở rộng địa lý, thế lực, lịch sử, ma vật, nhân vật & sự kiện Đại Lục Nam Thập Tự v2.0.0 (133 mục Lorebook: 124 bật mặc định, 9 tắt sẵn, 13 constant, 31 EJS, 19 nhân vật có Đài từ xuất hiện). Tách biệt hoàn toàn với Thiết bị đầu cuối Astaria.",
+      "manifestPath": "packs/dai-luc-nam-thap-tu/2.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/dai-luc-nam-thap-tu.webp",
+      "cover": "covers/dai-luc-nam-thap-tu.webp",
+      "contentHash": "9ff935ff81b1"
+    },
+    {
+      "id": "thiet-bi-dau-cuoi-astaria",
+      "name": "Thiết Bị Đầu Cuối Astaria",
+      "version": "1.4.6",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 90,
+      "summary": "Thiết Bị Đầu Cuối Astaria v1.4.6 (thuần MVU Zod 1.2.5, 0 CJK, 0 CN fallback, tách biệt hoàn toàn với Đại Lục Nam Thập Tự & tự host nội bộ Server_Local :6630): 6 mục Lorebook [WS][Thiết Bị Đầu Cuối Astaria] (6/6 bật mặc định), Thin Loader UUID d61df657-83f3-47cd-93db-860c2a398a22 nạp runtime/astaria-terminal.js (~3.13 MB, kèm 2 ảnh bản đồ webp và 255 ảnh i.ibb.co).",
+      "manifestPath": "packs/thiet-bi-dau-cuoi-astaria/1.4.6/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/thiet-bi-dau-cuoi-astaria.webp",
+      "cover": "covers/thiet-bi-dau-cuoi-astaria.webp",
+      "contentHash": "231c64bd7fcc"
+    },
+    {
+      "id": "tam-trieu-pho",
+      "name": "Tâm Triều Phổ v2.28.1",
+      "version": "2.28.1",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 220,
+      "summary": "Tâm Triều Phổ v2.28.1 (thuần MVU Zod 1.2.5): hệ thống mô phỏng nhận thức, cảm giác, cảm xúc và hành vi nhân vật cho Thiên Chương Định Mệnh v4.3. Gồm 72 mục Lorebook (3 Preprocessing + 69 đồ giám chất truyền tin), 2 Regex ẩn khối <MindPulse> (hiển thị & lịch sử) và 1 Script TavernHelper (nút nổi, bảng phân tích đồ thị, diễn tập đa nhân vật, thí nghiệm biến kiểm soát, đồ giám 11 chương).",
+      "manifestPath": "packs/tam-trieu-pho/2.28.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/tam-trieu-pho.webp",
+      "cover": "covers/tam-trieu-pho.webp",
+      "contentHash": "01fe7122266d"
+    },
+    {
+      "id": "kirino-bang-ma-phap-thieu-nu",
+      "name": "Kirino — Ma Pháp Thiếu Nữ Băng Giá",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 200,
+      "summary": "Nhân vật đồng hành Kirino — Ma Pháp Thiếu Nữ Băng Giá (v1.0.0, 1 mục Lorebook uid=390101 bật mặc định, tương thích MVU Zod 1.2.5 & CharInfo-Manager v2, 3 ảnh minh họa i.ibb.co đã loại bỏ liên kết hỏng).",
+      "manifestPath": "packs/kirino-bang-ma-phap-thieu-nu/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/eced8006-08e8-4045-aaae-becb552063a6/cover.png?v=2026-12-11T14%3A57%3A25.741Z",
+      "cover": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/eced8006-08e8-4045-aaae-becb552063a6/cover.png?v=2026-12-11T14%3A57%3A25.741Z",
+      "contentHash": "56a61daf6308"
+    },
+    {
+      "id": "yoizuki-chie-lycoris",
+      "name": "Yoizuki Chie · Lycoris",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 210,
+      "summary": "Nhân vật đồng hành Yoizuki Chie · Lycoris (v1.0.0, 4 mục Lorebook uid=390201..390204 bật mặc định, song hình thái Xích Quỷ <-> Bỉ Ngạn Chi Hoa, Quan Tài Huyết, nâng cấp Đệ Lục Giai, cảnh báo token cao).",
+      "manifestPath": "packs/yoizuki-chie-lycoris/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/2fd2e838-30e1-470d-bc52-297aced1bcc7/cover.png?v=2026-12-11T10%3A03%3A21.915Z",
+      "cover": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/2fd2e838-30e1-470d-bc52-297aced1bcc7/cover.png?v=2026-12-11T10%3A03%3A21.915Z",
+      "contentHash": "852da3e1e623"
+    },
+    {
+      "id": "orika-morfelit",
+      "name": "Orika · Morfelit",
+      "version": "1.00",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 220,
+      "summary": "Nhân vật đồng hành Orika · Morfelit (v1.00, 5 mục Lorebook uid=390301..390305 bật mặc định, rút Bài Aro động, <tarot_divination> ngoài giao tranh, tự ẩn kỹ năng, nâng cấp Thần Thoại Đệ Lục Giai, cảnh báo token cao).",
+      "manifestPath": "packs/orika-morfelit/1.00/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/0aea5d49-dbce-4d8f-916a-7ba0d3bc0713/cover.png?v=2026-12-11T10%3A03%3A15.143Z",
+      "cover": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/0aea5d49-dbce-4d8f-916a-7ba0d3bc0713/cover.png?v=2026-12-11T10%3A03%3A15.143Z",
+      "contentHash": "e02bcfc37b54"
+    },
+    {
+      "id": "timii-khien-do-don",
+      "name": "Timii — Vua Hút Thù Hận",
+      "version": "0.3",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 230,
+      "summary": "Nhân vật đồng hành Timii — Vua Hút Thù Hận (v0.3, 1 mục Lorebook uid=390401 bật mặc định, vai trò khiên đỡ đòn hút thù hận bảo vệ đồng đội thấp cấp, 6 ảnh minh họa iili.io).",
+      "manifestPath": "packs/timii-khien-do-don/0.3/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/6cce9ca9-4099-4a61-8fcf-71d520c2ff72/cover.png?v=2026-12-12T16%3A57%3A41.328Z",
+      "cover": "https://poemofdestinycreativeworkshop.1528779666.workers.dev/api/files/projects/6cce9ca9-4099-4a61-8fcf-71d520c2ff72/cover.png?v=2026-12-12T16%3A57%3A41.328Z",
+      "contentHash": "bdacb5fe5163"
+    },
+    {
+      "id": "ho-so-quoc-sach",
+      "name": "Hồ Sơ Quốc Sách v0.18.3",
+      "version": "0.18.3",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 230,
+      "summary": "Hồ Sơ Quốc Sách v0.18.3 (thuần Script + Regex, không có Lorebook): diễn tiến Cây Quốc Sách ngầm sau mỗi lượt truyện thông qua API bên ngoài, bảng điều khiển Shadow DOM (bóng nổi & menu Đũa Thần) cùng thẻ <TinNhanhQuocSach/> đọc stat_data.news và national_focus.news_bar (tương thích MVU Zod 1.2.5 & định dạng thời gian tiếng Việt V4.3.4).",
+      "manifestPath": "packs/ho-so-quoc-sach/0.18.3/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/ho-so-quoc-sach.webp",
+      "cover": "covers/ho-so-quoc-sach.webp",
+      "contentHash": "7b03e6c42b3d"
+    },
+    {
+      "id": "aozaki-touko-gia-lam-chi-duong",
+      "name": "Aozaki Touko — Già Lam Chi Đường",
+      "version": "2.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 240,
+      "summary": "Gói bán lõi nhân vật Aozaki Touko — Già Lam Chi Đường (v2.0.0): 1 mục Lorebook đèn xanh 0-Token (uid=0) và 1 Script bàn làm việc toàn màn hình Già Lam Chi Đường (Cổ Ngữ Nguyên Sơ, Rối, Ủy thác nghiên cứu, Sổ cái ví/nợ, hội thoại hai trạng thái Đeo Kính/Tháo Kính).",
+      "manifestPath": "packs/aozaki-touko-gia-lam-chi-duong/2.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://i.ibb.co/1YktVFsg/532888674403725-00001.png",
+      "cover": "https://i.ibb.co/PzPZdhTF/500228085941626-00001.png",
+      "contentHash": "c4256e640e1c"
+    },
+    {
+      "id": "remy-vesper",
+      "name": "Remy · Vesper",
+      "version": "1.1",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 250,
+      "summary": "Nhân vật đồng hành Remy · Vesper (Mộng Ma, v1.1): 1 mục Lorebook EJS động 4 giai đoạn (uid=0 bật mặc định), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/remy-vesper/1.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "https://files.catbox.moe/9ga1cm.png",
+      "contentHash": "42e14e84d87e"
+    },
+    {
+      "id": "ignota-than-quyen-gia",
+      "name": "Ignota — Thần Quyến Giả Của Tyche",
+      "version": "1.2.1",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 255,
+      "summary": "Nhân vật đồng hành Ignota · Verity · Hallowell (Thần quyến giả của nữ thần lữ hành và may mắn Tyche, v1.2.1): 1 mục Lorebook bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/ignota-than-quyen-gia/1.2.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/ignota-than-quyen-gia.webp",
+      "cover": "covers/ignota-than-quyen-gia.webp",
+      "contentHash": "6fda2cc5d5f4"
+    },
+    {
+      "id": "tylphy-phi-cong-at-chu-bai",
+      "name": "Tylphy — Phi Công Át Chủ Bài",
+      "version": "1.0.4",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 260,
+      "summary": "Nhân vật đồng hành Tylphy · Vespania (Dực Dân, v1.0.4): 1 mục Lorebook bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/tylphy-phi-cong-at-chu-bai/1.0.4/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/tylphy-phi-cong-at-chu-bai.webp",
+      "cover": "covers/tylphy-phi-cong-at-chu-bai.webp",
+      "contentHash": "d8ce337b2fd9"
+    },
+    {
+      "id": "persephone-huyet-toc-luyen-kim",
+      "name": "Persephone — Huyết Tộc Luyện Kim",
+      "version": "1.0.4",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 265,
+      "summary": "Nhân vật đồng hành Persephone · Ellot · Wintersnow (Huyết Tộc, v1.0.4): 1 mục Lorebook bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/persephone-huyet-toc-luyen-kim/1.0.4/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/persephone-huyet-toc-luyen-kim.webp",
+      "cover": "covers/persephone-huyet-toc-luyen-kim.webp",
+      "contentHash": "316c9849bcb4"
+    },
+    {
+      "id": "dolores-ca-co-thuan-bach",
+      "name": "Dolores — Ca Cơ Thuần Bạch",
+      "version": "1.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 270,
+      "summary": "Nhân vật đồng hành Dolores · Petra · Wilhelm (Ma Tộc, v1.0): 1 mục Lorebook bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/dolores-ca-co-thuan-bach/1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/dolores-ca-co-thuan-bach.webp",
+      "cover": "covers/dolores-ca-co-thuan-bach.webp",
+      "contentHash": "9c306e933b1a"
+    },
+    {
+      "id": "niduo-anh-trang-tarot",
+      "name": "Niduo — Ánh Trăng XVIII (Tarot)",
+      "version": "1.2.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 275,
+      "summary": "Nhân vật đồng hành Niduo — Ánh Trăng XVIII (Tarot, Mộng Linh, v1.2.0, tác giả Mengxin OvO): 1 mục Lorebook EJS động bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/niduo-anh-trang-tarot/1.2.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/niduo-anh-trang-tarot.webp",
+      "cover": "covers/niduo-anh-trang-tarot.webp",
+      "contentHash": "6d5ba515a138"
+    },
+    {
+      "id": "lila-nu-tu-te-tarot",
+      "name": "Lila — Nữ Tư Tế II (Tarot)",
+      "version": "1.1.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 280,
+      "summary": "Nhân vật đồng hành Lila — Nữ Tư Tế II (Tarot, Nhân Loại, v1.1.0, tác giả Mengxin OvO): 1 mục Lorebook EJS động bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/lila-nu-tu-te-tarot/1.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/lila-nu-tu-te-tarot.webp",
+      "cover": "covers/lila-nu-tu-te-tarot.webp",
+      "contentHash": "89b51d8d110e"
+    },
+    {
+      "id": "odette-wach-suc-manh-tarot",
+      "name": "Odette · Wach — Sức Mạnh VIII (Tarot)",
+      "version": "1.1.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 285,
+      "summary": "Nhân vật đồng hành Odette · Wach — Sức Mạnh VIII (Tarot, Bắc Cảnh Long Duệ, v1.1.0, tác giả Mengxin OvO): 1 mục Lorebook EJS động bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/odette-wach-suc-manh-tarot/1.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/odette-wach-suc-manh-tarot.webp",
+      "cover": "covers/odette-wach-suc-manh-tarot.webp",
+      "contentHash": "0888e55bbf88"
+    },
+    {
+      "id": "masha-lu-cuu-cuoi-cung",
+      "name": "Masha — Lữ Cưu Cuối Cùng",
+      "version": "1.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 290,
+      "summary": "Nhân vật đồng hành Masha — Lữ Cưu Cuối Cùng (Á Nhân Chủng, v1.0.0, tác giả Mengxin OvO): 1 mục Lorebook EJS động bật mặc định, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/masha-lu-cuu-cuoi-cung/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/masha-lu-cuu-cuoi-cung.webp",
+      "cover": "covers/masha-lu-cuu-cuoi-cung.webp",
+      "contentHash": "269cb6b1c393"
+    },
+    {
+      "id": "sanluoluo-hoc-vien-vu-tinh",
+      "name": "Sanluoluo — Học Viện Vụ Tinh",
+      "version": "1.2.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 295,
+      "summary": "Nhân vật đồng hành Sanluoluo — Học Viện Vụ Tinh (Nhân Loại, v1.2.0, tác giả Mengxin OvO): 1 mục Lorebook EJS động tự đồng bộ kỹ năng/trang bị/túi đồ, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/sanluoluo-hoc-vien-vu-tinh/1.2.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/sanluoluo-hoc-vien-vu-tinh.webp",
+      "cover": "covers/sanluoluo-hoc-vien-vu-tinh.webp",
+      "contentHash": "aff4ddd688f3"
+    },
+    {
+      "id": "artoria-caster",
+      "name": "Artoria · Caster",
+      "version": "1.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 300,
+      "summary": "Nhân vật đồng hành Artoria · Caster (Yêu Tinh, v1.0): 1 mục Lorebook EJS động bật mặc định, tích hợp cơ chế Chuông Hành Hương mở khóa Linh Cơ thứ ba, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/artoria-caster/1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/artoria-caster.webp",
+      "cover": "covers/artoria-caster.webp",
+      "contentHash": "aa81f3dcc522"
+    },
+    {
+      "id": "titania-silvana-laurent",
+      "name": "Titania · Silvana · Laurent",
+      "version": "1.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 305,
+      "summary": "Nhân vật đồng hành Titania · Silvana · Laurent (Bán Tinh Linh, v1.0): 1 mục Lorebook EJS động bật mặc định, tích hợp bộ kỹ năng Ma Nhãn và Kiếm Thuật Tiệt Vân, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/titania-silvana-laurent/1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/titania-silvana-laurent.webp",
+      "cover": "covers/titania-silvana-laurent.webp",
+      "contentHash": "1f237df8b180"
+    },
+    {
+      "id": "thoi-hi",
+      "name": "Thời Hi",
+      "version": "1.0.2",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 310,
+      "summary": "Nhân vật Thời Hi (Nhân Loại / Thuật Sĩ Huyết Mạch, v1.0.2): 1 mục Lorebook thuần văn bản bật mặc định, không EJS, địa danh chuẩn hóa theo Location_Name.json.",
+      "manifestPath": "packs/thoi-hi/1.0.2/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/thoi-hi.webp",
+      "cover": "covers/thoi-hi.webp",
+      "contentHash": "2f187ddab3dd"
+    },
+    {
+      "id": "kephalia",
+      "name": "Kephalia",
+      "version": "1.0.1",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 315,
+      "summary": "Nhân vật đồng hành Kephalia (Nhân Loại / Kẻ Gánh Thế, v1.0.1): 1 mục Lorebook EJS động bật mặc định, tích hợp cơ chế Tứ Tướng Gánh Thế, Pháp Tắc Ký Ức Bất Diệt và Tái Sáng Thế Vô Ích, tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/kephalia/1.0.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/kephalia.webp",
+      "cover": "covers/kephalia.webp",
+      "contentHash": "a10bc4f30c81"
+    },
+    {
+      "id": "long-co-mo-rong",
+      "name": "Long Cơ Mở Rộng",
+      "version": "1.0.3",
+      "category": "Nhân vật & Sự kiện",
+      "tab": "character",
+      "sortOrder": 320,
+      "summary": "Gói mở rộng Long Cơ Mở Rộng v1.0.3 (8 mục Lorebook, 7 bật mặc định): 6 nhân vật Long Cơ (Ignis, Glacia, Pestia, Virgona, Moler, cùng Dellavie tắt mặc định) và 2 sự kiện (Sương Tuyết Ấm Áp, Uyên Lôi E Thẹn). Tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/long-co-mo-rong/1.0.3/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/long-co-mo-rong.webp",
+      "cover": "covers/long-co-mo-rong.webp",
+      "contentHash": "9a1694234c24"
+    },
+    {
+      "id": "ty-muoi-xac-song-di-gioi",
+      "name": "Tỷ Muội Xác Sống Dị Giới",
+      "version": "1.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 325,
+      "summary": "Gói nhân vật đôi Tỷ Muội Xác Sống Dị Giới v1.0 (2 mục Lorebook bật mặc định): chị em xác sống Đông-Tây Chu Sa (cương thi dán bùa) và Stitch (xác sống khâu vá) hoạt động quanh Đầm Lầy Bi Minh. Tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+      "manifestPath": "packs/ty-muoi-xac-song-di-gioi/1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/ty-muoi-xac-song-di-gioi.webp",
+      "cover": "covers/ty-muoi-xac-song-di-gioi.webp",
+      "contentHash": "fd45126f426f"
+    },
+    {
+      "id": "hat-giong-anh-sang",
+      "name": "Hạt Giống Ánh Sáng",
+      "version": "1.1.0",
+      "category": "Mở rộng lối chơi",
+      "tab": "extension",
+      "sortOrder": 205,
+      "summary": "Gói mở rộng lối chơi toàn cục Hạt Giống Ánh Sáng v1.1.0 (6 mục Worldbook EJS bật mặc định): kích hoạt hiện tượng Bạch Trú Vô Dạ, sổ cái Cảm Xúc 0 đến V, nhánh Vặn Vẹo và Thần Bị E.G.O (Bất Ổn / Hoàn Chỉnh) cùng người dẫn dắt Tâm Tượng Carmen.",
+      "manifestPath": "packs/hat-giong-anh-sang/1.1.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/hat-giong-anh-sang.webp",
+      "cover": "covers/hat-giong-anh-sang.webp",
+      "contentHash": "c6f74b4bb9d2"
+    },
+    {
+      "id": "am-anh-shadow-engine",
+      "name": "Âm Ảnh (Shadow Engine)",
+      "version": "1.0.0",
+      "category": "Mở rộng tự sự",
+      "tab": "extension",
+      "sortOrder": 210,
+      "summary": "Động cơ bầu không khí kỳ bí ngầm Âm Ảnh (Shadow Engine v1.0.0, 2 mục Worldbook EJS bật mặc định): Động Cơ Chính điều tiết nhịp điệu dị văn và Kho Tông Giọng 62 sắc thái, tự động liên thông các mở rộng World Engine (Thời Tiết, Sinh Vật, Vật Liệu, Sách).",
+      "manifestPath": "packs/am-anh-shadow-engine/1.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "contentHash": "ed2c4215ed8c"
+    },
+    {
+      "id": "bac-canh-mo-rong-northgard",
+      "name": "Bắc Cảnh Mở Rộng — Northgard",
+      "version": "1.1.2",
+      "category": "Mở rộng khu vực & Nhân vật",
+      "tab": "extension",
+      "sortOrder": 215,
+      "summary": "Gói mở rộng khu vực Bắc Cảnh Northgard v1.1.2 (24 mục Worldbook bật mặc định): 11 nhân vật bản địa đặc sắc, sự kiện lớn Bạch Sương Chi Triều, chuyến lạc vào thế giới sách cổ tích, 7 đầu truyện cổ tích Bắc Cảnh, Đồng Cỏ Cao Sơn Vân Tích và Hội Khổ Tu Buồm Trắng.",
+      "manifestPath": "packs/bac-canh-mo-rong-northgard/1.1.2/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/bac-canh-mo-rong-northgard.webp",
+      "cover": "covers/bac-canh-mo-rong-northgard.webp",
+      "contentHash": "cf0e79a3c82f"
+    },
+    {
+      "id": "vuong-do-mo-rong-aethergard",
+      "name": "Vương Đô Mở Rộng — Aethergard",
+      "version": "1.3.7",
+      "category": "Mở rộng khu vực & Nhân vật",
+      "tab": "extension",
+      "sortOrder": 220,
+      "summary": "Gói mở rộng Vương Đô đế quốc Aethergard v1.3.7 (22 mục Worldbook, 21 bật mặc định): 10 nhân vật đa tuyến, 2 danh mục thương mại (Mèo Và Trà, Bộ Sưu Tập Xám Bạc), chuỗi ủy thác của Moss, Ma Hạp, Gia Sư Đỏ Thẫm Của Vụ Lâm và sự kiện ẩn Lời Mời Xem Kịch Của Grand Guignol (mặc định tắt, liên thông DLC Androsia).",
+      "manifestPath": "packs/vuong-do-mo-rong-aethergard/1.3.7/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/vuong-do-mo-rong-aethergard.webp",
+      "cover": "covers/vuong-do-mo-rong-aethergard.webp",
+      "contentHash": "938c5329308d"
+    },
+    {
+      "id": "doi-bat-no-le-hac-thu",
+      "name": "Mở Rộng Đội Bắt Nô Lệ — Hắc Thú Dung Binh Đoàn",
+      "version": "1.1.6",
+      "category": "Mở rộng",
+      "tab": "extension",
+      "sortOrder": 225,
+      "summary": "Mở rộng Hắc Thú Dung Binh Đoàn v1.1.6 (3 mục Worldbook bật mặc định): Nữ Vương Hắc Thú Vervella (hỗ trợ CharInfo-Manager v2), cơ chế kiểm định phẩm chất chiến đấu Hắc Thú và thiết lập thế lực dung binh đoàn.",
+      "manifestPath": "packs/doi-bat-no-le-hac-thu/1.1.6/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/doi-bat-no-le-hac-thu.webp",
+      "cover": "covers/doi-bat-no-le-hac-thu.webp",
+      "contentHash": "00497c051d58"
+    },
+    {
+      "id": "xuong-luyen-kim-ryza",
+      "name": "Xưởng Luyện Kim Của Ryza",
+      "version": "1.0.1",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 330,
+      "summary": "Gói nhân vật đôi Xưởng Luyện Kim Của Ryza v1.0.1 (2 mục Worldbook bật mặc định): nhà giả kim Reisalin Stout (Ryza) và Klaudia Valentz, dễ dàng lồng ghép vào các tuyến phiêu lưu và chế tạo.",
+      "manifestPath": "packs/xuong-luyen-kim-ryza/1.0.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/xuong-luyen-kim-ryza.webp",
+      "cover": "covers/xuong-luyen-kim-ryza.webp",
+      "contentHash": "3d60bf36cd40"
+    },
+    {
+      "id": "iris-loretta-de-vere",
+      "name": "Iris · Loretta · De Vere — Kẻ Dị Sắc Thư Phòng",
+      "version": "2.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 335,
+      "summary": "Nhân vật Iris · Loretta · De Vere v2.0.0 (2 biến thể, mặc định bật 1): trao đổi sinh Học Viện Vụ Tinh (ON) và học viên Học Viện Tháp Đồng Hồ (OFF). Đầy đủ CharInfo-Manager v2 và ảnh gốc.",
+      "manifestPath": "packs/iris-loretta-de-vere/2.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/iris-loretta-de-vere.webp",
+      "cover": "covers/iris-loretta-de-vere.webp",
+      "contentHash": "21931fa544d6"
+    },
+    {
+      "id": "lilium-camellia",
+      "name": "Lilium · Camellia — Chủ Tiệm Hoa Thụ Hải Vô Tận",
+      "version": "2.0.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 340,
+      "summary": "Nhân vật Lilium · Camellia v2.0.0 (1 mục Worldbook bật mặc định): chủ tiệm hoa tại Thụ Hải Vô Tận, tích hợp logic EJS động đọc trạng thái gặp gỡ trên stat_data.partners_list.",
+      "manifestPath": "packs/lilium-camellia/2.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/lilium-camellia.webp",
+      "cover": "covers/lilium-camellia.webp",
+      "contentHash": "9409017e8d96"
+    },
+    {
+      "id": "xia-dao-su-tieu-ma-nu",
+      "name": "Xia — Đạo Sư Tiểu Ma Nữ",
+      "version": "1.6",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 345,
+      "summary": "Nhân vật Xia · Albert · Oppenheimer v1.6 (1 mục Worldbook bật mặc định): Đạo Sư Tiểu Ma Nữ với logic EJS động trên stat_data.partners_list, CharInfo-Manager v2 và bảo toàn ảnh gốc.",
+      "manifestPath": "packs/xia-dao-su-tieu-ma-nu/1.6/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/xia-dao-su-tieu-ma-nu.webp",
+      "cover": "covers/xia-dao-su-tieu-ma-nu.webp",
+      "contentHash": "fe72de2afd23"
+    },
+    {
+      "id": "che-do-giai-cap-tang-bac",
+      "name": "Mở Rộng Chế Độ Giai Cấp Và Tương Tác Tầng Bậc",
+      "version": "1.0.1",
+      "category": "Mở rộng",
+      "tab": "extension",
+      "sortOrder": 230,
+      "summary": "Mở rộng thiết lập xã hội học Astaria v1.0.1 (1 mục thường trực bật mặc định): chế độ giai cấp, lễ nghi, quy tắc không gian và tương tác tầng bậc sinh mệnh của 10 thế lực lớn.",
+      "manifestPath": "packs/che-do-giai-cap-tang-bac/1.0.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/che-do-giai-cap-tang-bac.webp",
+      "cover": "covers/che-do-giai-cap-tang-bac.webp",
+      "contentHash": "546222c33d55"
+    },
+    {
+      "id": "akaris",
+      "name": "Akaris — Thương Lưu Tinh Kiến",
+      "version": "2.0",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 350,
+      "summary": "Nhân vật & tuyến mở rộng Akaris — Thương Lưu Tinh Kiến v2.0 (12 mục, mặc định bật 6): tách rõ nhánh Thiện (6 mục ON) và nhánh Ác (6 mục OFF) kèm hồ sơ CharInfo-Manager v2 và ảnh gốc.",
+      "manifestPath": "packs/akaris/2.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/akaris.webp",
+      "cover": "covers/akaris.webp",
+      "contentHash": "2b36c580c0a5"
+    },
+    {
+      "id": "cuong-hoa-tang-bac-sinh-menh",
+      "name": "Cường Hóa Quy Tắc Tầng Bậc Sinh Mệnh",
+      "version": "1.1.2",
+      "category": "Mở rộng",
+      "tab": "extension",
+      "sortOrder": 235,
+      "summary": "Cường hóa quy tắc tầng bậc sinh mệnh v1.1.2 (8 mục Worldbook bật mặc định): 7 mục thiết lập thường trực (hôn nhân, tính dục, tư pháp, cái chết, sinh hoạt...) và 1 cơ chế sinh sản MVU Zod 1.2.5.",
+      "manifestPath": "packs/cuong-hoa-tang-bac-sinh-menh/1.1.2/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/cuong-hoa-tang-bac-sinh-menh.webp",
+      "cover": "covers/cuong-hoa-tang-bac-sinh-menh.webp",
+      "contentHash": "515b5c02745d"
+    },
+    {
+      "id": "hoc-vien-thap-dong-ho-nhan-vat",
+      "name": "Học Viện Tháp Đồng Hồ — Nhân Vật Mở Rộng",
+      "version": "2.4",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 355,
+      "summary": "Nhân vật mở rộng Học Viện Tháp Đồng Hồ v2.4 (6 mục bật mặc định): Flor, Nora, Noel, Avril, Sophia và Ann kèm hồ sơ CharInfo-Manager v2 và 29 ảnh gốc.",
+      "manifestPath": "packs/hoc-vien-thap-dong-ho-nhan-vat/2.4/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/hoc-vien-thap-dong-ho-nhan-vat.webp",
+      "cover": "covers/hoc-vien-thap-dong-ho-nhan-vat.webp",
+      "contentHash": "9b3e7ddddcf0"
+    },
+    {
+      "id": "hoc-vien-vu-tinh-nhan-vat",
+      "name": "Học Viện Vụ Tinh — Nhân Vật Mở Rộng",
+      "version": "2.4.1",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 360,
+      "summary": "Nhân vật mở rộng Học Viện Vụ Tinh v2.4.1 (14 mục bật mặc định): 8 nhân vật, 5 mục NSFW đi kèm và chủng tộc Ảnh Ma (bật cùng Melis), bảo toàn 21 ảnh gốc.",
+      "manifestPath": "packs/hoc-vien-vu-tinh-nhan-vat/2.4.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/hoc-vien-vu-tinh-nhan-vat.webp",
+      "cover": "covers/hoc-vien-vu-tinh-nhan-vat.webp",
+      "contentHash": "8caadc8a7e77"
+    },
+    {
+      "id": "ma-vuong-alna",
+      "name": "Ma Vương Alna",
+      "version": "2026.10.6",
+      "category": "Nhân vật",
+      "tab": "character",
+      "sortOrder": 365,
+      "summary": "Nhân vật & sự kiện Ma Vương Alna v2026.10.6 (12 mục, 10 ON / 2 OFF): 3 nhân vật chính + 2 nhân vật phụ, thế lực Hắc Dực và 2 chuỗi sự kiện lớn Khát Vọng Tự Do & Cuộc Viễn Chinh Của Hắc Dực.",
+      "manifestPath": "packs/ma-vuong-alna/2026.10.6/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/ma-vuong-alna.webp",
+      "cover": "covers/ma-vuong-alna.webp",
+      "contentHash": "ddbf25a600ae"
+    },
+    {
+      "id": "tuyen-tap-phan-dien",
+      "name": "Tuyển Tập Nhân Vật Phản Diện (24 Nhân Vật)",
+      "version": "2.8.1",
+      "category": "Nhân Vật",
+      "tab": "character",
+      "sortOrder": 370,
+      "summary": "Siêu gói 24 nhân vật phản diện v2.8.1 (34 mục, 32 ON / 2 OFF): 24 nhân vật (đủ hồ sơ CharInfo-Manager v2), 2 mở rộng (Thành Đảo Huyền, Phục Tinh Hội), 6 sự kiện bật sẵn & 2 đại kết cục tắt mặc định.",
+      "manifestPath": "packs/tuyen-tap-phan-dien/2.8.1/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/tuyen-tap-phan-dien.webp",
+      "cover": "covers/tuyen-tap-phan-dien.webp",
+      "contentHash": "4a6e9b1f3de2"
+    }
+  ],
+  "managerBuildHash": "8189285a4aba",
+  "managerReleaseNotes": "Hỗ trợ chạy trực tuyến đa nguồn (Cloudflare Pages / GitHub Pages / Cục bộ), tự chuyển gốc tài nguyên DLC, ảnh bìa WebP & 99 gói DLC"
+}

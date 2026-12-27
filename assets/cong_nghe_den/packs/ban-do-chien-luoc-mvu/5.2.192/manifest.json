@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "ban-do-chien-luoc-mvu",
+  "name": "Lớp Bản Đồ Chiến Lược MVU v5.2.192",
+  "version": "5.2.192",
+  "description": "Lớp Bản Đồ Chiến Lược MVU v4.5.74 / v5.2.192 (thuần MVU Zod 1.2.5): quy tắc thế trận bản đồ chiến lược, chiến lực, giao chiến và chỉ mục tọa độ địa lý. Gồm 3 mục Lorebook (9737, 9738 [mvu_update], 19000), 1 Regex ẩn prompt và 1 Script TavernHelper (33 biểu tượng/huy hiệu base64, 19 huy hiệu quân đoàn, hệ số cường hóa trang bị, dấu hiệu phe phái và gom nhóm điểm đánh dấu).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 3,
+    "managedNamePrefix": "Quy tắc thế trận bản đồ chiến lược",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "6843bd25-a848-4443-9515-d731f335aad9",
+        "file": "regex.json",
+        "label": "[Ẩn Prompt] Bản Vá Bản Đồ Chiến Lược & Lệnh Tiếp Chiến"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "5780a378-26d6-4ab4-b7e8-7ed75d6d9619",
+        "file": "script.json",
+        "forceEnabled": true,
+        "label": "[DLC][Bản Đồ Chiến Lược] Lớp Bản Đồ Chiến Lược MVU v5.2.192 (VI)"
+      }
+    ]
+  }
+}

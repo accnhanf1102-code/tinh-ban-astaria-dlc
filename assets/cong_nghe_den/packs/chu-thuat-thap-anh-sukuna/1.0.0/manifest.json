@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "chu-thuat-thap-anh-sukuna",
+  "name": "Chú Thuật Hồi Chiến - Thập Ảnh Sukuna",
+  "version": "1.0.0",
+  "description": "Gói sự kiện Quyết Chiến Thập Ảnh Sukuna & Bát Ác Kiếm Dị Giới Thần Tướng Mahoraga kèm EJS 6 giai đoạn chuẩn stat_data.events.signals. Tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 4,
+    "expectedEnabledEntryCount": 4,
+    "managedNamePrefix": "[Thập Ảnh Sukuna]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

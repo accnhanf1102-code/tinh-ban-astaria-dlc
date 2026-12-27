@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "long-co-mo-rong",
+  "name": "Long Cơ Mở Rộng",
+  "version": "1.0.3",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Gói mở rộng Long Cơ Mở Rộng v1.0.3 (8 mục Lorebook: 6 nhân vật — Ignis, Glacia, Pestia, Virgona, Moler, Dellavie [tắt mặc định] + 2 sự kiện — Sương Tuyết Ấm Áp, Uyên Lôi E Thẹn; 7 mục bật mặc định). Tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Ignis]",
+    "[DLC][Nhân Vật][Glacia]",
+    "[DLC][Nhân Vật][Pestia]",
+    "[DLC][Nhân Vật][Virgona]",
+    "[DLC][Nhân Vật][Moler]",
+    "[DLC][Nhân Vật][Dellavie]",
+    "[DLC][Sự Kiện][Long Cơ Mở Rộng]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 8,
+    "expectedEnabledEntryCount": 7,
+    "managedNamePrefix": "[DLC][Long Cơ Mở Rộng]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi an toàn trên stat_data.partners_list, stat_data.protagonist, stat_data.events, stat_data.task_list, attributes, skills, equipment, inventory, assets, ascension_path.law / authority.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường 'Đài từ xuất hiện'; bảo toàn 19/19 URL ảnh gốc (pic1.imgdb.cn, files.catbox.moe).",
+    "6 mục nhân vật dùng tiền tố [DLC][Nhân Vật][<Tên>] và 2 mục sự kiện dùng tiền tố [DLC][Sự Kiện][Long Cơ Mở Rộng] để CharInfo-Manager v0.3.7 nhận diện chính xác.",
+    "Dellavie (uid=434009) giữ disable: true mặc định theo bản gốc v1.0.3.",
+    "Địa danh chuẩn hóa theo mapping/custom/Location_Name.json."
+  ]
+}

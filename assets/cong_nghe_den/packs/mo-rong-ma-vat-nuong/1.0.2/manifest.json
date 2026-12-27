@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-ma-vat-nuong",
+  "name": "Mở Rộng Ma Vật Nương (Quy Tắc Hóa Thân)",
+  "version": "1.0.2",
+  "description": "Quy tắc xúc xắc ẩn biến kẻ địch phi trí tuệ thành Ma Vật Nương (40% bật mặc định, kèm 2 mức 5% và 20% tắt mặc định). Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Ma Vật Nương]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

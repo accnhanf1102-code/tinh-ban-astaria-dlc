@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "aozaki-touko-gia-lam-chi-duong",
+  "name": "Aozaki Touko — Già Lam Chi Đường",
+  "version": "2.0.0",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Gói bán lõi nhân vật Aozaki Touko — Già Lam Chi Đường (v2.0.0): 1 mục Lorebook đèn xanh 0-Token (uid=0) và 1 Script bàn làm việc toàn màn hình Già Lam Chi Đường (Cổ Ngữ Nguyên Sơ, Rối, Ủy thác nghiên cứu, Sổ cái ví/nợ, làm đẹp hội thoại hai trạng thái Đeo Kính/Tháo Kính).",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Bán Lõi][Aozaki Touko]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Bán Lõi][Aozaki Touko]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "8c5a1e20-6f4b-4a8e-9c12-touko0000001",
+        "label": "Già Lam Chi Đường",
+        "file": "script-aozaki-touko-ban-loi.json",
+        "forceEnabled": true
+      }
+    ]
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: tương tác an toàn trên stat_data.protagonist, stat_data.partners_list, stat_data.world, không xâm lấn macro setvar của lõi chính.",
+    "Địa danh chuẩn hóa theo mapping/custom/Location_Name.json (Cảng Vụ Tinh, Thành Bạch Diệu, Aethergard).",
+    "Bảo toàn 1 mục Lorebook đèn xanh 0-Token (uid=0) và 1 nút bấm Script 'Già Lam Chi Đường' (id: 8c5a1e20-6f4b-4a8e-9c12-touko0000001).",
+    "Hoạt động độc lập với mọi Lõi Hệ Thống (Alice, Eyon, Chân Vương, AI Nương) và tương thích hoàn toàn khi không cài thêm DLC Astaria · Thế Giới."
+  ]
+}

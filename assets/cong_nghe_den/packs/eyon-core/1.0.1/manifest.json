@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "eyon-core",
+  "name": "Lõi Eyon — Bàn Làm Việc Lịch Sử β1.9.4",
+  "version": "1.0.1",
+  "exclusiveGroup": "system_core",
+  "mutuallyExclusiveWith": [
+    "alice-core",
+    "chan-vuong-core",
+    "ai-nuong-core"
+  ],
+  "compatNotes": [
+    "BẮT BUỘC giữ đồng bộ exclusiveGroup: \"system_core\" và danh sách mutuallyExclusiveWith đủ cả 3 lõi còn lại (\"alice-core\", \"chan-vuong-core\", \"ai-nuong-core\") khớp với registry.json khi cập nhật từ Raw."
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Lõi Hệ Thống] Lõi Eyon",
+    "conflictRules": [
+      {
+        "key": "base-he-thong-dinh-menh",
+        "namePatterns": [
+          "[Bản Gốc][Hệ Thống Định Mệnh]"
+        ],
+        "restoreOnMissingLedger": false
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "c6f3a1d2-8e4b-4a75-9c01-7e2d9f5a16b1",
+        "file": "regex-eyon-tieu-su-vi.json",
+        "label": "[Eyon] Tiểu Sử Lịch Sử"
+      },
+      {
+        "id": "c6f3a1d2-8e4b-4a75-9c01-7e2d9f5a16b2",
+        "file": "regex-eyon-hu-canh-vi.json",
+        "label": "[Eyon] Kết Quả Hư Cảnh"
+      },
+      {
+        "id": "c6f3a1d2-8e4b-4a75-9c01-7e2d9f5a16b3",
+        "file": "regex-eyon-canh-buom-vi.json",
+        "label": "[Eyon] Hiệu Ứng Cánh Bướm"
+      },
+      {
+        "id": "c6f3a1d2-8e4b-4a75-9c01-7e2d9f5a16b4",
+        "file": "regex-eyon-doi-thoai-vi.json",
+        "label": "[Eyon] Hộp Thoại Đối Thoại"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "c6f3a1d2-8e4b-4a75-9c01-7e2d9f5a16a1",
+        "file": "script-eyon-workbench-loader-vi.json",
+        "forceEnabled": true,
+        "label": "Bàn Làm Việc Lịch Sử Eyon β1.9.4 (Trình Nạp Tự Động — Local VI)"
+      }
+    ]
+  }
+}

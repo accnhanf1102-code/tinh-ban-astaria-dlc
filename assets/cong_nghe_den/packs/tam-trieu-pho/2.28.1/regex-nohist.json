@@ -1,0 +1,17 @@
+{
+  "id": "595d8de8-8dd2-46bb-8daf-6857321ec0d6",
+  "scriptName": "Tâm Triều Phổ · Không gửi lịch sử sự kiện",
+  "findRegex": "/<MindPulse\\s*>(?:(?!<\\/?MindPulse\\s*>|<(?:UpdateVariable|Update|JSONPatch|StatusPlaceHolderImpl|action_info|class_plan|state_bar|summary|memory|details|think|thinking|analysis|customized|options)\\b)[\\s\\S])*(?:<\\/MindPulse\\s*>|(?=<(?:MindPulse|UpdateVariable|Update|JSONPatch|StatusPlaceHolderImpl|action_info|class_plan|state_bar|summary|memory|details|think|thinking|analysis|customized|options)\\b)|$)/gi",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": false,
+  "promptOnly": true,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

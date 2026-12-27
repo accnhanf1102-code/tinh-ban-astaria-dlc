@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "doi-bat-no-le-hac-thu",
+  "name": "Mở Rộng Đội Bắt Nô Lệ — Hắc Thú Dung Binh Đoàn",
+  "version": "1.1.6",
+  "category": "Mở rộng",
+  "tab": "extension",
+  "description": "Mở rộng Hắc Thú Dung Binh Đoàn v1.1.6: 3 mục Lorebook bật mặc định, gồm nhân vật Vervella (CharInfo-Manager v2), cơ chế kiểm định phẩm chất chiến đấu và thiết lập thế lực dung binh đoàn.",
+  "managedNamePrefixes": [
+    "[Hắc Thú Dung Binh]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 3,
+    "managedNamePrefix": "[Hắc Thú Dung Binh]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 3 mục Worldbook (3 mục bật mặc định), tiền tố quản lý [Hắc Thú Dung Binh].",
+    "Nhân vật Vervella (uid=36314) tương thích CharInfo-Manager v2 và bảo toàn URL ảnh gốc.",
+    "Không xung đột với Lõi Hệ Thống hay các gói mở rộng khác."
+  ]
+}

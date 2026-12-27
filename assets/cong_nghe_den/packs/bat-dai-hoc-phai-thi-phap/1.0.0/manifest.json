@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "bat-dai-hoc-phai-thi-phap",
+  "name": "Bát Đại Học Phái & Nguyên Lý Thi Pháp",
+  "version": "1.0.0",
+  "description": "Hướng dẫn nguyên lý thi pháp cơ bản của 8 đại học phái ma pháp (1 mục Lorebook constant bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Mở Rộng]Bát Đại Học Phái",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "830e3e35-8b13-4de3-a9ad-187c390368d8",
+  "scriptName": "Lõi Chân Vương · Ẩn thư hồi đáp môn đồ và khối mở rộng cuối",
+  "findRegex": "/<(?:jiyue_disciple|jiyue_expand)\\b[^>]*>[\\s\\S]*?<\\/(?:jiyue_disciple|jiyue_expand)>/g",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

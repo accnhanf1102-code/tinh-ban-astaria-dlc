@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ma-phap-bat-dinh-luan",
+  "name": "Ma Pháp Bất Định Luận",
+  "version": "1.0.0",
+  "description": "Tổng luận & nguyên tắc tự sự Ma Pháp Bất Định Luận cùng ví dụ các lưu phái (2 mục Lorebook bật mặc định: uid=0 constant, uid=1 selective).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[DLC][Mở Rộng][Ma Pháp Bất Định Luận]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

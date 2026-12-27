@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "do-nha-ashen-raven",
+  "name": "Độ Nha Ashen Raven",
+  "version": "1.24.0",
+  "description": "Nhân vật \"Độ Nha\" Ashen Raven (Pháp Hoàn Borens / Vùng Đất Cao Chiếu Vụ / Cảng Vụ Tinh) cùng hệ thống tạo vật triệu hồi. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Ashen Raven]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

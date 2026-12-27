@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "su-kien-thong-nhat-astaria",
+  "name": "Sự Kiện Thống Nhất Astaria",
+  "version": "1.1.0",
+  "description": "Chuỗi sự kiện lớn Thống Nhất Astaria 7 giai đoạn theo dõi 10 quốc gia chuẩn stat_data.events.signals và stat_data.events.unify_astaria. Cập nhật theo WB v1.0.21: mở rộng thang 8 bậc quy mô (thêm Vị Diện), đối chiếu bậc linh hoạt, tôn hiệu mặc định \"Đế Hoàng Astaria\" và tự động thêm vào stat_data.protagonist.identity khi hoàn thành. Tương thích MVU Zod 1.2.5 và Mở Rộng Lãnh Địa v10.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Thống Nhất Astaria]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

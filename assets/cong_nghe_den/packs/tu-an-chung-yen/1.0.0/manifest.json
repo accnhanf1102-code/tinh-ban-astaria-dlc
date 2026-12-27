@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "tu-an-chung-yen",
+  "name": "Tứ Ấn Chung Yên",
+  "version": "1.0.0",
+  "description": "4 nhân vật Tứ Kỵ Sĩ (Bạch Miện · Christine, Xích Nhận · Aresa, Hắc Thực · Famina, Hôi Liêm · Morrigan) cùng 4 chuỗi sự kiện riêng tại Aethergard, Trấn Hồng Diệp, Thành Ngân Phàm và Đầm Lầy Bi Minh (12 mục Lorebook bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 20,
+    "expectedEnabledEntryCount": 20,
+    "managedNamePrefix": "[Tứ Ấn Chung Yên]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

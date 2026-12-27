@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "kirino-bang-ma-phap-thieu-nu",
+  "name": "Kirino — Ma Pháp Thiếu Nữ Băng Giá",
+  "version": "1.0.0",
+  "description": "Nhân vật đồng hành Kirino — Ma Pháp Thiếu Nữ Băng Giá (Đệ Nhất Giai đời thường / Đệ Tứ Giai biến thân dùng búa lớn; tương thích MVU Zod 1.2.5 & CharInfo-Manager v2 với Đài từ xuất hiện và 3 ảnh i.ibb.co còn hoạt động; 1 mục Lorebook uid=390101 bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Kirino]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi dữ liệu nhân vật theo stat_data.partners_list và chuẩn địa danh V4.3.4.",
+    "Chuẩn hóa CharInfo-Manager v2: chuyển khóa đài từ xuất hiện sang \"Đài từ xuất hiện\" và đặt tên hiển thị Kirino.",
+    "Loại bỏ 2 liên kết ảnh i.ibb.co bị hỏng (fVnttsFW, qYGgpMp2); giữ lại 3 ảnh hợp lệ còn hoạt động.",
+    "Giữ nguyên số phiên bản gốc Workshop 1.0.0 và khóa uid=390101 chống trùng lặp với Lorebook gốc và 61 gói hiện hữu."
+  ]
+}

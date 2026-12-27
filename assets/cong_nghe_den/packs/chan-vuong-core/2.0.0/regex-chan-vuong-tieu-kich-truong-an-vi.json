@@ -1,0 +1,17 @@
+{
+  "id": "1df657b5-ac07-42d2-89b5-593787f20e27",
+  "scriptName": "Lõi Chân Vương · Ẩn tiểu kịch trường theo văn bản",
+  "findRegex": "/<!--\\s*tkp(?:\\.[a-f\\d]+)?\\s*[|｜:：]\\s*[\\s\\S]*?-->|(?:```(?:json)?\\s*)?\\{\\s*(?:\"title\"\\s*:\\s*\"(?:[^\"\\\\]|\\\\.)*\"\\s*,\\s*)?\"(?:lines|steps)\"\\s*:\\s*\\[(?=(?:\"(?:[^\"\\\\]|\\\\.)*\"|[^\"{}]|\\{(?:\"(?:[^\"\\\\]|\\\\.)*\"|[^\"{}])*\\})*?(?:\\[\\s*\"(?:carolyn|christina|yelena|livia|jiyue|mariana|erin|tomato|Cơ Nguyệt|Tương Cà|Chris|caroline|elena)\"\\s*,\\s*(?:[-\\d.]+\\s*,\\s*)?\"|\\{(?=[^{}]*\"text\"\\s*:)[^{}]*\"(?:id|who|speaker)\"\\s*:\\s*\"(?:carolyn|christina|yelena|livia|jiyue|mariana|erin|tomato|Cơ Nguyệt|Tương Cà|Chris|caroline|elena)\"))(?:\"(?:[^\"\\\\]|\\\\.)*\"|[^\"{}]|\\{(?:\"(?:[^\"\\\\]|\\\\.)*\"|[^\"{}])*\\})*\\]\\s*\\}(?:\\s*```)?/gi",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

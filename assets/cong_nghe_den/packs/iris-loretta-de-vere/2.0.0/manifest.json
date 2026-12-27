@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "iris-loretta-de-vere",
+  "name": "Iris · Loretta · De Vere — Kẻ Dị Sắc Thư Phòng",
+  "version": "2.0.0",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Nhân vật Iris · Loretta · De Vere v2.0.0: 2 biến thể (uid=41234 Vụ Tinh bật mặc định, uid=367359 Tháp Đồng Hồ tắt mặc định). Chỉ bật 1 trong 2 biến thể khi chơi.",
+  "managedNamePrefixes": [
+    "[Iris De Vere]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Iris De Vere]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 2 mục biến thể cùng nhân vật (mặc định chỉ bật 1 mục): uid=41234 (Trao đổi sinh Học Viện Vụ Tinh - ON) và uid=367359 (Học viên Học Viện Tháp Đồng Hồ - OFF).",
+    "Khuyến nghị chỉ bật duy nhất 1 trong 2 biến thể để tránh trùng lặp thiết lập xuất thân.",
+    "Cả 2 biến thể đều tương thích CharInfo-Manager v2 và giữ nguyên toàn bộ URL ảnh gốc."
+  ]
+}

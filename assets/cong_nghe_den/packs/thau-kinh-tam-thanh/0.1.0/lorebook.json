@@ -1,0 +1,52 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "displayIndex": 0,
+      "comment": "[mvu_plot][Thấu Kính Tâm Thanh]Quy Phạm Viết & Xuất Tâm Thanh 0.1.0",
+      "disable": false,
+      "constant": true,
+      "selective": false,
+      "key": [],
+      "selectiveLogic": 0,
+      "keysecondary": [],
+      "scanDepth": null,
+      "vectorized": false,
+      "position": 4,
+      "role": 0,
+      "depth": 1,
+      "order": 1170,
+      "useProbability": true,
+      "probability": 100,
+      "excludeRecursion": false,
+      "preventRecursion": true,
+      "delayUntilRecursion": false,
+      "sticky": null,
+      "cooldown": null,
+      "delay": null,
+      "addMemo": true,
+      "matchPersonaDescription": false,
+      "matchCharacterDescription": false,
+      "matchCharacterPersonality": false,
+      "matchCharacterDepthPrompt": false,
+      "matchScenario": false,
+      "matchCreatorNotes": false,
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": null,
+      "automationId": "",
+      "ignoreBudget": false,
+      "outletName": "",
+      "triggers": [],
+      "characterFilter": {
+        "isExclude": false,
+        "names": [],
+        "tags": []
+      },
+      "content": "<mind_voice_rules>\nVăn phong & Giọng điệu:\n  - Mặc định dùng ngôi thứ nhất, giữ nguyên cách xưng hô, từ ngữ và thói quen tư duy của nhân vật. Trước cùng một sự kiện, dựa vào tính cách, trải nghiệm và lập trường riêng mà thể hiện tự nhiên sự khác biệt về mối quan tâm, liên tưởng và e ngại.\n  - Viết điều thực sự đang chiếm lấy tâm trí nhân vật ngay lúc này. Có thể là một ý niệm thoáng qua, cũng có thể lần theo chi tiết trước mắt mà khơi dậy hồi ức, tính toán hoặc do dự.\n  - Cho phép sửa lời, phân tâm và tự thuyết phục bản thân. Nội tâm có thể mâu thuẫn hoặc đồng nhất với lời nói, hành động. Tránh thuật lại cốt truyện, báo cáo cảm xúc hay dùng giọng người dẫn chuyện để tự phân tích.\nNhận thức & Cách ly:\n  - Văn bản trong <mind_voice> thuộc lời nói thầm riêng tư của chính nhân vật, tách biệt với lời thoại công khai. Lời dẫn thông thường tuân theo phong cách tự sự và giới hạn miêu tả tâm lý hiện tại; tâm thanh độc lập được phép viết ra những ý niệm nhân vật chưa thốt thành lời.\n  - Nếu thiết lập nhân vật có quy định riêng về ngôi xưng, đối tượng tâm sự, giọng điệu hoặc cảm tri đặc biệt cho lời trong lòng thì ưu tiên tuân theo.\n  - Các cảm tri và cách biểu đạt đặc biệt chỉ được phép xuất hiện trong lời trong lòng theo thiết lập gốc có thể viết trong thẻ này, không được đưa vào lời dẫn bình thường hoặc thoại công khai.\n  - Trừ cảm tri đặc biệt được thiết lập nhân vật cho phép rõ ràng, nhân vật chỉ được suy nghĩ dựa trên những điều mình có con đường tiếp cận. Nếu không qua truyền tin hoặc con đường hợp lý khác, không được biết việc mới xảy ra ở nơi xa. Người xung quanh không thể tự dưng nghe thấy hoặc đáp lại tâm thanh.\nKích hoạt & Vị trí:\n  - Đan xen tự nhiên những lời chưa thốt ra của nhân vật theo diễn biến cốt truyện thực tế, đặt gần hành động, lời nói hoặc cảnh tượng liên quan; không dồn lại viết bổ sung ở cuối bài.\n  - Nghiêm cấm viết thay tâm thanh của <user>. Khi nhân vật có quy định cấm cập nhật lời trong lòng hoặc bị khóa giá trị cố định không thể ghi đè, không xuất thẻ tâm thanh cho nhân vật đó.\nĐịnh dạng & Liên kết:\n  - Dùng <mind_voice name=\"Tên đầy đủ của nhân vật\">lời trong lòng dạng văn bản thuần</mind_voice>, mỗi đoạn chiếm riêng một dòng. Trong thẻ chỉ viết lời trong lòng, không thêm dấu ngoặc kép ngoài, thẻ cảm xúc thoại, chú thích nguyên văn ngoại ngữ hay thẻ định dạng.\n  - name phải khớp hoàn toàn với tên khóa nhân vật trong partners_list của <status_current_variables>. Nhân vật chính thức mới vào bảng trong lượt này dùng tên đầy đủ chính thức, nhân vật tái xuất giữ nguyên tên khóa cũ. Người qua đường chưa vào bảng thì không viết.\n  - Thẻ chỉ xuất hiện theo cốt truyện, tránh bảng chiến đấu và chế tạo, vùng cập nhật biến, vùng suy nghĩ và khối mã, bao gồm <action_info>, <actions_info>, <UpdateVariable> và <update>.\n  - Đoạn tâm thanh cuối cùng của mỗi nhân vật chỉ cần tự đọc hiểu được, không cần tóm tắt. Khi lược bỏ toàn bộ tâm thanh, chính văn vẫn phải mạch lạc.\n</mind_voice_rules>"
+    }
+  }
+}

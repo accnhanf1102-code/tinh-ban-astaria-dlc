@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "ma-vuong-alna",
+  "name": "Ma Vương Alna",
+  "version": "2026.10.6",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Gói nhân vật & tuyến sự kiện Ma Vương Alna (v2026.10.6): 12 mục Lorebook (10 bật / 2 tắt mặc định) gồm 3 nhân vật bật mặc định, 2 nhân vật phụ tắt mặc định, 1 thế lực Hắc Dực và 2 chuỗi sự kiện lớn (Khát Vọng Tự Do & Cuộc Viễn Chinh Của Hắc Dực).",
+  "managedNamePrefixes": [
+    "[Ma Vương Alna]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 12,
+    "expectedEnabledEntryCount": 10,
+    "managedNamePrefix": "[Ma Vương Alna]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5 trên stat_data.events, stat_data.partners_list, stat_data.protagonist và stat_data.world.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường Đài từ xuất hiện cho cả 5 nhân vật.",
+    "10 mục bật mặc định; 2 nhân vật phụ tắt mặc định: Adelaide · van · Valentia (uid=434569) và Gareth (uid=943147).",
+    "2 chuỗi sự kiện tự động theo ngày game: Khát Vọng Tự Do (chờ 5 ngày Rinne xuất hiện) và Cuộc Viễn Chinh Của Hắc Dực (4 pha tự tiến 60/90/30 ngày)."
+  ]
+}

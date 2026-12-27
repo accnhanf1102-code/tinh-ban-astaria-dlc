@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ma-thuat-su-ysera-raven-tarot",
+  "name": "Ma Thuật Sư Ysera Raven (Tarot)",
+  "version": "1.0.0",
+  "description": "Nhân vật đồng hành Ysera Raven (Chuỗi I · Ma Thuật Sư — Chuỗi Ấn Tượng Tarot), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Ma Thuật Sư Ysera Raven]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

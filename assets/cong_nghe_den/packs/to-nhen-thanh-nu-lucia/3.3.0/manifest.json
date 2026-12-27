@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "to-nhen-thanh-nu-lucia",
+  "name": "Tơ Nhện Và Thánh Nữ Khung Vòm (Lucia)",
+  "version": "3.3.0",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 3,
+    "managedNamePrefix": "[Lucia]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "b8f2c4a1-7d3e-4a92-9c15-6e0f8a3d2b74",
+        "file": "script-lucia-bgm.json",
+        "forceEnabled": true,
+        "label": "Máy Phát Nhạc Toàn Cục Trận Chiến Định Mệnh v3.3 (Lucia)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hunt-bounty:all:hidden",
+  "scriptName": "[Truy Nã Săn Bắn] [Ẩn Gửi] Dữ Liệu Bảng (3-trong-1)",
+  "findRegex": "/<(?:hunt_board|hunt_notes|hunt_result)>((?:(?!<\\/?(?:hunt_board|hunt_notes|hunt_result)>)[\\s\\S])*?)<\\/(?:hunt_board|hunt_notes|hunt_result)>/gs",
+  "replaceString": "",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": false,
+  "promptOnly": true,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": 3
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-quy-tac-vu-khi-vat-ly",
+  "name": "Mở Rộng Quy Tắc Vũ Khí Vật Lý",
+  "version": "1.1.0",
+  "description": "Mở rộng quy tắc tạo và giao thức chiến đấu vũ khí vật lý (Kiếm nhẹ, Song cầm/Đồng điệu, Trọng kiếm, Kiếm khiên) với 2 mục tự động thích ứng Fiona / Bản Nguyên Bản qua getwi, tương khắc với Sa Bàn Chiến Thuật.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Quy Tắc Vũ Khí Vật Lý]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

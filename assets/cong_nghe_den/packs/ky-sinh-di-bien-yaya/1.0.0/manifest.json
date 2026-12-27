@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ky-sinh-di-bien-yaya",
+  "name": "Ký Sinh Dị Biến (Yaya)",
+  "version": "1.0.0",
+  "description": "Chuỗi sự kiện thế giới 8 giai đoạn Ký Sinh Dị Biến (từ Rơi Vỏ đến Viễn Chinh tại Thành Nova · Valentia & Thụ Hải Vô Tận), đồ giám 8 sinh vật Dị Biến và đồng hành Yaya. Gồm 12 mục Lorebook (11 bật mặc định, uid=10 tắt sẵn).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 14,
+    "expectedEnabledEntryCount": 13,
+    "managedNamePrefix": "[Ký Sinh Dị Biến]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

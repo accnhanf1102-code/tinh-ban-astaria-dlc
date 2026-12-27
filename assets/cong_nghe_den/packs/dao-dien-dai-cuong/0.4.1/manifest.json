@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "dao-dien-dai-cuong",
+  "name": "Đạo Diễn Đại Cương — Sổ Ký Mệnh Đồ v0.4.1",
+  "version": "0.4.1",
+  "description": "Đạo Diễn Đại Cương (ruaji - Sổ Ký Mệnh Đồ v0.4.1, tương thích MVU Zod 1.2.5): Sương mù Bộ-Quyển-Chương, biến cố xoắn ốc lượn sóng và hậu nhật đàm cuối quyển. Gồm 2 mục Lorebook [mvu_plot] constant (bật mặc định) và 1 Script TavernHelper.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[DLC][Mở Rộng Lối Chơi][Đạo Diễn Đại Cương]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "b7e4c9d2-3a18-4e65-9f21-8d5c0a7b4e93",
+        "file": "script.json",
+        "forceEnabled": true,
+        "label": "[DLC][Đạo Diễn Đại Cương] Sổ Ký Mệnh Đồ v0.4.1 (VI)"
+      }
+    ]
+  }
+}

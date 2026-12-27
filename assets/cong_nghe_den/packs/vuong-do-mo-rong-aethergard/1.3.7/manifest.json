@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "vuong-do-mo-rong-aethergard",
+  "name": "Vương Đô Mở Rộng — Aethergard",
+  "version": "1.3.7",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 22,
+    "expectedEnabledEntryCount": 21,
+    "managedNamePrefix": "[DLC][Vương Đô Mở Rộng]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

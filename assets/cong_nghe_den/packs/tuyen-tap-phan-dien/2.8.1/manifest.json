@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "tuyen-tap-phan-dien",
+  "name": "Tuyển Tập Nhân Vật Phản Diện (24 Nhân Vật)",
+  "version": "2.8.1",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Siêu gói Tuyển Tập Nhân Vật Phản Diện (v2.8.1): 34 mục Lorebook (32 bật / 2 tắt mặc định) gồm 24 nhân vật phản diện (tất cả đều có hồ sơ CharInfo-Manager v2), 2 mục mở rộng thế lực/địa danh (Thành Đảo Huyền, Phục Tinh Hội) và 8 chuỗi sự kiện lớn (6 bật sẵn, 2 đại kết cục tắt mặc định).",
+  "managedNamePrefixes": [
+    "[Phản Diện Mở Rộng]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 34,
+    "expectedEnabledEntryCount": 32,
+    "managedNamePrefix": "[Phản Diện Mở Rộng]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5 trên stat_data.events, stat_data.partners_list, stat_data.protagonist và stat_data.world; sử dụng signals và completed_events chuẩn.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường Đài từ xuất hiện cho cả 24 nhân vật phản diện.",
+    "Nâng cấp trình phân tích ngày giờ (date parser/formatter) theo chuẩn V4.3.4 (Kỷ nguyên Phục Hưng Năm 488-Tháng 09-Ngày 01-Thứ Hai-00:00).",
+    "32 mục bật mặc định; 2 siêu sự kiện đại kết cục TẮT MẶC ĐỊNH: Bước Lên Con Đường Cổ Long (uid=188195 — lưu ý nguy cơ gây tử vong Long Cơ nếu bật) và Siêu Việt Thần Thoại (uid=443847)."
+  ]
+}

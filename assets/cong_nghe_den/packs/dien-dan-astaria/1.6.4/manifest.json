@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "dien-dan-astaria",
+  "name": "Diễn Đàn Astaria (Diễn Đàn Định Mệnh v1.6.4)",
+  "version": "1.6.4",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 0,
+    "managedNamePrefix": "[Công Nghệ Đen][Diễn Đàn]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "3de2a5f2-c143-4155-816d-557415412e23",
+        "file": "script-dien-dan-astaria-v1.6.4-vi.json",
+        "forceEnabled": true,
+        "label": "Diễn Đàn Định Mệnh (Astaria) v1.6.4 (MVU Zod 1.2.5)"
+      }
+    ]
+  },
+  "description": "Diễn Đàn Định Mệnh Astaria v1.6.4 — thuần MVU Zod 1.2.5, 0 CJK, không còn CN adapter, mã chuyên mục ASCII, giữ nguyên chế độ Công Khai/Ngầm và cầu nối tạo ảnh st-chatu8."
+}

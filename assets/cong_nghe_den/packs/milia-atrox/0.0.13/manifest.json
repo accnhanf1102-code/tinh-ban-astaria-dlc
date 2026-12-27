@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "milia-atrox",
+  "name": "Milia Atrox (Ma Vương Đang Trưởng Thành)",
+  "version": "0.0.13",
+  "description": "Nhân vật Milia Atrox và sự kiện mở màn từ Ám Vực, hỗ trợ phân nhánh Tuyến Ma Vương Từ Bi / Tuyến Ám Vực Chi Chủ. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Milia Atrox]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

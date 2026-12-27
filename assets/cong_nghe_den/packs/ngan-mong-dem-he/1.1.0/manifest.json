@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ngan-mong-dem-he",
+  "name": "Ngân Mộng Đêm Giữa Hạ",
+  "version": "1.1.0",
+  "description": "Kỳ quan Ngân Mộng định kỳ toàn đại lục (bản Bạch Trú Trạch Mộng v1.1, tương thích MVU Zod 1.2.5): 2 mục Lorebook (uid=0 bật mặc định, uid=1 công tắc test tắt mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[DLC][Mở Rộng Nội Dung/Sự Kiện Cốt Truyện][Ngân Mộng Đêm Giữa Hạ]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

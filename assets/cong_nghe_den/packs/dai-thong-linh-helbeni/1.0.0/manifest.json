@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "dai-thong-linh-helbeni",
+  "name": "Đại Thống Lĩnh Helbeni",
+  "version": "1.0.0",
+  "description": "Nhân vật Helbeni (Đại Thống Lĩnh Đế Quốc Augustim tại Aethergard). Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Helbeni]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

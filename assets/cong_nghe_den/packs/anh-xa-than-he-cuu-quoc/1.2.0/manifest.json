@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "anh-xa-than-he-cuu-quoc",
+  "name": "Ảnh Xà Thần Hệ Và Cửu Quốc",
+  "version": "1.2.0",
+  "description": "Bổ sung tôn giáo Cổ Thần Xà Lịch Sử · Lekurga, 8 vị thần Ảnh Xà cho hệ thống Thần Tuyển Giả, Thánh Nữ Iyon và chuỗi sự kiện Ảnh Xà Cửu Quốc sau khi đăng thần (13 mục Lorebook bật mặc định).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 13,
+    "expectedEnabledEntryCount": 13,
+    "managedNamePrefix": "[Ảnh Xà Thần Hệ]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

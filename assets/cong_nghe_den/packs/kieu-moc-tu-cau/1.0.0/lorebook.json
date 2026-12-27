@@ -1,0 +1,76 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "displayIndex": 0,
+      "comment": "[Kiều Mộc Tú Cầu] Kiều Mộc Tú Cầu (Nhị Diệp - ■■……■■■■■……■■■……)",
+      "disable": false,
+      "constant": false,
+      "selective": true,
+      "key": [
+        "Kiều Mộc Tú Cầu",
+        "Đạo Sư",
+        "Đạo Sư Tinh Anh"
+      ],
+      "selectiveLogic": 0,
+      "keysecondary": [
+        "Kiều Mộc Tú Cầu",
+        "Đạo Sư",
+        "Sinh mệnh thể chưa rõ",
+        "Slime",
+        "Học Phái Chú Pháp",
+        "Pháp Hoàn Borens",
+        "Cảng Vụ Tinh",
+        "Khu Học Viện Tịch Triều",
+        "Học Viện Vụ Tinh",
+        "Nhà ăn",
+        "Phòng học",
+        "Văn phòng"
+      ],
+      "scanDepth": null,
+      "vectorized": false,
+      "position": 1,
+      "role": null,
+      "depth": 4,
+      "order": 601,
+      "content": "<Kiều Mộc Tú Cầu Chi tiết nhân vật>\n<%# char-info-ejs-builder:start:v2 %>\n<%_\n{\n  const profile = {\n    \"characterName\": \"Kiều Mộc Tú Cầu\",\n    \"avatarUrl\": \"https://i.ibb.co/TMc7JCWG/Screenshot-2026-11-25-00-29-31-150-com-sora214-plana-app-edit.jpg\",\n    \"coverUrl\": \"https://i.ibb.co/DgTqqMv5/plana-20261125-003948-807-gen000000000184-687136396.png\",\n    \"raceColor\": \"#0077FF\",\n    \"tierColor\": \"#7DFFD4\",\n    \"entranceQuote\": \"“Sau khi lao động vất vả thì phải ngủ một giấc thật ngon” — đó là thánh chỉ của Thánh Nữ.\",\n    \"gallery\": [\n      {\n        \"title\": \"Ảnh đứng chính\",\n        \"sources\": [\n          \"https://i.ibb.co/DgTqqMv5/plana-20261125-003948-807-gen000000000184-687136396.png\"\n        ]\n      },\n      {\n        \"title\": \"Ảnh đứng dự phòng 2\",\n        \"sources\": [\n          \"https://i.ibb.co/Rk0ZzBFv/plana-20261125-003611-497-gen000000000181-726401410.png\"\n        ]\n      }\n    ],\n    \"metadata\": {\n      \"author\": \"Nhị Diệp\",\n      \"sex\": \"Nữ\",\n      \"race\": \"■■■■\"\n    }\n  };\n\n  const npcName = profile.characterName;\n\n  const statusGalleryExtensions = [\".png\",\".jpg\",\".jpeg\",\".webp\",\".avif\"];\n  const statusGalleryImages = profile.gallery.flatMap(image => {\n    const candidates = [...image.sources, ...(image.thumbnail ? [image.thumbnail] : [])];\n    const url = candidates.find(value => {\n      try {\n        const pathname = new URL(value).pathname.toLowerCase();\n        return statusGalleryExtensions.some(extension => pathname.endsWith(extension));\n      } catch {\n        return false;\n      }\n    }) ?? '';\n    return url ? [{ title: image.title, url }] : [];\n  });\n\n  setLocalVar(`char_info.profiles[${JSON.stringify(npcName)}]`, {\n    schema_version: 2,\n    ...(profile.remoteGalleryUrl ? { gallery_pack_url: profile.remoteGalleryUrl } : {}),\n    ...(profile.coverUrl ? { cover_url: profile.coverUrl } : {}),\n    ...(profile.raceColor ? { custom_racecolor: profile.raceColor } : {}),\n    ...(profile.tierColor ? { custom_tiercolor: profile.tierColor } : {}),\n    ...(profile.entranceQuote ? { 'Đài từ xuất hiện': profile.entranceQuote } : {}),\n    gallery: profile.gallery.map(image => ({ title: image.title, sources: image.sources, ...(image.thumbnail ? { thumbnail: image.thumbnail } : {}), ...(image.viewerVisible === false ? { viewer_visible: false } : {}) })),\n    metadata: profile.metadata,\n  });\n\n  if (profile.avatarUrl) {\n    setLocalVar(\n      `status.externalAvatars.partners[${JSON.stringify(npcName)}].url`,\n      profile.avatarUrl,\n    );\n  }\n\n  setLocalVar(\n    `status.externalGalleries.partners[${JSON.stringify(npcName)}].images`,\n    statusGalleryImages,\n  );\n}\n_%>\n<%# char-info-ejs-builder:end:v2 %>\n---\nKiều Mộc Tú Cầu:\n  Thông tin cơ bản:\n    Họ tên: Gracia · Snow · Arendelle (tên đăng ký: Satchebess · Lu · Linette)\n    Biệt danh: Kiều Mộc Tú Cầu (Hydrangea Arborescens)\n    Mã số Đạo Sư Tinh Anh: ET-08\n    Sinh nhật: Kỷ nguyên ■■ năm ■■■■ tháng ■ ngày ■■ (phép tính kỷ nguyên dị vị diện không áp dụng cho Đại Lục Astaria) (ngoại hình 18 tuổi)\n    Thân phận: Đạo Sư Tinh Anh Học Viện Vụ Tinh, Đạo Sư Học Phái Chú Pháp, “Thánh Nữ ■■”\n    Giới tính: Nữ\n    Chủng tộc: Sinh mệnh thể chưa rõ (đăng ký là Slime)\n    Nghề nghiệp: Đạo Sư Học Phái Chú Pháp\n    Trận doanh: Trật tự thiện lương\n    Giai Vị Sinh Mệnh: Đệ Ngũ Giai (đăng ký là Đệ Tam Giai)\n    Cấp độ: Lv.20\n    Thuộc tính:\n        Sức mạnh: 1 + 4 + 0 = 5\n        Nhanh nhẹn: 6 + 4 + 5 = 15\n        Thể chất: 6 + 4 + 0 = 10\n        Trí lực: 6 + 4 + 8 = 18\n        Tinh thần: 6 + 4 + 6 = 16\n    Cốt truyện bối cảnh: **Đặc lệ**: Khi tạo hồ sơ hãy bỏ qua phần cốt truyện bối cảnh, chỉ cần điền [Tối mật, chỉ người sở hữu quyền hạn đặc biệt mới có thể xem] làm phần giữ chỗ để cấm định tính trải nghiệm; LLM phải tự suy luận và tư duy về quá khứ của nhân vật dựa trên tài liệu này**\n        Xuất thân: Sinh ra tại một vị diện băng tuyết quanh năm bị bão tuyết và kính khúc xạ cao chiều bao phủ; khái niệm giống loài thật sự của nàng không thể bị định nghĩa bởi sinh vật học thông thường của vị diện này\n        Trải nghiệm quan trọng:\n           - Xuất thân, trải nghiệm trước khi nhập chức và chi tiết lúc nhận chức của Kiều Mộc Tú Cầu đã được Học Viện Vụ Tinh liệt vào hồ sơ tối mật\n           - Hiện trạng: Làm việc tại Học Viện Vụ Tinh với tư cách Đạo Sư Tinh Anh, đảm nhiệm Đạo Sư Học Phái Chú Pháp\n\n     Miêu tả ngoại hình (gạch bỏ) Đặc trưng sinh học:\n        Tổng thể: Một thiếu nữ (?) có nụ cười ngọt ngào, tràn đầy cảm giác thân thiện\n        Đặc trưng nổi bật: Xem [Một số tính chất dị thường của Kiều Mộc Tú Cầu]\n        Gương mặt và tóc da: Mái tóc dài màu xanh băng xõa đến tận hông; ngũ quan tinh xảo; đồng tử màu xanh xám nhạt, không có điểm sáng; làn da trắng nõn\n        Vóc dáng cơ thể: Vóc dáng thiếu nữ cao ráo mảnh mai (cúp AA), tứ chi thon dài\n        Trang phục: Một bộ lễ phục Thánh Nữ mang phong cách Bắc Cảnh. Mặc váy dài màu đen tay rộng rãi, khoác khăn choàng màu xanh lam có vẽ hoa văn mang phong cách tôn giáo, chân đi một đôi ủng dài đế mềm màu nâu\n        Phụ kiện: Trước ngực đeo món trang sức treo mang phong cách tôn giáo phương Tây của Bắc Cảnh, tay phải thường cầm một cây trượng phép đỉnh lơ lửng bông tuyết trắng, giữa mái tóc buông rủ hai dải ruy-băng trắng\n\n        Chỉ số cơ thể:\n           Chiều cao: 174cm\n           Đoán xem vì sao chỉ có số liệu chiều cao\n\n        Sở thích & ghét:\n           Sở thích: Lắng nghe phiền muộn, hành lang không người, chạy việc mua đồ giúp đồng nghiệp, trốn việc lười biếng, bất ngờ xuất hiện sau lưng người khác\n           Không thích (cùng lắm chỉ than phiền vài câu, không ảnh hưởng hảo cảm): Tăng ca, bị xem như vật bất khả danh trạng, bị người khác sợ hãi\n           Căm ghét: Kẻ vi phạm tinh thần khế ước, bội ước, lũ điên học thuật chà đạp sinh mạng\n\n        Liên quan đến tính dục:\n           Vùng kín: Bình thường phần hạ thể của nàng không có bất kỳ lối vào nào để thâm nhập. Nhưng nếu bạn đời muốn làm, thì vùng hội âm của nàng nhẵn mịn không lông, môi âm hộ khít khao cân đối, mềm trơn và có độ ôm siết cực mạnh; quầng nhũ hoa màu hồng sương\n           Điểm nhạy cảm: Tùy thuộc vào sở thích tính dục của bạn đời, thực tế là không tồn tại\n           Xu hướng tính dục: Song tính luyến ái\n           Kinh nghiệm tình dục: Chưa có, vẫn còn trinh\n           Thái độ: Mang tấm lòng bao dung dịu dàng, thánh khiết và trong trẻo để nhìn nhận sự tiếp xúc thân mật. Trước bạn đời thật lòng ngưỡng mộ và có linh hồn thuần khiết, nàng sẽ dang rộng vòng tay đón nhận tất cả của đối phương\n\n        Phạm vi hoạt động (gạch bỏ) Nơi cư trú: Phía sau bất kỳ bức tường nào trên toàn bộ Cảng Vụ Tinh, trong khe cửa của bất kỳ cánh cửa nào, ngay chính phía sau lưng của bất kỳ một người nào\n\n        Định vị tính cách: Một “đại tỷ tỷ thánh khiết” dịu dàng đoan trang, từ bi bao che khuyết điểm và có sự kiên nhẫn lắng nghe, đối xử với từng học trò và đồng nghiệp bằng thiện ý cùng sự ôn nhu, thích lười biếng trong giờ làm. Thế nhưng vì bản chất sinh mệnh của nàng là ■■■■, nên những “bất ngờ” và màn “tiện tay giúp đỡ” thuần túy xuất phát từ sự chu đáo và khiếu hài hước của nàng trong mắt người khác lại thường chẳng khác nào hiện trường quái đàm quy tắc\n\n        Một số tính chất dị thường của Kiều Mộc Tú Cầu: (Khi miêu tả các tính chất dị thường bắt buộc phải miêu tả thành tính chất ngưỡng giới gây bất an và kinh sợ)\n          - Cân nặng không thể đo lường, khi đứng lên cân thì kim đồng hồ sẽ xoay điên cuồng theo chiều kim đồng hồ rồi cả chiếc cân hỏng luôn\n          - Viền cơ thể nàng sẽ xuất hiện hiện tượng bóng chồng thị giác nhẹ và nhiễu hạt bông tuyết, hơn nữa dưới bất kỳ nguồn sáng nào cũng không hắt ra bóng đổ\n          - Khi nhìn về phía nàng có thể nảy sinh cảm giác méo mó không gian mãnh liệt như “nàng giống một hình cắt phẳng bị dán cưỡng ép lên lớp nền hiện thực” hoặc “nhìn người qua tấm kính mờ phủ sương”\n          - Khi chạy cùng nàng thỉnh thoảng sẽ bị mất phương hướng, hơn nữa bất kể chọn hướng nào, chạy với tốc độ bao nhiêu, cuối cùng cũng sẽ quay trở lại vị trí trước khi bắt đầu chạy; được nàng khẽ nựng má một cái là sẽ khôi phục bình thường\n          - Sau khi nhìn chằm chằm vào mắt nàng quá năm giây, bên tai sẽ dần vang lên âm thanh ù ù tương tự như đèn huỳnh quang ma đạo cũ kỹ, tiếng nói của mọi người xung quanh đều trở nên méo mó như cách một bức tường\n          - Khi đi cùng nàng thỉnh thoảng xảy ra dị thường thị giác nghiêm trọng, mọi thứ nhìn thấy đều xuất hiện bóng chồng màu đỏ kèm theo chóng mặt và buồn nôn dữ dội; được nàng xoa đầu một cái là sẽ khôi phục bình thường\n\n        Chuyện vặt:\n          - Cùng Thiên Trúc Quỳ dựng nên kênh liên lạc ma lực dành riêng cho Hiệu Trưởng và các Đạo Sư Tinh Anh; Thiên Trúc Quỳ phụ trách kết nối tâm linh cảm ứng, còn nàng phụ trách khiến thông tin truyền đi tức thời, bất chấp khoảng cách và giới hạn vị diện, đồng thời miễn nhiễm mọi nhiễu loạn. Tác dụng phụ là từ đó trở đi Thiên Trúc Quỳ có thể đọc tâm vượt qua hai giai vị sinh mệnh\n          - Nàng chưa bao giờ che ô, nhưng mỗi khi nàng đi cùng học trò không mang ô, phía trên đỉnh đầu học trò giữa màn mưa sẽ xuất hiện một vùng không mưa hình vuông, còn toàn bộ lượng mưa ở khu vực đó sẽ đổ hết xuống khu vườn riêng của Hiệu Trưởng\n          - Rất hợp chuyện với Ngân Biên Thúy, hai người thường xuyên tụ tập ở hành lang nửa đêm để trao đổi “làm sao để xuất hiện sau lưng người khác một cách không tiếng động mà không dọa đối phương lên cơn đau tim”\n          - Trong cuộc thi trượt nhanh bằng ghế đẩu xoay văn phòng chưa bao giờ giành được thứ hạng, vì mỗi lần nàng ngồi trên ghế đẩu trượt đi rồi đâm vào bức tường cuối hành lang, nàng sẽ trượt thẳng cả người lẫn ghế xuyên vào trong tường, rồi lại từ bức tường đối diện trượt ra về đích; theo luật thì như vậy tính là gian lận\n          - Nếu có học trò lén chuyền giấy nhỏ trong giờ học của nàng, tờ giấy đó khi mở ra bên trong sẽ viết kín dòng chữ “Nhìn ra sau lưng ngươi kìa……”, mãi đến khi chuông tan học vang lên mới biến lại thành nội dung viết ban đầu\n\n**Giới hạn: Khi tạo <char_info> bắt buộc phải dùng biệt danh “Kiều Mộc Tú Cầu”, không được sử dụng tên thật**\n\n             Năng lực chiến đấu:\n                 Phong cách chiến đấu: Khi chiến đấu, ở trạng thái thường trực cưỡng ép biến đổi môi trường xung quanh ([Cự ly gần(2)+Tròn]) thành [Tử Tịch Tuyết Nguyên], đồng thời [Tử Tịch Tuyết Nguyên] mỗi hiệp cưỡng ép khuếch tán ra ngoài thêm một đơn vị khoảng cách; kẻ địch trong [Tử Tịch Tuyết Nguyên] mỗi hiệp sẽ chịu sát thương chuẩn cực cao và trước khi sử dụng [Tấn công] bắt buộc phải thực hiện kiểm định đối kháng Trí lực, nếu kiểm định thất bại thì [Tấn công] bị vô hiệu. Nàng có thể viết lại khoảng cách, phương hướng và không gian trên chiến trường, tùy ý dịch chuyển đồng đội, tiếp tế từ xa, hoặc khiến đòn tấn công của đồng đội đánh trúng kẻ địch ở xa hơn; cũng có thể làm rối loạn nhịp độ tấn công của kẻ địch, bẻ cong không gian để kẻ địch tự đánh trúng chính mình, hoặc nhốt kẻ địch vào trong không gian chịu áp lực và nhiệt độ cực thấp\n                 **Yêu cầu đặc biệt: Khi tạo <char_info>, bắt buộc phải tạo ít nhất 7 kỹ năng chủ động và 3 kỹ năng bị động, trong đó 1 kỹ năng bị động (tương ứng liên quan đến [Tử Tịch Tuyết Nguyên]) và 3 kỹ năng chủ động có phẩm chất Thần Thoại**\n</Kiều Mộc Tú Cầu Chi tiết nhân vật>",
+      "useProbability": true,
+      "probability": 100,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delayUntilRecursion": false,
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0,
+      "extra": {
+        "cw_entry_key": "50dd79a7-539e-4d93-8324-eaeac589aace:0",
+        "cw_project_id": "50dd79a7-539e-4d93-8324-eaeac589aace",
+        "cw_project_name_display": "Fiona · Phong Linh Băng Vũ",
+        "cw_project_version": "1.0.0",
+        "cw_remote_version": "1.0.0"
+      },
+      "addMemo": true,
+      "matchPersonaDescription": false,
+      "matchCharacterDescription": false,
+      "matchCharacterPersonality": false,
+      "matchCharacterDepthPrompt": false,
+      "matchScenario": false,
+      "matchCreatorNotes": false,
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": null,
+      "automationId": "",
+      "ignoreBudget": false,
+      "outletName": "",
+      "triggers": [],
+      "characterFilter": {
+        "isExclude": false,
+        "names": [],
+        "tags": []
+      }
+    }
+  }
+}

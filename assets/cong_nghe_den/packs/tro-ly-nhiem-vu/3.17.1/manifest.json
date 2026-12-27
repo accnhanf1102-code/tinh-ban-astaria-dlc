@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "tro-ly-nhiem-vu",
+  "name": "Trợ Lý Nhiệm Vụ (Bảng Tình Báo & Thiên Truyện)",
+  "version": "3.17.1",
+  "description": "Trợ Lý Nhiệm Vụ độc lập phiên bản v3.17.1 (Việt hóa 100%, chuẩn thuần MVU Zod 1.2.5, không fallback CN, 0 CJK, tương thích V4.3.4, đã tắt auto-update jsDelivr/GitHub CDN): 2 mục Lorebook constant [Công Nghệ Đen][Nhiệm Vụ] [mvu_plot] (Dẫn Dắt Cốt Truyện order=1150 + Cập Nhật Biến order=99999) và Thin Loader UUID 2879257f-805a-41d2-a516-4a5582276dc9 nạp runtime/quest-assistant.js tự host tại Server_Local :6630. Hỗ trợ Thiên Truyện Cốt Truyện, Ràng Buộc, Dư Ba thường trực/có thời hạn, Ghi Chú, Giai Thoại và tùy chỉnh khung cốt truyện.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 2,
+    "managedNamePrefix": "[Công Nghệ Đen][Nhiệm Vụ]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "2879257f-805a-41d2-a516-4a5582276dc9",
+        "file": "script-tro-ly-nhiem-vu-v3.17.1-vi.json",
+        "forceEnabled": true,
+        "label": "Trợ Lý Nhiệm Vụ v3.17.1 (VI)"
+      }
+    ]
+  },
+  "changelog": "v3.17.1: Chuyển sang chuẩn thuần MVU Zod 1.2.5 — loại bỏ toàn bộ fallback khóa/từ điển/biểu thức tiếng Trung, toàn bộ \\uXXXX-CJK và dấu câu fullwidth; chuyển biến phiên bản Thin Loader sang resource_version; giữ nguyên UUID, metadata Lorebook [mvu_plot]/[mvu_update] và đầy đủ tính năng Việt hóa."
+}

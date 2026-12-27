@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "hat-giong-anh-sang",
+  "name": "Hạt Giống Ánh Sáng",
+  "version": "1.1.0",
+  "category": "Mở Rộng",
+  "tab": "extension",
+  "description": "Gói mở rộng lối chơi toàn cục Hạt Giống Ánh Sáng (v1.1.0): 6 mục Worldbook động EJS (tất cả bật mặc định) triển khai sự kiện Bạch Trú Vô Dạ, thanh bộ Carmen, sổ cái cảm xúc 0→V, Vặn Vẹo / Thần Bị E.G.O Bất Ổn / Thần Bị E.G.O Hoàn Chỉnh & Lột Xác Lần Hai. Tương thích MVU Zod 1.2.5 và chuẩn V4.3.4.",
+  "managedNamePrefixes": [
+    "[DLC][Mở Rộng][Hạt Giống Ánh Sáng]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 6,
+    "expectedEnabledEntryCount": 6,
+    "managedNamePrefix": "[DLC][Mở Rộng][Hạt Giống Ánh Sáng]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi thống nhất trên stat_data.events.light_seed, stat_data.events.signals, stat_data.world.time, stat_data.protagonist, stat_data.partners_list, stat_data.news.astalia_express.disaster_warnings.",
+    "Hỗ trợ đầy đủ trường con Zod 1.2.5: affection, is_present, destined_contract, level, life_tier, attributes, skills, equipment, inventory, ascension_path, race, health, mana, stamina, status_effects, personality, backstory, quality, type, description, effects, tags, quantity, slot, consumption.",
+    "Không chứa tiền tố [Nhân Vật] để tránh CharInfo-Manager nhận nhầm; toàn bộ 6 mục là Worldbook gameplay toàn cục bật mặc định.",
+    "Đã gỡ sạch khối siêu dữ liệu workshop cũ ở đầu mỗi mục."
+  ]
+}

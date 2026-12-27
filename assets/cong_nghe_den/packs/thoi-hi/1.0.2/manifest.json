@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "thoi-hi",
+  "name": "Thời Hi",
+  "version": "1.0.2",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Nhân vật Thời Hi (Nhân Loại / Thuật Sĩ Huyết Mạch, v1.0.2): 1 mục Lorebook thuần văn bản (uid=398431 bật mặc định, không EJS), địa danh chuẩn hóa theo Location_Name.json.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Thời Hi]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Thời Hi]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gói thuần Lorebook (0 khối EJS), không phụ thuộc char-info-ejs-builder hay biến MVU trực tiếp.",
+    "Chuẩn hóa địa danh theo mapping/custom/Location_Name.json (Solentis, Thành Ngân Phàm, Quần Đảo Toái Tinh, Vania).",
+    "1 mục Lorebook uid=398431 kích hoạt bằng từ khóa Thời Hi, Thương Hội Kim Sư, Nhà Mạo Hiểm, Thuật Sĩ kết hợp Solentis / Thành Ngân Phàm.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

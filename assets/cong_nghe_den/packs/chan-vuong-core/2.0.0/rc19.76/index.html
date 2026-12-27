@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head><meta name="referrer" content="no-referrer">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#344237">
+  <title>Lõi Chân Vương · Cô Nhi Viện</title>
+  <link rel="stylesheet" href="pilot.css">
+  <script type="module" src="pilot.js"></script>
+</head>
+<body>
+  <header class="pilot-bar">
+    <strong>Lõi Chân Vương · Cô Nhi Viện</strong>
+    <span id="connection" role="status">Xem trước độc lập · Chưa kết nối SillyTavern</span>
+    <nav aria-label="Thao tác trang">
+      <button id="reconnect" hidden>Kết nối lại</button>
+      <button id="report">Cài đặt &amp; Trợ giúp</button>
+      <button id="back">Quay lại trò chuyện</button>
+    </nav>
+  </header>
+  <main id="room" aria-label="Nhà Hát Giấy Cô Nhi Viện"></main>
+  <section id="loading" class="paper-loading" aria-busy="true" aria-label="Đang chuẩn bị phòng">
+    <div class="paper-loading-scene">
+      <div class="paper-loading-projection">
+        <p class="paper-loading-kicker">Tiểu Trợ Thủ đang lắp ghép Nhà Hát Giấy</p>
+        <strong id="percent" class="paper-loading-value">Đang chuẩn bị</strong>
+        <div class="paper-loading-progress" role="progressbar" aria-label="Tiến độ tải cảnh hiện tại" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill" class="paper-loading-fill"></i></div>
+        <p id="stage" class="paper-loading-copy">Đang mở danh sách phòng khách……</p>
+        <p id="cards" class="paper-loading-count">Tải thẻ giấy: đang kiểm kê</p>
+        <p id="placement" class="paper-loading-count">Sắp xếp thẻ giấy: chờ tải</p>
+        <p id="cache" class="paper-loading-cache"></p>
+        <div class="paper-loading-actions"><button id="retry" hidden>Lắp ghép lại</button><button id="recover-cache" hidden>Tải lại phòng</button><button id="cancel">Hủy chuẩn bị</button></div>
+      </div>
+      <div class="paper-loading-helper-wrap"><img class="paper-loading-helper" src="https://trueking-core.pages.dev/assets/4238c4001f7d255d0939a374bd484d07f1fcd7d73a2c68a03ef35b2bd0b63073.webp" alt="Tiểu Trợ Thủ đang lắp ghép cảnh" draggable="false"></div>
+    </div>
+  </section>
+  <section id="closed" class="closed" hidden><h1>Nhà Hát Giấy đã thu gọn</h1><p>Các thẻ giấy đã chuẩn bị vẫn được giữ lại trong trang này.</p><button id="resume">Quay lại phòng cũ</button></section>
+  <dialog id="details" aria-labelledby="settings-title">
+    <h2 id="settings-title">Cài đặt &amp; Trợ giúp</h2>
+    <p id="connection-help">Khi vào từ cổng Lõi Chân Vương trong SillyTavern, các tính năng sinh hoạt sẽ kết nối với cuộc trò chuyện hiện tại. Mở trang web độc lập để xem trước phòng.</p>
+    <p>Bên trái chọn phòng. Bên phải dưới Tiểu Trợ Thủ, hai chế độ "Nhìn ngang" và "Xoay vòng" sẽ chuyển đồng thời góc nhìn của khu nhà chính và khu ký túc xá. Sân vườn và nhà nguyện nhỏ luôn giữ góc xoay vòng.</p>
+    <p>Nhấn "Thời gian hiện tại" để chuyển toàn viện sang buổi tiếp theo. Tại sân vườn, nhấn biểu tượng thời tiết để chọn mùa và thời tiết.</p>
+    <p><button id="replay-settings" type="button" aria-describedby="replay-help">Lưu trữ phát lại</button></p>
+    <p id="replay-help" role="status" hidden></p>
+    <details><summary>Tài nguyên mạng &amp; bộ nhớ đệm</summary><p id="variant"></p><dl id="stats"></dl><p>Chỉ lưu đệm các thẻ giấy tĩnh đã phát hành. Xóa bộ nhớ đệm ảnh sẽ không xóa bản phát lại.</p><button id="clear-cache">Xóa bộ nhớ đệm ảnh</button></details>
+    <div class="settings-actions"><button id="reenter" disabled>Hiển thị lại phòng</button><button id="close-details">Quay lại phòng</button></div>
+  </dialog>
+  <p id="notice" role="status" hidden></p>
+</body>
+</html>

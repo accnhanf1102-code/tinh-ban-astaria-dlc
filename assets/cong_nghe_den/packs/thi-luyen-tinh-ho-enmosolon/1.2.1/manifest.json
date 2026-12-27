@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "thi-luyen-tinh-ho-enmosolon",
+  "name": "Thí Luyện Tinh Hồ (Enmosolon)",
+  "version": "1.2.1",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 3,
+    "expectedEnabledEntryCount": 3,
+    "managedNamePrefix": "[Enmosolon]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "da1ed939-1c68-42d9-bfcc-4db17378e5eb",
+        "file": "script-enmosolon-panel.json",
+        "forceEnabled": true,
+        "label": "Bảng Nhật Ký Thí Luyện Tinh Hồ (Enmosolon)"
+      }
+    ]
+  }
+}

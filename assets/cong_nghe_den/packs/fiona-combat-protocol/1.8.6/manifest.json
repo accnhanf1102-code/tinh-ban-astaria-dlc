@@ -1,0 +1,172 @@
+{
+  "id": "fiona-combat-protocol",
+  "name": "Giao Thức Chiến Đấu Fiona",
+  "version": "1.8.6",
+  "changelog": "Nâng cấp lên v1.8.6 (thuần VI/EN & MVU Zod 1.2.5, 0 CJK, 0 fullwidth): giữ nguyên lorebook 14 mục, regex-status v1.6.2, script-toc & script-selector v1.6.9 từ 1.8.5; nâng cấp regex-battle.json lên chuẩn thuần Việt đồng bộ VI_STAGE_LABELS/viTitleAliases và lorebook uid 5/6/7 (giai đoạn, tầng cự ly, phe phái, nhãn hàng, quỹ đạo, hình dạng 2D, hướng, trạng thái, chế tác, kết toán); xóa toàn bộ CN fallback trong UnitAvatars (chỉ giữ stat.protagonist, stat.partners_list, protagonist.name); thay font Microsoft YaHei/SimSun/fangsong bằng font hỗ trợ tiếng Việt (Be Vietnam Pro, Noto Serif, Lora); giữ nguyên URL testingcf.jsdelivr.net và mọi UUID/conflictRules (gồm loại trừ Kho Chứa COMBATPRO).",
+  "compatNotes": [
+    "Giữ nguyên phiên bản Raw gốc (1.8.6); không tự tăng số phiên bản ngoài Raw.",
+    "Khi nâng cấp từ bản Raw, bảo toàn optionalWhenSupersededBy: [\"kho-chua-combatpro\"] trên regex-status.json (67672fae-5986-48a1-8c98-cb79aa9a5cea).",
+    "Bảo toàn excludeIds (\"20b30892-cd42-414a-a90a-b20a44f0b685\") và excludeNamePatterns (\"kho chứa\") trong quy tắc base-status-bar.",
+    "Bảo toàn tiêu đề mục Lorebook uid=4 và uid=9 để giữ khớp supersede chéo DLC từ giai-khop-ngu-phap-v2.",
+    "Chi tiết xem tại 05_Cap_Nhat/DLC_VietHoa_Dot_27_Fiona_184/COMPAT_NOTE.md."
+  ],
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 14,
+    "expectedEnabledEntryCount": 13,
+    "managedNamePrefix": "[DLC][Mở Rộng][Giao Thức Chiến Đấu Phức Tạp & Toàn Diện]",
+    "conflictRules": [
+      {
+        "key": "random-pool",
+        "expectedBaseUid": 44,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung] bể ngẫu nhiên",
+          "bể ngẫu nhiên"
+        ]
+      },
+      {
+        "key": "combat-agreement",
+        "expectedBaseUid": 46,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]thỏa thuận chiến đấu",
+          "thỏa thuận chiến đấu"
+        ]
+      },
+      {
+        "key": "combat-production-rules",
+        "expectedBaseUid": 47,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]quy tắc chiến đấu sản xuất",
+          "quy tắc chiến đấu sản xuất"
+        ]
+      },
+      {
+        "key": "craft-rules",
+        "expectedBaseUid": 49,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]quy tắc tạo đạo cụ trang bị kỹ năng",
+          "quy tắc tạo đạo cụ trang bị kỹ năng"
+        ]
+      },
+      {
+        "key": "core-stat-table",
+        "expectedBaseUid": 50,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]bảng chỉ số cốt lõi",
+          "bảng chỉ số cốt lõi"
+        ]
+      },
+      {
+        "key": "quality-effect-cap",
+        "expectedBaseUid": 51,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]giới hạn hiệu quả phẩm chất",
+          "giới hạn hiệu quả phẩm chất"
+        ]
+      },
+      {
+        "key": "status-rules",
+        "expectedBaseUid": 52,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]quy tắc trạng thái",
+          "quy tắc trạng thái"
+        ]
+      },
+      {
+        "key": "character-assist-guide",
+        "expectedBaseUid": 54,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung] hướng dẫn hỗ trợ nhân vật",
+          "hướng dẫn hỗ trợ nhân vật"
+        ]
+      },
+      {
+        "key": "apotheosis-ladder",
+        "expectedBaseUid": 64,
+        "namePatterns": [
+          "[bản gốc][thiết lập thế giới]đăng thần trường giai",
+          "đăng thần trường giai"
+        ]
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "a7445446-e9f5-437a-875b-c3aece5e4ef5",
+        "file": "regex-battle.json",
+        "label": "Làm đẹp Chiến Đấu & Sản Xuất (DLC 1.8.6 · Chiến Trường 2D VI)"
+      },
+      {
+        "id": "67672fae-5986-48a1-8c98-cb79aa9a5cea",
+        "file": "regex-status.json",
+        "label": "Thanh Trạng Thái (DLC nhãn & biểu tượng v1.6.2 · Local 1.2.5 VI)",
+        "optionalWhenSupersededBy": [
+          "kho-chua-combatpro"
+        ]
+      }
+    ],
+    "conflictRules": [
+      {
+        "key": "base-battle-beautifier",
+        "ids": [
+          "2756fc60-2856-4448-aede-21bd6090e7e6"
+        ],
+        "excludeIds": [
+          "a7445446-e9f5-437a-875b-c3aece5e4ef5"
+        ],
+        "namePatterns": [
+          "làm đẹp chiến đấu"
+        ],
+        "findRegexIncludes": "action_info",
+        "requireDestinationDisplay": true,
+        "requireNonEmptyReplace": true
+      },
+      {
+        "key": "base-status-bar",
+        "ids": [
+          "f84dd111-3c26-4f02-a365-aa6b92b6da13",
+          "1582ce84-31ff-4272-9c65-d312921c75e5"
+        ],
+        "excludeIds": [
+          "67672fae-5986-48a1-8c98-cb79aa9a5cea",
+          "43a3ebdb-20c4-47f8-8fc2-85c3510fa0bb",
+          "09a2c244-435a-45c8-82d3-c4dc67648abc",
+          "20b30892-cd42-414a-a90a-b20a44f0b685"
+        ],
+        "namePatterns": [
+          "thanh trạng thái"
+        ],
+        "excludeNamePatterns": [
+          "ẩn thanh trạng thái",
+          "chống vỡ mã",
+          "dlc v1.5",
+          "kho chứa"
+        ],
+        "findRegexIncludes": "<StatusPlaceHolderImpl/>",
+        "requireDestinationDisplay": true,
+        "requireNonEmptyReplace": true,
+        "minReplaceLength": 50
+      }
+    ]
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "62b8584e-e476-4fee-a49a-59b420c57335",
+        "file": "script-toc.json",
+        "forceEnabled": true,
+        "label": "Mục Lục Hiệp & Giai Đoạn Chiến Đấu v1.6.9 (VI)"
+      },
+      {
+        "id": "5529cfb8-3f42-483e-bf04-c9daeea68aa4",
+        "file": "script-selector.json",
+        "forceEnabled": true,
+        "label": "Bộ Chọn Hành Động Chiến Đấu v1.6.9 (VI)"
+      }
+    ]
+  }
+}

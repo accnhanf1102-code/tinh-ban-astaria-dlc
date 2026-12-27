@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "mo-rong-thoi-tiet-thien-tuong",
+  "name": "Mở Rộng Thời Tiết Và Thiên Tượng",
+  "version": "2.2.4",
+  "description": "Astaria · Thế Giới v2.2.4 (Việt hóa thuần MVU Zod 1.2.5 — loại bỏ toàn bộ fallback khóa CN & dấu câu toàn chiều rộng, tương thích Thiên Chương Định Mệnh V4.3.4, tự host nội bộ Server_Local :6630, tắt hoàn toàn CDN live): Worldbook tổng tập 11 mục (10 bật mặc định, uid=38 tắt sẵn, uid=218/219 bộ điều phối tai ách EJS/JS thuần EN key; chứa 104 Thiên Tượng, 80 Hiện Tượng, 77 Sinh Vật, 56 Thực Vật, 42 Vật Liệu, 30 Sách) và Thin Loader UUID a7c3f8d2-9e14-4b65-a821-7f4e90c3b210 nạp runtime/astaria-world.js.",
+  "changelog": "v2.2.4: Thuần MVU Zod 1.2.5 — xóa bỏ toàn bộ token CJK (\\uXXXX & raw), khóa stat_data CN cũ và dấu câu toàn chiều rộng trên runtime, lorebook và thin loader; Việt hóa 3 nhãn impactBridge registerTarget (Sinh vật / Thực vật / Vật liệu); giữ nguyên đầy đủ font Google Be Vietnam Pro + Noto Serif, sửa SVG radar 15.8 & neo nhãn ngoài, text-orientation: mixed, Bể ngẫu nhiên, Tổng quản và tương thích round-trip 6 miền Studio.",
+  "compatNotes": [
+    "BẮT BUỘC giữ nguyên khi cập nhật từ Raw: tuyệt đối KHÔNG đặt managedNamePrefix = \"[DLC]\" (sẽ làm CTM Manager xóa nhầm 100 mục [DLC] của Card gốc và 13 DLC khác) và KHÔNG đổi tên 11 mục trong lorebook.json (runtime/astaria-world.js phân tích trực tiếp các tiền tố [DLC][Tổng Tập]/[Thời Tiết]/[Huyền Bí Học]/[Tai Ách]). Luôn giữ managedNamePrefix: \"\" kèm mảng managedNamePrefixes đặc thù phủ đủ 100% entry của gói (xem 05_Cap_Nhat/DLC_VietHoa_Dot_28_Astaria223_QA317/COMPAT_NOTE.md)."
+  ],
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 11,
+    "expectedEnabledEntryCount": 10,
+    "managedNamePrefix": "",
+    "managedNamePrefixes": [
+      "[DLC][Tổng Tập]",
+      "[DLC][Huyền Bí Học][Tổng Tắc Thất Diệu Tinh Thần",
+      "[DLC][Thời Tiết][Tổng Quan Thiên Tượng Thế Giới]",
+      "[DLC][Tai Ách][Bộ Điều Phối Tai Ách Ngẫu Nhiên]",
+      "[DLC][Tai Ách] [mvu_update] Bộ Điều Phối Tai Ách Ngẫu Nhiên"
+    ],
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "a7c3f8d2-9e14-4b65-a821-7f4e90c3b210",
+        "file": "script-du-bao-thien-tuong-v2.2.4-vi.json",
+        "forceEnabled": true,
+        "label": "Astaria · Dự Báo Thiên Tượng Thế Giới v2.2.4"
+      }
+    ]
+  }
+}

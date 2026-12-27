@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "dolores-ca-co-thuan-bach",
+  "name": "Dolores — Ca Cơ Thuần Bạch",
+  "version": "1.0",
+  "category": "Nhân Vật",
+  "tab": "character",
+  "description": "Nhân vật đồng hành Dolores · Petra · Wilhelm (Ma Tộc, v1.0): 1 mục Lorebook (uid=985571 bật mặc định), tương thích MVU Zod 1.2.5 và CharInfo-Manager v2 với Đài từ xuất hiện.",
+  "managedNamePrefixes": [
+    "[DLC][Nhân Vật][Dolores]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[DLC][Nhân Vật][Dolores]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Chuẩn hóa MVU Zod 1.2.5: đọc/ghi an toàn trên stat_data.partners_list.",
+    "Chuẩn hóa CharInfo-Manager v2 với trường 'Đài từ xuất hiện'.",
+    "1 mục Lorebook uid=985571 kích hoạt bằng từ khóa Dolores, Danh Linh Thuần Bạch, Cerelia, Thương Lại Kịch Trường, Solentis, Vịnh Trân Châu.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

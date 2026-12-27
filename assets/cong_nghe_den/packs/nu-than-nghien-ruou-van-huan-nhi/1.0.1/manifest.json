@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "nu-than-nghien-ruou-van-huan-nhi",
+  "name": "Nữ Thần Nghiện Rượu Femme Soule & Vạn Ma Điện",
+  "version": "1.0.1",
+  "description": "Nhân vật Femme Soule (Nữ Thần Nghiện Rượu), sự kiện Dẫn Nhập & Vạn Ma Điện (dùng biến riêng stat_data.events.femme_soule_stage, stat_data.events.femme_soule_tricks) và Kho Vũ Khí Thất Tông Tội. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 7,
+    "expectedEnabledEntryCount": 7,
+    "managedNamePrefix": "[Femme Soule]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Bản địa hóa lại tên nhân vật theo chơi chữ tiếng Pháp: 梵·醺儿 -> Femme Soule (thay cho bản cũ Van Huân Nhi).",
+    "Sửa lỗi dịch nghĩa: 前置 -> Dẫn Nhập (không dùng Tiền Tố); 方圆5公里 -> bán kính 5 km.",
+    "Tương thích MVU Zod 1.2.5: dùng biến riêng events.femme_soule_stage, events.femme_soule_tricks, thẻ <femme_soule_char_info>, /partners_list/Femme Soule.",
+    "Gỡ 2 liên kết i.ibb.co đã chết 404 (mC0Kvt5t/IMG.jpg, 1GPmYD11/IMG2-png.png) khỏi uid=0; đặt avatarUrl: \"\", coverUrl: \"\", gallery: [].",
+    "Bổ sung ảnh bìa cục bộ covers/nu-than-nghien-ruou-van-huan-nhi.jpg (SHA-256 đã kiểm chứng) và loại bỏ toàn bộ dấu câu toàn chiều rộng CJK."
+  ]
+}

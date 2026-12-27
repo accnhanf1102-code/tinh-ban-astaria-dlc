@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "dac-phai-vien-zejian",
+  "name": "Đặc Phái Viên Zejian Sandriel",
+  "version": "0.3.0",
+  "description": "Đặc Phái Viên Đế Quốc Augustim — Zejian Sandriel tại Aethergard: 1 mục nhân vật bật mặc định + 1 mục kim chỉ nam triệu hồi tắt mặc định. Tương thích MVU Zod 1.2.5 và CharInfo-Manager VI.",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 2,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Zejian Sandriel]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "che-do-giai-cap-tang-bac",
+  "name": "Mở Rộng Chế Độ Giai Cấp Và Tương Tác Tầng Bậc",
+  "version": "1.0.1",
+  "category": "Mở rộng",
+  "tab": "extension",
+  "description": "Mở rộng Chế Độ Giai Cấp Và Tương Tác Tầng Bậc v1.0.1: 1 mục Lorebook thường trực bật mặc định bao phủ 10 thế lực lớn của Astaria.",
+  "managedNamePrefixes": [
+    "[Chế Độ Giai Cấp Astaria]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Chế Độ Giai Cấp Astaria]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 1 mục Worldbook thường trực (uid=752323, constant: true, order: 420), tiền tố quản lý [Chế Độ Giai Cấp Astaria].",
+    "Mục quyền sơ dạ của lãnh chúa thuộc Đế Quốc Augustim đã được khôi phục giới hạn đối tượng chỉ áp dụng cho phụ nữ trưởng thành.",
+    "Toàn bộ địa danh chuẩn hóa theo Location_Name.json; không ghi trực tiếp biến stat_data.*."
+  ]
+}

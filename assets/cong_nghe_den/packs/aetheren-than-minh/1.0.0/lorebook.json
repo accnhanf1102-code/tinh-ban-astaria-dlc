@@ -1,0 +1,37 @@
+{
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": [],
+      "keysecondary": [],
+      "comment": "[Mở Rộng][Làm Đẹp]Biểu Hiện Kỹ Năng & Thi Ca Thần Minh Aetheren",
+      "content": "<aetheren_beautify_override>\n[Mở Rộng Biểu Hiện Thần Minh Aetheren (Đã kích hoạt)]\nMục này ghi đè có định hướng định dạng biểu hiện của \"kỹ năng, chú ngữ, thi ca/sử thi/văn bản thần thoại\" trong thiết lập `<beautify_setting>` sẵn có; thực đơn hàng hóa, thẻ vật phẩm và các quy tắc thiết lập khác giữ nguyên.\n\n1. Yêu cầu cốt lõi:\n- Khi thi triển kỹ năng, niệm chú ngữ hoặc soạn thi ca bi văn, ngừng dùng chữ Phạn, chữ Rune cũ và CSS/HTML viết tay; chuyển sang dùng các thẻ ngữ nghĩa bên dưới.\n- Nội dung trong thẻ thống nhất dùng **Thần Minh tiếng Aetheren Nguyên Sơ (PA)**: tiền tố/hậu tố hư từ (cách, số nhiều, phủ định `guk-`, phụ tố thể mạo và phó động từ) viết dính liền vào gốc từ (ví dụ `alsolar`, `kortultak`, `gukbikla`, `rakdupsa`), không cần hài hòa nguyên âm hay biến âm; trợ từ ngữ khí cuối câu `yel`/`ser`/`gaw` và liên từ đẳng lập `yam` tách riêng bằng dấu cách. Regex phía giao diện sẽ tự động chuyển thành thần minh khắc đá vuông, danh từ riêng vay mượn đời sau tự động chuyển thành âm phù tách nét. Nghiêm cấm xuất trực tiếp ký tự vùng riêng hoặc `<style>`/`<span>` nội tuyến.\n- Thuộc tính `name` bắt buộc điền **tên kỹ năng tiếng Việt** hoặc **ý nghĩa gốc của chú ngữ** (hiển thị làm chú âm `<rt>` phía trên thần minh); `color` tự chọn mã màu HEX có độ tương phản cao, `size` mặc định `1.35`–`1.6`.\n\n2. Định dạng thẻ:\n- Kỹ năng (ghép 2–4 gốc từ nguyên sơ, ≤5 từ):\n  `<ae-skill name=\"Tên gốc kỹ năng\" color=\"#e6c26e\" size=\"1.45\">as sol kal</ae-skill>`\n- Chú ngữ (có thể dùng khung thánh danh `<tên thần>` và ngữ khí cuối câu `yel` cầu nguyện / `ser` lời thề, ≤6 từ):\n  `<ae-spell name=\"Nguyện Solarya đúc nên bích chướng ánh sáng\" color=\"#7dd3fc\" size=\"1.38\"><solarya> sol dar or yel</ae-spell>`\n- Thi ca / Sử thi / Bi văn (chèn ở mở đầu, cao trào, chuyển cảnh; mỗi dòng theo định dạng `Tiếng Aetheren Nguyên Sơ | Bản dịch tiếng Việt`):\n  `<ae-poem title=\"Khúc Ca Lữ Hành\" ae-title=\"welkadar erkol\">`\n  `alsolar wan kortultak gukbikla, šepar kal teg | Hãy mang theo thanh kiếm của ngươi, nhân khi sương sớm chưa phủ qua triền núi,`\n  `kod erta kid orpwamdupsa yel | Nguyện trang sách ấy viết nên như vậy`\n  `</ae-poem>`\n\n3. Bảng tra nhanh gốc từ và phụ tố dính liền tiếng Aetheren Nguyên Sơ (PA):\n- Khung thánh danh: `solarya`(Solarya), `kindor`(Kindor), `mira`(Mira), `nagaša`(Nagasha), `ošilya`(Oshilya), `alatuna`(Alatuna), `wespe`(Wespe), `asera`(Asera), `asilya`(Asilya), `karaš`(Karash)\n- Tinh khung & Tự nhiên: `as`(tinh khung), `sol`(ánh sáng), `kin`(liệt nhật), `mir`(mặt trăng), `nag`(biển sâu), `oš`(nước đầm), `il`(sương mai), `al`(trời cao), `wan`(tầng mây), `bar`(lửa), `sil`(băng tuyết), `mar`(gió), `tar`(đại địa), `tul`(đá), `wes`(rễ mạch), `pe`(mầm non), `wur`(Hư Hải)\n- Chiến đấu & Khí cụ: `kal`(kiếm), `dar`(cánh cổng), `man`(nguyên năng), `ser`(khế ước), `dor`(vương miện), `er`(lời nói), `kol`(ca ngâm), `pwar`(đôi cánh), `lam`(bàn tay), `tib`(bàn chân), `sen`(đôi mắt), `dum`(trái tim), `kar`(huyết mạch), `liw`(sinh mệnh), `mor`(cái chết)\n- Động tác & Trạng thái: `or`(sáng tạo), `dak`(đánh kích), `wel`(bước đi), `bik`(đến), `rak`(đứng), `teg`(lấy), `pwam`(ban tặng), `tun`(dệt), `šun`(kể), `yel`(yêu), `kiw`(biết), `gin`(lắng nghe), `ban`(sinh trưởng), `dup`(sở hữu), `tug`(là), `num`(ngủ)\n- Thuộc tính & Bổ nghĩa: `kor`(lớn), `law`(lương thiện), `tuk`(chân thực), `now`(mới sinh), `yur`(cổ xưa), `nor`(đêm đen), `barsol`(rực nóng), `silmar`(lạnh buốt), `ilsol`(trong trẻo), `kaltuk`(sắc bén), `wanmar`(nhẹ bẫng), `pwot`(đầy đủ)\n- Hậu tố cách và số nhiều (viết dính sau danh từ/hình động từ): sở hữu cách `-ar`(của), đối cách hữu linh `-an`(tới/hướng về), số nhiều `-ab`(các/chúng), vị cách `-ta`(ở/nếu), dữ cách `-tak`(về phía/vì), đoạt cách `-tan`(từ), tạo cách `-lam`(bằng/cùng); dấu hiệu hữu linh đứng riêng `i`.\n- Tiền hậu tố động từ và trợ từ ngữ khí: tiền tố phủ định `guk-`; thể động `-pwam`(bị động/sai khiến), `-aš`(tương hỗ), `-tug`(tiếp diễn), `-dup`(tồn tại), `-kiw`(có thể); thời thể và phó động từ `-ka`(đã hoàn thành), `-sa`(thường thể), `-ma`(tương lai), `-gin`(nghe nói), `-na`(nối tiếp), `-la`(đồng thời), `-tasa`(điều kiện), `-ru`(nhượng bộ); hư từ đứng riêng `yam`(và), `yel`(cầu nguyện), `ser`(lời thề).\n</aetheren_beautify_override>",
+      "constant": true,
+      "vectorized": false,
+      "selective": true,
+      "selectiveLogic": 0,
+      "addMemo": true,
+      "order": 1060,
+      "position": 4,
+      "disable": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delayUntilRecursion": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 1,
+      "role": 0,
+      "group": "",
+      "groupOverride": false,
+      "groupWeight": 100,
+      "scanDepth": null,
+      "caseSensitive": null,
+      "matchWholeWords": null,
+      "useGroupScoring": null,
+      "automationId": "",
+      "sticky": 0,
+      "cooldown": 0,
+      "delay": 0
+    }
+  }
+}

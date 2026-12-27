@@ -1,0 +1,17 @@
+{
+  "id": "b519d856-aa20-40f2-9b41-9ca099d02c43",
+  "scriptName": "[Thấu Kính Tâm Thanh][Cắt Lịch Sử]Ẩn Tâm Thanh Cũ Khỏi AI 0.1.0",
+  "disabled": false,
+  "runOnEdit": true,
+  "findRegex": "/(?:^[ \\t]*(?:<mind_voice(?=[\\s>\\/]|$)(?:<details class=\"jy-reading-original\">\\s*<summary>Văn bản gốc<\\/summary>\\s*<div class=\"jy-reading-source\">(?:(?!(?:<mind_voice(?=[\\s>\\/]|$)|<\\/mind_voice[ \\t]*>|<\\/?(?:gametxt|recorder_\\w+|update(?:variable)?|actions?_(?:info|options)|details|summary|think(?:ing)?|analysis|StatusPlaceHolderImpl|bp|tp|pre|code)(?=[\\s>\\/]|$)))[\\s\\S])*?<\\/div>\\s*<\\/details>|(?!(?:<mind_voice(?=[\\s>\\/]|$)|<\\/mind_voice[ \\t]*>|<\\/?(?:gametxt|recorder_\\w+|update(?:variable)?|actions?_(?:info|options)|details|summary|think(?:ing)?|analysis|StatusPlaceHolderImpl|bp|tp|pre|code)(?=[\\s>\\/]|$)))[\\s\\S])*<\\/mind_voice[ \\t]*>|<mind_voice(?=[\\s>\\/]|$)(?:(?!(?:<mind_voice(?=[\\s>\\/]|$)|<\\/mind_voice[ \\t]*>|<\\/?(?:gametxt|recorder_\\w+|update(?:variable)?|actions?_(?:info|options)|details|summary|think(?:ing)?|analysis|StatusPlaceHolderImpl|bp|tp|pre|code)(?=[\\s>\\/]|$)))[^\\r\\n])*|<(?:m|mi|min|mind|mind_|mind_v|mind_vo|mind_voi|mind_voic)$|<\\/mind_voice[ \\t]*>)[ \\t]*(?:\\r?\\n|$)|(?:<mind_voice(?=[\\s>\\/]|$)(?:<details class=\"jy-reading-original\">\\s*<summary>Văn bản gốc<\\/summary>\\s*<div class=\"jy-reading-source\">(?:(?!(?:<mind_voice(?=[\\s>\\/]|$)|<\\/mind_voice[ \\t]*>|<\\/?(?:gametxt|recorder_\\w+|update(?:variable)?|actions?_(?:info|options)|details|summary|think(?:ing)?|analysis|StatusPlaceHolderImpl|bp|tp|pre|code)(?=[\\s>\\/]|$)))[\\s\\S])*?<\\/div>\\s*<\\/details>|(?!(?:<mind_voice(?=[\\s>\\/]|$)|<\\/mind_voice[ \\t]*>|<\\/?(?:gametxt|recorder_\\w+|update(?:variable)?|actions?_(?:info|options)|details|summary|think(?:ing)?|analysis|StatusPlaceHolderImpl|bp|tp|pre|code)(?=[\\s>\\/]|$)))[\\s\\S])*<\\/mind_voice[ \\t]*>|<mind_voice(?=[\\s>\\/]|$)(?:(?!(?:<mind_voice(?=[\\s>\\/]|$)|<\\/mind_voice[ \\t]*>|<\\/?(?:gametxt|recorder_\\w+|update(?:variable)?|actions?_(?:info|options)|details|summary|think(?:ing)?|analysis|StatusPlaceHolderImpl|bp|tp|pre|code)(?=[\\s>\\/]|$)))[^\\r\\n])*|<(?:m|mi|min|mind|mind_|mind_v|mind_vo|mind_voi|mind_voic)$|<\\/mind_voice[ \\t]*>))/gim",
+  "trimStrings": [],
+  "replaceString": "",
+  "placement": [
+    2
+  ],
+  "substituteRegex": 0,
+  "minDepth": 3,
+  "maxDepth": null,
+  "markdownOnly": false,
+  "promptOnly": true
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "xia-dao-su-tieu-ma-nu",
+  "name": "Xia — Đạo Sư Tiểu Ma Nữ",
+  "version": "1.6",
+  "category": "Nhân vật",
+  "tab": "character",
+  "description": "Nhân vật Xia · Albert · Oppenheimer v1.6: 1 mục Lorebook bật mặc định, dùng EJS động MVU Zod 1.2.5 (stat_data.partners_list) và CharInfo-Manager v2.",
+  "managedNamePrefixes": [
+    "[Xia] [DLC]"
+  ],
+  "mutuallyExclusiveWith": [],
+  "requires": [
+    "Thiên Chương Định Mệnh V4.3.4",
+    "Frontend 1.2.5 Local"
+  ],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 1,
+    "expectedEnabledEntryCount": 1,
+    "managedNamePrefix": "[Xia] [DLC]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": []
+  },
+  "compatNotes": [
+    "Gồm 1 mục Worldbook (uid=860386 bật mặc định), tiền tố quản lý [Xia] [DLC].",
+    "Đã chuẩn hóa đường dẫn MVU Zod 1.2.5 (stat_data.partners_list), giữ nguyên khối CharInfo-Manager v2 và toàn bộ URL ảnh gốc.",
+    "Không xung đột với bất kỳ Lõi Hệ Thống hay gói nhân vật nào khác."
+  ]
+}

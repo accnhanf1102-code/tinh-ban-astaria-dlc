@@ -1,0 +1,17 @@
+{
+  "id": "ab1882f9-0f20-48f0-a24f-462da0bd81d1",
+  "scriptName": "Lõi Chân Vương · Thẻ Động Vũ Trang Hư Không V2 (xuất trực tiếp chính văn 0 API phụ)",
+  "findRegex": "/<void_armament\\b(?:[^>]*\\bsource\\s*=\\s*[\"']([^\"']*)[\"'])?[^>]*>([\\s\\S]*?)<\\/void_armament\\s*>/gi",
+  "replaceString": "<div class=\"tk-void-v2-inline\" data-source=\"$1\"><pre class=\"tk-void-inline-payload\" style=\"display:none\">$2</pre><div class=\"tk-void-inline-fallback\" style=\"padding:10px 14px;border:1px solid rgba(212,175,55,0.5);border-radius:8px;background:rgba(8,16,34,0.92);color:#f0d284;font-family:'Noto Serif', 'Cormorant Garamond', 'Be Vietnam Pro', serif;\">✦ Vũ Trang Hư Không đã ngưng kết (đang mở thẻ động…)</div></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}
