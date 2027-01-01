@@ -1,4 +1,4 @@
-// Quan Ly Cong Nghe Phuc Tap - Bundled ESM v1.1.3
+// Quan Ly Cong Nghe Phuc Tap - Bundled ESM v1.1.4
 
 // --- constants.mjs ---
 /**
@@ -6,8 +6,8 @@
  * Tuyệt đối không chứa ký tự Hán tự/CJK trong tệp này.
  */
 
-const MANAGER_VERSION = '1.1.3';
-const MANAGER_BUILD_HASH = '286a967a4170';
+const MANAGER_VERSION = '1.1.4';
+const MANAGER_BUILD_HASH = '775c1ab2b000';
 const UNSAFE_MANAGED_PREFIXES = new Set([
   '[dlc]',
   '[bản gốc]',
@@ -36,6 +36,8 @@ const DEFAULT_ONLINE_ASSET_SITE_BASES = [
   'https://tinh-ban-astaria.pages.dev',
   'https://accnhanf1102-code.github.io/tinh-ban-astaria-dlc',
 ];
+const DEFAULT_PACK_ASSET_TIMEOUT_MS = 120000;
+const DEFAULT_MANIFEST_TIMEOUT_MS = 30000;
 const DEFAULT_SCRIPT_ID = 'c7a9d4e2-8f1b-4c6e-9a2d-5e3f1b8c9d0a';
 const BUTTON_NAME = 'Tinh Bàn Astaria';
 const LEDGER_STORAGE_PREFIX = 'ctm:state:v1:';
@@ -495,7 +497,10 @@ async function fetchJsonWithTimeout(url, options = {}) {
   }
 
   const performFetch = async () => {
-    const init = { cache: 'no-store' };
+    const init = {};
+    if (options.cacheBust === true || options.noStore === true) {
+      init.cache = 'no-store';
+    }
     if (controller) {
       init.signal = controller.signal;
     }
@@ -595,7 +600,73 @@ async function fetchCatalogGuides(activeRoot, options = {}) {
 }
 
 /**
- * Tải `manifest.json` của một gói DLC từ nguồn máy chủ đang hoạt động.
+ * Xây dựng danh sách nguồn máy chủ ứng viên theo thứ tự ưu tiên, chống trùng lặp.
+ * Chỉ tự mở rộng sang DEFAULT_ONLINE_ROOTS khi activeRoot thực sự là một nguồn trực tuyến (https://)
+ * để đảm bảo các bài kiểm thử dùng máy chủ mock cục bộ không bao giờ truy cập Internet.
+ */
+function buildCandidateRoots(activeRoot, fallbackRoots = []) {
+  const cleanActive = normalizeRoots(activeRoot)[0];
+  const explicitFallbacks = Array.isArray(fallbackRoots) ? fallbackRoots : [];
+  const list = [cleanActive, ...explicitFallbacks];
+  const isKnownOnlineRoot = DEFAULT_ONLINE_ROOTS.some(
+    (item) => item === cleanActive && /^https:\/\//i.test(item)
+  );
+  if (isKnownOnlineRoot) {
+    list.push(...DEFAULT_ONLINE_ROOTS);
+  }
+  return normalizeRoots(list);
+}
+
+/**
+ * Tải một tệp JSON thuộc gói DLC với cơ chế chuyển nguồn dự phòng (failover).
+ * Nếu chỉ có 1 nguồn duy nhất và lỗi không phải timeout, thử lại đúng 1 lần trước khi ném lỗi.
+ */
+async function fetchPackJsonWithFailover(candidateRoots, manifestPath, relFile, options = {}) {
+  const roots = normalizeRoots(candidateRoots);
+  const cacheBust = Boolean(options.cacheBust);
+  const onLog = typeof options.onLog === 'function' ? options.onLog : null;
+  const failures = [];
+
+  for (let i = 0; i < roots.length; i += 1) {
+    const root = roots[i];
+    const url = resolvePackAssetUrl(root, manifestPath, relFile);
+    const requestUrl = appendCacheBust(url, cacheBust);
+    try {
+      const data = await fetchJsonWithTimeout(requestUrl, options);
+      return { data, url, root };
+    } catch (err) {
+      const errMsg = err?.message || String(err);
+      const isTimeout = /Hết thời gian chờ|AbortError/i.test(errMsg) || err?.name === 'AbortError';
+
+      if (roots.length === 1 && !isTimeout) {
+        if (onLog) {
+          onLog(`Tải ${relFile} gặp lỗi (${errMsg}), đang thử lại...`, 'warn');
+        }
+        try {
+          const data = await fetchJsonWithTimeout(requestUrl, options);
+          return { data, url, root };
+        } catch (retryErr) {
+          const retryMsg = retryErr?.message || String(retryErr);
+          failures.push(`${url} (${retryMsg})`);
+          throw retryErr;
+        }
+      }
+
+      failures.push(`${url} (${errMsg})`);
+      if (i + 1 < roots.length && onLog) {
+        onLog(
+          `Không thể tải ${relFile} từ ${root} (${errMsg}). Đang chuyển sang nguồn dự phòng ${roots[i + 1]}...`,
+          'warn'
+        );
+      }
+    }
+  }
+
+  throw new Error(`Không thể tải tài nguyên ${relFile} từ các nguồn máy chủ. Chi tiết: ${failures.join(' | ')}`);
+}
+
+/**
+ * Tải `manifest.json` của một gói DLC từ nguồn máy chủ đang hoạt động (có chuyển nguồn dự phòng).
  */
 async function fetchPackManifest(activeRoot, packEntry, options = {}) {
   const manifestPath = String(packEntry?.manifestPath || '').trim();
@@ -604,14 +675,18 @@ async function fetchPackManifest(activeRoot, packEntry, options = {}) {
   }
 
   const cleanRoot = normalizeRoots(activeRoot)[0];
-  const manifestUrl = resolvePackAssetUrl(cleanRoot, '', manifestPath);
-  const lastSlash = manifestUrl.lastIndexOf('/');
-  const packBaseUrl = lastSlash >= 0 ? manifestUrl.slice(0, lastSlash) : cleanRoot;
+  const candidateRoots = buildCandidateRoots(cleanRoot, options.fallbackRoots);
+  const timeoutMs = options.timeoutMs ?? DEFAULT_MANIFEST_TIMEOUT_MS;
 
-  const manifest = await fetchJsonWithTimeout(
-    appendCacheBust(manifestUrl, Boolean(options.cacheBust)),
-    options
+  const { data: manifest, url: manifestUrl, root: resolvedRoot } = await fetchPackJsonWithFailover(
+    candidateRoots,
+    '',
+    manifestPath,
+    { ...options, timeoutMs }
   );
+  const lastSlash = manifestUrl.lastIndexOf('/');
+  const packBaseUrl = lastSlash >= 0 ? manifestUrl.slice(0, lastSlash) : resolvedRoot;
+
   const hasLorebookFile = Boolean(String(manifest?.lorebook?.file || '').trim());
   const regexCount = Array.isArray(manifest?.regex?.files) ? manifest.regex.files.length : 0;
   const scriptCount = Array.isArray(manifest?.scripts?.files) ? manifest.scripts.files.length : 0;
@@ -623,56 +698,84 @@ async function fetchPackManifest(activeRoot, packEntry, options = {}) {
     throw new Error(`${COPY_VI.errors.manifestInvalid} (${manifestUrl})`);
   }
 
-  return { manifest, manifestUrl, packBaseUrl };
+  return { manifest, manifestUrl, packBaseUrl, resolvedRoot };
 }
 
 /**
- * Tải đồng thời và xác thực toàn bộ tệp JSON của gói DLC trước khi chỉnh sửa dữ liệu người chơi.
+ * Tải tuần tự và xác thực toàn bộ tệp JSON của gói DLC trước khi chỉnh sửa dữ liệu người chơi.
  * Hỗ trợ cả gói chỉ có Script/Regex (không có Lorebook hoặc expectedEntryCount = 0).
  */
 async function fetchPackBundle(activeRoot, packEntry, options = {}) {
   const cleanRoot = normalizeRoots(activeRoot)[0];
   const manifestPath = String(packEntry?.manifestPath || '').trim();
-  const cacheBust = Boolean(options.cacheBust);
-  const { manifest, manifestUrl, packBaseUrl } = await fetchPackManifest(cleanRoot, packEntry, options);
+  const manifestTimeoutMs = options.manifestTimeoutMs ?? DEFAULT_MANIFEST_TIMEOUT_MS;
+  const assetTimeoutMs = options.assetTimeoutMs ?? (
+    typeof options.timeoutMs === 'number' && options.timeoutMs > 0
+      ? options.timeoutMs
+      : DEFAULT_PACK_ASSET_TIMEOUT_MS
+  );
+  const { manifest, manifestUrl, packBaseUrl, resolvedRoot } = await fetchPackManifest(
+    cleanRoot,
+    packEntry,
+    { ...options, timeoutMs: manifestTimeoutMs }
+  );
+
+  const initialCandidates = buildCandidateRoots(cleanRoot, options.fallbackRoots);
+  const payloadCandidates = normalizeRoots([
+    resolvedRoot,
+    ...initialCandidates.filter((root) => root !== resolvedRoot),
+  ]);
+  const payloadOptions = { ...options, timeoutMs: assetTimeoutMs };
 
   const lorebookFile = String(manifest.lorebook?.file || '').trim();
   const regexSpecs = Array.isArray(manifest.regex?.files) ? manifest.regex.files : [];
   const scriptSpecs = Array.isArray(manifest.scripts?.files) ? manifest.scripts.files : [];
 
-  const [lorebookJson, regexAssets, scriptAssets] = await Promise.all([
-    lorebookFile
-      ? fetchJsonWithTimeout(
-          appendCacheBust(resolvePackAssetUrl(cleanRoot, manifestPath, lorebookFile), cacheBust),
-          options
-        )
-      : Promise.resolve(null),
-    Promise.all(
-      regexSpecs.map(async spec => {
-        const assetUrl = resolvePackAssetUrl(cleanRoot, manifestPath, spec.file);
-        const raw = await fetchJsonWithTimeout(appendCacheBust(assetUrl, cacheBust), options);
-        return {
-          id: String(spec.id || raw?.id || ''),
-          label: String(spec.label || raw?.scriptName || spec.file || ''),
-          file: String(spec.file || ''),
-          raw,
-        };
-      })
-    ),
-    Promise.all(
-      scriptSpecs.map(async spec => {
-        const assetUrl = resolvePackAssetUrl(cleanRoot, manifestPath, spec.file);
-        const raw = await fetchJsonWithTimeout(appendCacheBust(assetUrl, cacheBust), options);
-        return {
-          id: String(spec.id || raw?.id || ''),
-          label: String(spec.label || raw?.name || spec.file || ''),
-          file: String(spec.file || ''),
-          forceEnabled: spec.forceEnabled !== false,
-          raw,
-        };
-      })
-    ),
-  ]);
+  let lorebookJson = null;
+  if (lorebookFile) {
+    const res = await fetchPackJsonWithFailover(
+      payloadCandidates,
+      manifestPath,
+      lorebookFile,
+      payloadOptions
+    );
+    lorebookJson = res.data;
+  }
+
+  const regexAssets = [];
+  for (const spec of regexSpecs) {
+    const res = await fetchPackJsonWithFailover(
+      payloadCandidates,
+      manifestPath,
+      spec.file,
+      payloadOptions
+    );
+    const raw = res.data;
+    regexAssets.push({
+      id: String(spec.id || raw?.id || ''),
+      label: String(spec.label || raw?.scriptName || spec.file || ''),
+      file: String(spec.file || ''),
+      raw,
+    });
+  }
+
+  const scriptAssets = [];
+  for (const spec of scriptSpecs) {
+    const res = await fetchPackJsonWithFailover(
+      payloadCandidates,
+      manifestPath,
+      spec.file,
+      payloadOptions
+    );
+    const raw = res.data;
+    scriptAssets.push({
+      id: String(spec.id || raw?.id || ''),
+      label: String(spec.label || raw?.name || spec.file || ''),
+      file: String(spec.file || ''),
+      forceEnabled: spec.forceEnabled !== false,
+      raw,
+    });
+  }
 
   if (lorebookFile) {
     const entryValues =
@@ -1829,6 +1932,7 @@ async function findActiveExclusiveConflicts({
   registry,
   manifests,
   env,
+  fallbackRoots = [],
 }) {
   const resolved = resolveEnv(env);
   const exclusiveIds = collectExclusivePackIds({ packEntry, manifest, registry });
@@ -1847,7 +1951,8 @@ async function findActiveExclusiveConflicts({
       try {
         const loaded = await fetchPackManifest(activeRoot, conflictPackEntry, {
           fetchImpl: resolved.fetch,
-          timeoutMs: 8000,
+          timeoutMs: DEFAULT_MANIFEST_TIMEOUT_MS,
+          fallbackRoots,
         });
         conflictManifest = loaded.manifest;
       } catch {
@@ -1889,6 +1994,7 @@ async function enablePack({
   registry = null,
   manifests = {},
   cacheBust = false,
+  fallbackRoots = [],
 }) {
   const resolved = resolveEnv(env);
   const log = (message, level = 'info') => {
@@ -1902,7 +2008,10 @@ async function enablePack({
   const bundle = await fetchPackBundle(activeRoot, packEntry, {
     cacheBust,
     fetchImpl: resolved.fetch,
-    timeoutMs: 8000,
+    timeoutMs: DEFAULT_PACK_ASSET_TIMEOUT_MS,
+    manifestTimeoutMs: DEFAULT_MANIFEST_TIMEOUT_MS,
+    fallbackRoots,
+    onLog: log,
   });
   const { manifest, lorebookJson, regexAssets, scriptAssets } = bundle;
   log(COPY_VI.logs.bundleVerified, 'info');
@@ -1926,6 +2035,7 @@ async function enablePack({
     registry,
     manifests,
     env: resolved,
+    fallbackRoots,
   });
   if (activeConflicts.length > 0) {
     if (!autoDisableConflicts) {
@@ -1943,6 +2053,7 @@ async function enablePack({
         worldbookName: targetWorldbook,
         onLog,
         env: resolved,
+        fallbackRoots,
       });
     }
   }
@@ -2321,6 +2432,7 @@ async function disablePack({
   worldbookName,
   onLog,
   env,
+  fallbackRoots = [],
 }) {
   const resolved = resolveEnv(env);
   const log = (message, level = 'info') => {
@@ -2355,7 +2467,8 @@ async function disablePack({
     try {
       const loaded = await fetchPackManifest(activeRoot, packEntry, {
         fetchImpl: resolved.fetch,
-        timeoutMs: 8000,
+        timeoutMs: DEFAULT_MANIFEST_TIMEOUT_MS,
+        fallbackRoots,
       });
       manifest = loaded.manifest;
     } catch {
@@ -11292,7 +11405,7 @@ function initManager(options = {}) {
         const packId = pack.id || pack.key;
         let manifest = null;
         try {
-          const res = await fetchPackManifest(activeRoot, pack);
+          const res = await fetchPackManifest(activeRoot, pack, { fallbackRoots: roots });
           manifest = res.manifest;
           manifests[packId] = manifest;
         } catch (err) {
@@ -11376,7 +11489,7 @@ function initManager(options = {}) {
     try {
       let manifest = manifests[packId] || null;
       if ((!manifest || cacheBust) && activeRoot) {
-        const res = await fetchPackManifest(activeRoot, packEntry, { cacheBust });
+        const res = await fetchPackManifest(activeRoot, packEntry, { cacheBust, fallbackRoots: roots });
         manifest = res.manifest;
         manifests[packId] = manifest;
       }
@@ -11390,6 +11503,7 @@ function initManager(options = {}) {
           worldbookName: selectedWorldbook,
           onLog,
           env,
+          fallbackRoots: roots,
         });
         ui.appendLog(`Đã tắt DLC "${packEntry.name || packId}".`, 'success');
       } else {
@@ -11417,6 +11531,7 @@ function initManager(options = {}) {
           registry,
           manifests,
           cacheBust,
+          fallbackRoots: roots,
         });
         ui.appendLog(`Hoàn tất ${actionLabel} DLC "${packEntry.name || packId}".`, 'success');
       }
@@ -11487,6 +11602,7 @@ function initManager(options = {}) {
             registry,
             manifests,
             cacheBust: true,
+            fallbackRoots: roots,
           });
           okCount += 1;
           ui.appendLog(`Đã cập nhật "${packEntry.name || packId}".`, 'success');
@@ -11633,6 +11749,8 @@ export {
   DEFAULT_ROOT,
   DEFAULT_ONLINE_ROOTS,
   DEFAULT_ONLINE_ASSET_SITE_BASES,
+  DEFAULT_PACK_ASSET_TIMEOUT_MS,
+  DEFAULT_MANIFEST_TIMEOUT_MS,
   DEFAULT_SCRIPT_ID,
   BUTTON_NAME,
   LEDGER_STORAGE_PREFIX,
@@ -11661,6 +11779,7 @@ export {
   fetchJsonWithTimeout,
   fetchRegistry,
   fetchCatalogGuides,
+  buildCandidateRoots,
   fetchPackManifest,
   fetchPackBundle,
   resolveEnv,

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "managerLatestVersion": "1.1.3",
-  "updatedAt": "2027-01-01T12:47:32.957Z",
+  "managerLatestVersion": "1.1.4",
+  "updatedAt": "2027-01-01T15:06:34.132Z",
   "tabs": [
     {
       "id": "system_core",
@@ -1222,7 +1222,7 @@
       "mutuallyExclusiveWith": [],
       "thumbnail": "covers/hu-hai-ky-nien-nghi.webp",
       "cover": "covers/hu-hai-ky-nien-nghi.webp",
-      "contentHash": "724a12dc6e15"
+      "contentHash": "5747f1630915"
     },
     {
       "id": "aozaki-touko-gia-lam-chi-duong",
@@ -1816,6 +1816,6 @@
       "contentHash": "4a6e9b1f3de2"
     }
   ],
-  "managerBuildHash": "286a967a4170",
+  "managerBuildHash": "775c1ab2b000",
   "managerReleaseNotes": "Hỗ trợ chạy trực tuyến đa nguồn (Cloudflare Pages / GitHub Pages / Cục bộ), tự chuyển gốc tài nguyên DLC, ảnh bìa WebP & 99 gói DLC"
 }

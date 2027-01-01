@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:54:31.197Z",
-  "version": "1.1.3",
+  "generatedAt": "2027-01-01T15:07:28.920Z",
+  "version": "1.1.4",
   "coreAssetVersions": [
     "1.2.2",
     "1.2.5",
@@ -13,7 +13,7 @@
   "coverCount": 40,
   "summary": {
     "fileCount": 516,
-    "totalBytes": 92210958,
+    "totalBytes": 92215053,
     "totalMB": 87.94,
     "maxFile": "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js",
     "maxBytes": 4712714
@@ -723,9 +723,9 @@
       "bytes": 114736,
       "sha256": "7b5d669a48ad845db164c26eb1024dce1b878c34dacd317292a488cafd07d3a0"
     },
-    "assets/cong_nghe_den/manager/1.1.3/index.js": {
-      "bytes": 362846,
-      "sha256": "81e65a2ae1d430e31598d3766c7323ee3f9cbf93b64cc25aa835850a0ea4b29f"
+    "assets/cong_nghe_den/manager/1.1.4/index.js": {
+      "bytes": 366941,
+      "sha256": "a6f2212c493c4fdd8f04cfb87ddbe73190b54f291dfd8d2f1d1e124d6b0404c0"
     },
     "assets/cong_nghe_den/packs/aetheren-than-minh/1.0.0/lorebook.json": {
       "bytes": 6026,
@@ -2073,15 +2073,15 @@
     },
     "assets/cong_nghe_den/registry.json": {
       "bytes": 92515,
-      "sha256": "91d5fda66915b4fadc236e977016e087696457bcf8bd31839659aeae9933f381"
+      "sha256": "f36d19272104374316be81fe8509c9f03b9ea942cd6b4847f3d9d3e303ea04a1"
     },
     "index.html": {
       "bytes": 6075,
-      "sha256": "d64e6a716141fda7ee2ca4cd4bd73350a068351c8a443823a606ef42cdc54614"
+      "sha256": "8ab4bd1f4d65adaabb4216ed852ffb49f93c1da7376ed5f35a8a56467047a44a"
     },
     "README.md": {
       "bytes": 1258,
-      "sha256": "34b3b0e8d236235ea94e4409873b8d69b5cb0f12fa11f788cda736bbe32926da"
+      "sha256": "ca11d6562b2e8ed3cc0fb9b1c503daf4d42cb5d7d18d892f2ebf065be515ebb1"
     }
   }
 }
