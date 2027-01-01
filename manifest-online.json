@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T15:41:17.014Z",
-  "version": "1.1.4",
+  "generatedAt": "2027-01-01T15:53:22.788Z",
+  "version": "1.1.5",
   "coreAssetVersions": [
     "1.2.2",
     "1.2.5",
@@ -13,7 +13,7 @@
   "coverCount": 40,
   "summary": {
     "fileCount": 516,
-    "totalBytes": 92217224,
+    "totalBytes": 92219293,
     "totalMB": 87.95,
     "maxFile": "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js",
     "maxBytes": 4712714
@@ -723,9 +723,9 @@
       "bytes": 114736,
       "sha256": "7b5d669a48ad845db164c26eb1024dce1b878c34dacd317292a488cafd07d3a0"
     },
-    "assets/cong_nghe_den/manager/1.1.4/index.js": {
-      "bytes": 366941,
-      "sha256": "a6f2212c493c4fdd8f04cfb87ddbe73190b54f291dfd8d2f1d1e124d6b0404c0"
+    "assets/cong_nghe_den/manager/1.1.5/index.js": {
+      "bytes": 367729,
+      "sha256": "15fd3f611fabd26b87df80a3dad7971321f804c91046e74c7f5e19798e823256"
     },
     "assets/cong_nghe_den/packs/aetheren-than-minh/1.0.0/lorebook.json": {
       "bytes": 6026,
@@ -1368,20 +1368,20 @@
       "sha256": "57dcfcad682d9fbb01dfeb22fa20b93cc2ea4bbccadeb55feddfed41931b74a8"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/lorebook.json": {
-      "bytes": 492749,
-      "sha256": "74221c1c1d305b559e53e1be4b59c2b6a612eae7e3ce5f4c11493570b43edda3"
+      "bytes": 493317,
+      "sha256": "55b1108dbbf296fc47b76525da0ff0d3e0dca1ec7bee9bd5f0ba76e75e7115bf"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/manifest.json": {
       "bytes": 2692,
       "sha256": "bb1038cac09477b9d5b74be604782cd1546bc9018f8113be88cbfb83202f38ff"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/regex-status.json": {
-      "bytes": 3549634,
-      "sha256": "5fce8e111ba8946f50c6a420423b401484c94e47f0793d695a8c314dd81b8127"
+      "bytes": 3550042,
+      "sha256": "20475bac08bbff8e25ee54b180ad859d9f10479ce141990006dabf0dba4af527"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/script.json": {
-      "bytes": 2498217,
-      "sha256": "9ea044826274f284a6908cf94d34c7e0ff0eb04072dc07dc43a31be2e56261d9"
+      "bytes": 2498522,
+      "sha256": "3b7b589e01c9eeb5a963133aba5f5d16b35f808fbc818d688439148ac5cb821a"
     },
     "assets/cong_nghe_den/packs/kieu-moc-tu-cau/1.0.0/lorebook.json": {
       "bytes": 16308,
@@ -2073,15 +2073,15 @@
     },
     "assets/cong_nghe_den/registry.json": {
       "bytes": 92515,
-      "sha256": "4912b3e3ee8215428358dd8f1055a495810bedbcae26c61369c53f347a2f04fe"
+      "sha256": "eb465f8002b78e0248810586cd7156b615c72578c6e8285579c7fbdd12f09b07"
     },
     "index.html": {
       "bytes": 6075,
-      "sha256": "8ab4bd1f4d65adaabb4216ed852ffb49f93c1da7376ed5f35a8a56467047a44a"
+      "sha256": "af10bd14de7caab14f216d761278bc1af90222f01532125479f03bd47cb8dcf5"
     },
     "README.md": {
       "bytes": 1258,
-      "sha256": "ca11d6562b2e8ed3cc0fb9b1c503daf4d42cb5d7d18d892f2ebf065be515ebb1"
+      "sha256": "ad027b2783231494958982eb32b733c763f85d967926101fdc845650606c9d77"
     }
   }
 }

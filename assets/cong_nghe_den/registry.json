@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "managerLatestVersion": "1.1.4",
-  "updatedAt": "2027-01-01T15:40:32.190Z",
+  "managerLatestVersion": "1.1.5",
+  "updatedAt": "2027-01-01T15:52:23.328Z",
   "tabs": [
     {
       "id": "system_core",
@@ -1060,7 +1060,7 @@
       "mutuallyExclusiveWith": [],
       "thumbnail": "covers/kho-chua-combatpro.webp",
       "cover": "covers/kho-chua-combatpro.webp",
-      "contentHash": "eb743e08fe0f"
+      "contentHash": "7df49af64bed"
     },
     {
       "id": "dai-luc-nam-thap-tu",
@@ -1816,6 +1816,6 @@
       "contentHash": "4a6e9b1f3de2"
     }
   ],
-  "managerBuildHash": "775c1ab2b000",
+  "managerBuildHash": "0195d8ee2225",
   "managerReleaseNotes": "Hỗ trợ chạy trực tuyến đa nguồn (Cloudflare Pages / GitHub Pages / Cục bộ), tự chuyển gốc tài nguyên DLC, ảnh bìa WebP & 99 gói DLC"
 }

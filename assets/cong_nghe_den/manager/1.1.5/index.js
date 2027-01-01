@@ -1,4 +1,4 @@
-// Quan Ly Cong Nghe Phuc Tap - Bundled ESM v1.1.4
+// Quan Ly Cong Nghe Phuc Tap - Bundled ESM v1.1.5
 
 // --- constants.mjs ---
 /**
@@ -6,8 +6,8 @@
  * Tuyệt đối không chứa ký tự Hán tự/CJK trong tệp này.
  */
 
-const MANAGER_VERSION = '1.1.4';
-const MANAGER_BUILD_HASH = '775c1ab2b000';
+const MANAGER_VERSION = '1.1.5';
+const MANAGER_BUILD_HASH = '0195d8ee2225';
 const UNSAFE_MANAGED_PREFIXES = new Set([
   '[dlc]',
   '[bản gốc]',
@@ -621,16 +621,33 @@ function buildCandidateRoots(activeRoot, fallbackRoots = []) {
  * Tải một tệp JSON thuộc gói DLC với cơ chế chuyển nguồn dự phòng (failover).
  * Nếu chỉ có 1 nguồn duy nhất và lỗi không phải timeout, thử lại đúng 1 lần trước khi ném lỗi.
  */
+function isOnlineRoot(root) {
+  const clean = normalizeRoots(root)[0];
+  return /^https?:\/\/(?:[^/]+\.)?(?:pages\.dev|github\.io)(?:\/|$)/i.test(clean);
+}
+
+function appendContentHash(url, contentHash) {
+  const hash = String(contentHash || '').trim();
+  if (!hash) {
+    return url;
+  }
+  const sep = String(url).includes('?') ? '&' : '?';
+  return `${url}${sep}v=${encodeURIComponent(hash)}`;
+}
+
 async function fetchPackJsonWithFailover(candidateRoots, manifestPath, relFile, options = {}) {
   const roots = normalizeRoots(candidateRoots);
   const cacheBust = Boolean(options.cacheBust);
+  const contentHash = String(options.contentHash || '').trim();
   const onLog = typeof options.onLog === 'function' ? options.onLog : null;
   const failures = [];
 
   for (let i = 0; i < roots.length; i += 1) {
     const root = roots[i];
     const url = resolvePackAssetUrl(root, manifestPath, relFile);
-    const requestUrl = appendCacheBust(url, cacheBust);
+    const requestUrl = cacheBust
+      ? appendCacheBust(url, true)
+      : (contentHash && isOnlineRoot(root) ? appendContentHash(url, contentHash) : url);
     try {
       const data = await fetchJsonWithTimeout(requestUrl, options);
       return { data, url, root };
@@ -677,12 +694,13 @@ async function fetchPackManifest(activeRoot, packEntry, options = {}) {
   const cleanRoot = normalizeRoots(activeRoot)[0];
   const candidateRoots = buildCandidateRoots(cleanRoot, options.fallbackRoots);
   const timeoutMs = options.timeoutMs ?? DEFAULT_MANIFEST_TIMEOUT_MS;
+  const contentHash = String(options.contentHash ?? packEntry?.contentHash ?? '').trim();
 
   const { data: manifest, url: manifestUrl, root: resolvedRoot } = await fetchPackJsonWithFailover(
     candidateRoots,
     '',
     manifestPath,
-    { ...options, timeoutMs }
+    { ...options, timeoutMs, contentHash }
   );
   const lastSlash = manifestUrl.lastIndexOf('/');
   const packBaseUrl = lastSlash >= 0 ? manifestUrl.slice(0, lastSlash) : resolvedRoot;
@@ -725,7 +743,8 @@ async function fetchPackBundle(activeRoot, packEntry, options = {}) {
     resolvedRoot,
     ...initialCandidates.filter((root) => root !== resolvedRoot),
   ]);
-  const payloadOptions = { ...options, timeoutMs: assetTimeoutMs };
+  const contentHash = String(options.contentHash ?? packEntry?.contentHash ?? '').trim();
+  const payloadOptions = { ...options, timeoutMs: assetTimeoutMs, contentHash };
 
   const lorebookFile = String(manifest.lorebook?.file || '').trim();
   const regexSpecs = Array.isArray(manifest.regex?.files) ? manifest.regex.files : [];
@@ -11484,7 +11503,7 @@ function initManager(options = {}) {
 
     const env = buildEnv();
     const onLog = (msg, level = 'info') => ui.appendLog(msg, level);
-    const cacheBust = mode === 'update';
+    const cacheBust = mode === 'update' || mode === 'sync';
 
     try {
       let manifest = manifests[packId] || null;
