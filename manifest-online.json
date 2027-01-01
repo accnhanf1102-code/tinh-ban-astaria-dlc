@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T15:07:28.920Z",
+  "generatedAt": "2027-01-01T15:41:17.014Z",
   "version": "1.1.4",
   "coreAssetVersions": [
     "1.2.2",
@@ -13,8 +13,8 @@
   "coverCount": 40,
   "summary": {
     "fileCount": 516,
-    "totalBytes": 92215053,
-    "totalMB": 87.94,
+    "totalBytes": 92217224,
+    "totalMB": 87.95,
     "maxFile": "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js",
     "maxBytes": 4712714
   },
@@ -1368,20 +1368,20 @@
       "sha256": "57dcfcad682d9fbb01dfeb22fa20b93cc2ea4bbccadeb55feddfed41931b74a8"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/lorebook.json": {
-      "bytes": 490823,
-      "sha256": "2caa045b42673d49d6c427233a73c2385406d9be9e07a82c7fd870203eff6b9f"
+      "bytes": 492749,
+      "sha256": "74221c1c1d305b559e53e1be4b59c2b6a612eae7e3ce5f4c11493570b43edda3"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/manifest.json": {
       "bytes": 2692,
       "sha256": "bb1038cac09477b9d5b74be604782cd1546bc9018f8113be88cbfb83202f38ff"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/regex-status.json": {
-      "bytes": 3549494,
-      "sha256": "ea13a0bd3f0c1376b9a810b6733f5523bd6a59343fd51b2991deb4b70f1a5319"
+      "bytes": 3549634,
+      "sha256": "5fce8e111ba8946f50c6a420423b401484c94e47f0793d695a8c314dd81b8127"
     },
     "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/script.json": {
-      "bytes": 2498112,
-      "sha256": "11badacec51a748a524279da72734f4d71d9a611fb640d678be838f85b4bcbc4"
+      "bytes": 2498217,
+      "sha256": "9ea044826274f284a6908cf94d34c7e0ff0eb04072dc07dc43a31be2e56261d9"
     },
     "assets/cong_nghe_den/packs/kieu-moc-tu-cau/1.0.0/lorebook.json": {
       "bytes": 16308,
@@ -2073,7 +2073,7 @@
     },
     "assets/cong_nghe_den/registry.json": {
       "bytes": 92515,
-      "sha256": "f36d19272104374316be81fe8509c9f03b9ea942cd6b4847f3d9d3e303ea04a1"
+      "sha256": "4912b3e3ee8215428358dd8f1055a495810bedbcae26c61369c53f347a2f04fe"
     },
     "index.html": {
       "bytes": 6075,

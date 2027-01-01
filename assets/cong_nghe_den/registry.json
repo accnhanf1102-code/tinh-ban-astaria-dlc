@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "managerLatestVersion": "1.1.4",
-  "updatedAt": "2027-01-01T15:06:34.132Z",
+  "updatedAt": "2027-01-01T15:40:32.190Z",
   "tabs": [
     {
       "id": "system_core",
@@ -1060,7 +1060,7 @@
       "mutuallyExclusiveWith": [],
       "thumbnail": "covers/kho-chua-combatpro.webp",
       "cover": "covers/kho-chua-combatpro.webp",
-      "contentHash": "c33828f50b84"
+      "contentHash": "eb743e08fe0f"
     },
     {
       "id": "dai-luc-nam-thap-tu",
