@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "managerLatestVersion": "1.1.3",
-  "updatedAt": "2026-12-27T06:06:23.493Z",
+  "updatedAt": "2027-01-01T12:47:32.957Z",
   "tabs": [
     {
       "id": "system_core",
@@ -1046,21 +1046,21 @@
     },
     {
       "id": "kho-chua-combatpro",
-      "name": "Kho Chứa COMBATPRO v2.1.0.5",
-      "version": "2.1.0.5",
+      "name": "Kho Chứa COMBATPRO v3.8.0",
+      "version": "3.8.0",
       "category": "Công Nghệ Đen",
       "tab": "dark_tech",
       "sortOrder": 80,
-      "summary": "Hệ thống Kho Chứa, Tài Sản & Ví Nhân Vật COMBATPRO v2.1.0.5 (thuần MVU Zod 1.2.5, 0 CJK, 0 CN fallback, không khóa độc quyền với Fiona): 2 mục Lorebook [mvu_update] (bật mặc định), 1 Regex Thanh Trạng Thái (tự tắt cả 3 regex Thanh Trạng Thái khác: Base, Fiona v1.6.1, Fiona v1.5 cũ), 1 Script Quản Lý Kho Chứa v2.1.0.5.",
-      "manifestPath": "packs/kho-chua-combatpro/2.1.0.5/manifest.json",
+      "summary": "Hệ thống Kho Chứa, Tài Sản, Không Gian 2.5D & Ví Nhân Vật COMBATPRO v3.8.0 (thuần MVU Zod 1.2.5, 0 CJK, không khóa độc quyền với Fiona): hỗ trợ xoay ngang mềm 90° trên thiết bị di động, nhấn giữ 420ms, kết xuất 2.5D Y-Sort với kết cấu 4 hướng (Bắc/Đông/Nam/Tây), 22 hành động nội thất & mẫu không gian, Tinh Quỹ v1.12.0, Regex thanh trạng thái CPW-STATUS Base64 Online 3 nguồn 1.2.5 (Cloudflare → GitHub Pages → Local), phông chữ Be Vietnam Pro và nút nổi/dưới cùng kéo thả co giãn 8 hướng.",
+      "manifestPath": "packs/kho-chua-combatpro/3.8.0/manifest.json",
       "requires": [
         "Thiên Chương Định Mệnh V4.3.4",
-        "Frontend 1.2.5 Local"
+        "Frontend 1.2.5"
       ],
       "mutuallyExclusiveWith": [],
       "thumbnail": "covers/kho-chua-combatpro.webp",
       "cover": "covers/kho-chua-combatpro.webp",
-      "contentHash": "b24d425880dd"
+      "contentHash": "c33828f50b84"
     },
     {
       "id": "dai-luc-nam-thap-tu",
@@ -1083,12 +1083,12 @@
     {
       "id": "thiet-bi-dau-cuoi-astaria",
       "name": "Thiết Bị Đầu Cuối Astaria",
-      "version": "1.4.6",
+      "version": "1.6.12",
       "category": "Công Nghệ Đen",
       "tab": "dark_tech",
       "sortOrder": 90,
-      "summary": "Thiết Bị Đầu Cuối Astaria v1.4.6 (thuần MVU Zod 1.2.5, 0 CJK, 0 CN fallback, tách biệt hoàn toàn với Đại Lục Nam Thập Tự & tự host nội bộ Server_Local :6630): 6 mục Lorebook [WS][Thiết Bị Đầu Cuối Astaria] (6/6 bật mặc định), Thin Loader UUID d61df657-83f3-47cd-93db-860c2a398a22 nạp runtime/astaria-terminal.js (~3.13 MB, kèm 2 ảnh bản đồ webp và 255 ảnh i.ibb.co).",
-      "manifestPath": "packs/thiet-bi-dau-cuoi-astaria/1.4.6/manifest.json",
+      "summary": "Thiết Bị Đầu Cuối Astaria v1.6.12 (bản mở rộng tương thích, thuần MVU Zod 1.2.5, hỗ trợ Astaria + Nam Thập Tự + Viêm Châu): 14 mục Lorebook [WS][Thiết Bị Đầu Cuối Astaria] (gồm uid=68209 thay thế Giá Cả Kinh Tế gốc uid=55, uid=68210 MVU niêm yết, IPO/niêm yết, hợp đồng tương lai, tín dụng, bảo hiểm, ngoại hối), Thin Loader 3 nguồn (Online Cloudflare Pages / Mirror GitHub Pages / Local :6630) UUID d61df657-83f3-47cd-93db-860c2a398a22 nạp runtime/astaria-terminal.js (5 ảnh WebP base64 + 257 URL ngoài).",
+      "manifestPath": "packs/thiet-bi-dau-cuoi-astaria/1.6.12/manifest.json",
       "requires": [
         "Thiên Chương Định Mệnh V4.3.4",
         "Frontend 1.2.5 Local"
@@ -1096,17 +1096,17 @@
       "mutuallyExclusiveWith": [],
       "thumbnail": "covers/thiet-bi-dau-cuoi-astaria.webp",
       "cover": "covers/thiet-bi-dau-cuoi-astaria.webp",
-      "contentHash": "231c64bd7fcc"
+      "contentHash": "f31d73020187"
     },
     {
       "id": "tam-trieu-pho",
-      "name": "Tâm Triều Phổ v2.28.1",
-      "version": "2.28.1",
+      "name": "Tâm Triều Phổ v2.34.7",
+      "version": "2.34.7",
       "category": "Công Nghệ Đen",
       "tab": "dark_tech",
       "sortOrder": 220,
-      "summary": "Tâm Triều Phổ v2.28.1 (thuần MVU Zod 1.2.5): hệ thống mô phỏng nhận thức, cảm giác, cảm xúc và hành vi nhân vật cho Thiên Chương Định Mệnh v4.3. Gồm 72 mục Lorebook (3 Preprocessing + 69 đồ giám chất truyền tin), 2 Regex ẩn khối <MindPulse> (hiển thị & lịch sử) và 1 Script TavernHelper (nút nổi, bảng phân tích đồ thị, diễn tập đa nhân vật, thí nghiệm biến kiểm soát, đồ giám 11 chương).",
-      "manifestPath": "packs/tam-trieu-pho/2.28.1/manifest.json",
+      "summary": "Tâm Triều Phổ v2.34.7 (thuần MVU Zod 1.2.5): hệ thống mô phỏng nhận thức, cảm giác, cảm xúc và hành vi nhân vật cho Thiên Chương Định Mệnh v4.3. Gồm 73 mục Lorebook (3 Preprocessing + 1 mục Tương Thích Lịch Pháp Thẻ Gốc uid=87 + 69 đồ giám chất truyền tin), 2 Regex ẩn khối <MindPulse> (hiển thị & lịch sử) và 1 Script TavernHelper v2.34.7 bổ sung đồng bộ lịch pháp theo Sách thế giới, hồi tra trích dẫn/kết toán, nút nổi, bảng phân tích đồ thị, diễn tập đa nhân vật, thí nghiệm biến kiểm soát và đồ giám 11 chương.",
+      "manifestPath": "packs/tam-trieu-pho/2.34.7/manifest.json",
       "requires": [
         "Thiên Chương Định Mệnh V4.3.4",
         "Frontend 1.2.5 Local"
@@ -1114,7 +1114,7 @@
       "mutuallyExclusiveWith": [],
       "thumbnail": "covers/tam-trieu-pho.webp",
       "cover": "covers/tam-trieu-pho.webp",
-      "contentHash": "01fe7122266d"
+      "contentHash": "a88e39854bcc"
     },
     {
       "id": "kirino-bang-ma-phap-thieu-nu",
@@ -1205,6 +1205,24 @@
       "thumbnail": "covers/ho-so-quoc-sach.webp",
       "cover": "covers/ho-so-quoc-sach.webp",
       "contentHash": "7b03e6c42b3d"
+    },
+    {
+      "id": "hu-hai-ky-nien-nghi",
+      "name": "Hư Hải Kỷ Niên Nghi v4.0.0",
+      "version": "4.0.0",
+      "category": "Công Nghệ Đen",
+      "tab": "dark_tech",
+      "sortOrder": 240,
+      "summary": "Biên niên sử tương tác thuần Script (0 Lorebook, 0 Regex): 5 phân khu (Tổng quan & Tuyến chính, Chư quốc & Gia quốc 10 quốc gia / 42 thành bang, Nhân vật & Dòng ngầm, Song song IF, Biên niên tự động), Cây Nhân Quả 18 nhánh, Thin Loader 3 nguồn kèm bộ nhớ đệm ngoại tuyến localStorage.",
+      "manifestPath": "packs/hu-hai-ky-nien-nghi/4.0.0/manifest.json",
+      "requires": [
+        "Thiên Chương Định Mệnh V4.3.4",
+        "Frontend 1.2.5 Local"
+      ],
+      "mutuallyExclusiveWith": [],
+      "thumbnail": "covers/hu-hai-ky-nien-nghi.webp",
+      "cover": "covers/hu-hai-ky-nien-nghi.webp",
+      "contentHash": "724a12dc6e15"
     },
     {
       "id": "aozaki-touko-gia-lam-chi-duong",

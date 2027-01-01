@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "thiet-bi-dau-cuoi-astaria",
+  "name": "Thiết Bị Đầu Cuối Astaria",
+  "version": "1.6.12",
+  "description": "Thiết Bị Đầu Cuối Astaria v1.6.12 (bản mở rộng tương thích, thuần MVU Zod 1.2.5, 0 CJK/uXXXX-CJK, Việt hóa 100%, tương thích Thiên Chương Định Mệnh V4.3.4): 14 mục Lorebook [WS][Thiết Bị Đầu Cuối Astaria] (14/14 bật mặc định), tự động tắt mục gốc uid=55 khi bật qua conflictRules, Thin Loader 3 nguồn (Cloudflare Pages, GitHub Pages, Server_Local :6630) UUID d61df657-83f3-47cd-93db-860c2a398a22 nạp runtime/astaria-terminal.js (5 ảnh WebP base64 + 257 URL ngoài nguyên vẹn).",
+  "changelog": "Nâng cấp từ v1.4.6 lên v1.6.12 (bản mở rộng tương thích): mở rộng từ 6 lên 14 mục Lorebook (thêm quy tắc đăng ký niêm yết uid=68210, niêm yết doanh nghiệp uid=68211, thu mua số lượng lớn & hợp đồng tương lai uid=68212, tín dụng/bảo hiểm/ngoại hối uid=68213, hành động thương mại uid=68207, thay thế bản gốc uid=68209), thêm conflictRules tự tắt uid=55 ([Bản Gốc][Thiết Lập Bổ Sung]Hướng Dẫn Giá Cả Kinh Tế) và khôi phục khi tắt DLC, khôi phục đủ 5 ảnh WebP base64, đồng bộ hoàn toàn MVU Zod 1.2.5.",
+  "compatNotes": [
+    "Dùng bản gốc mở rộng tương thích (Extension Adapter) v1.6.12; không dùng bản cũ 1.4.6 song song.",
+    "conflictRules tự động tắt mục Lorebook gốc uid=55 ([Bản Gốc][Thiết Lập Bổ Sung]Hướng Dẫn Giá Cả Kinh Tế) khi bật DLC và tự động khôi phục khi tắt DLC.",
+    "Đồng bộ hoàn toàn MVU Zod 1.2.5 cho uid=68210 (/events/asset_listings, /events/listed_companies) và uid=68202 (faction_reputation, astaria_rep_scale = 10000, thang -5000..10000); 0 khóa CN fallback.",
+    "Thin Loader 3 nguồn theo thứ tự: tinh-ban-astaria.pages.dev -> accnhanf1102-code.github.io/tinh-ban-astaria-dlc -> 127.0.0.1:6630."
+  ],
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 14,
+    "expectedEnabledEntryCount": 14,
+    "managedNamePrefix": "[WS][Thiết Bị Đầu Cuối Astaria]",
+    "conflictRules": [
+      {
+        "key": "base-economic-price-guide",
+        "expectedBaseUid": 55,
+        "namePatterns": [
+          "[bản gốc][thiết lập bổ sung]hướng dẫn giá cả kinh tế",
+          "hướng dẫn giá cả kinh tế"
+        ]
+      }
+    ]
+  },
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "d61df657-83f3-47cd-93db-860c2a398a22",
+        "file": "script-thiet-bi-dau-cuoi-astaria-v1.6.12-vi.json",
+        "forceEnabled": true,
+        "label": "[Thiên Chương Định Mệnh] Thiết Bị Đầu Cuối Astaria v1.6.12 (VI)"
+      }
+    ]
+  }
+}

@@ -1,13 +1,13 @@
 # Thiên Chương Định Mệnh V4.3.4 & Tinh Bàn Astaria v1.1.3
 
-Kho phân phối trực tuyến hợp nhất cho **Lõi Việt hóa Card V4.3.4** và **99 gói DLC Tinh Bàn Astaria**.
+Kho phân phối trực tuyến hợp nhất cho **Lõi Việt hóa Card V4.3.4** và **100 gói DLC Tinh Bàn Astaria**.
 
 ## Nội dung xuất bản
 
 - **Lõi Việt hóa Card V4.3.4** (133 tệp, không kèm `*.js.map`): `assets/1.2.2/`, `assets/1.2.5/`, `assets/0.3.7/`, `assets/2.3.1/`
 - Trình quản lý **Tinh Bàn Astaria v1.1.3** (`assets/cong_nghe_den/manager/1.1.3/index.js`)
-- **99 gói DLC** phiên bản đang hoạt động (`assets/cong_nghe_den/packs/`)
-- **39 ảnh bìa WebP** tối ưu hóa dung lượng (`assets/cong_nghe_den/covers/`)
+- **100 gói DLC** phiên bản đang hoạt động (`assets/cong_nghe_den/packs/`)
+- **40 ảnh bìa WebP** tối ưu hóa dung lượng (`assets/cong_nghe_den/covers/`)
 - Danh mục và hướng dẫn cài đặt (`registry.json`, `catalog-guides.json`)
 - Bảng kiểm toàn vẹn SHA-256 (`manifest-online.json`)
 

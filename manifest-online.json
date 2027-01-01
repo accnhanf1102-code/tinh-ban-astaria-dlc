@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T06:08:42.711Z",
+  "generatedAt": "2027-01-01T12:54:31.197Z",
   "version": "1.1.3",
   "coreAssetVersions": [
     "1.2.2",
@@ -9,12 +9,12 @@
     "2.3.1"
   ],
   "coreFileCount": 133,
-  "packCount": 99,
-  "coverCount": 39,
+  "packCount": 100,
+  "coverCount": 40,
   "summary": {
-    "fileCount": 512,
-    "totalBytes": 86573512,
-    "totalMB": 82.56,
+    "fileCount": 516,
+    "totalBytes": 92210958,
+    "totalMB": 87.94,
     "maxFile": "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js",
     "maxBytes": 4712714
   },
@@ -560,8 +560,8 @@
       "sha256": "a59b91c72236eb16820a395073874ec92656c6a6f2bedcd1b1aa22dc24896219"
     },
     "assets/cong_nghe_den/catalog-guides.json": {
-      "bytes": 255269,
-      "sha256": "4a74348c4edc11fddab7bde68e66ebd6a5ee9e96b814b84373af9f6507a817d0"
+      "bytes": 261426,
+      "sha256": "13ae72b2784da12263e238a3073760df3ed8701019031e7f1d76e148529e8a38"
     },
     "assets/cong_nghe_den/covers/akaris.webp": {
       "bytes": 160844,
@@ -622,6 +622,10 @@
     "assets/cong_nghe_den/covers/hoshino-hikari.webp": {
       "bytes": 118556,
       "sha256": "a41ae30bc0290c593984b408d9e8fdd5331c605e569429f1b2ecb8eb473a651d"
+    },
+    "assets/cong_nghe_den/covers/hu-hai-ky-nien-nghi.webp": {
+      "bytes": 101296,
+      "sha256": "eea89b793bbd426a3516d8e62ff636ac15dbab1eb8843d32c94c0f8e9e505258"
     },
     "assets/cong_nghe_den/covers/ignota-than-quyen-gia.webp": {
       "bytes": 60646,
@@ -1327,6 +1331,18 @@
       "bytes": 845,
       "sha256": "58126131cb9285f3f468173797d28650213630dc36ae4b76d2475fdcc7977af8"
     },
+    "assets/cong_nghe_den/packs/hu-hai-ky-nien-nghi/4.0.0/manifest.json": {
+      "bytes": 2070,
+      "sha256": "8ee87c3a2a761faeada64eadef1bea8d72948b3c4f1ef02722e5c6250da799aa"
+    },
+    "assets/cong_nghe_den/packs/hu-hai-ky-nien-nghi/4.0.0/runtime/aether-chronicle.js": {
+      "bytes": 926584,
+      "sha256": "2a353b614bb75aaaf562df358c9d171d14c43f918a513360900c64d907e7b870"
+    },
+    "assets/cong_nghe_den/packs/hu-hai-ky-nien-nghi/4.0.0/script-hu-hai-ky-nien-nghi-v4.0.0-vi.json": {
+      "bytes": 7562,
+      "sha256": "c583700a64378b94021d965dd18f6627df0bbfce1ad97504bf98698df27dc390"
+    },
     "assets/cong_nghe_den/packs/ignota-than-quyen-gia/1.2.1/lorebook.json": {
       "bytes": 30990,
       "sha256": "e7a85daf43e22697a3920cf24c69bc9d252c25b3bc1b9691d91822371139e25d"
@@ -1351,21 +1367,21 @@
       "bytes": 1666,
       "sha256": "57dcfcad682d9fbb01dfeb22fa20b93cc2ea4bbccadeb55feddfed41931b74a8"
     },
-    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/lorebook.json": {
-      "bytes": 206276,
-      "sha256": "850682cb9bd8eb8facb409ef7137d9f8cc3ac91f3671d1fe016df290ade9333e"
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/lorebook.json": {
+      "bytes": 490823,
+      "sha256": "2caa045b42673d49d6c427233a73c2385406d9be9e07a82c7fd870203eff6b9f"
     },
-    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/manifest.json": {
-      "bytes": 2146,
-      "sha256": "5a5ba4557f02618ff6be45f1db59b5835ebedb253334b5048e1c2a46a5fec95e"
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/manifest.json": {
+      "bytes": 2692,
+      "sha256": "bb1038cac09477b9d5b74be604782cd1546bc9018f8113be88cbfb83202f38ff"
     },
-    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/regex-status.json": {
-      "bytes": 1014139,
-      "sha256": "d35aa1a234cafe004957af59a8a5389814ec7da184b099fc4133a4b458cbe1ba"
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/regex-status.json": {
+      "bytes": 3549494,
+      "sha256": "ea13a0bd3f0c1376b9a810b6733f5523bd6a59343fd51b2991deb4b70f1a5319"
     },
-    "assets/cong_nghe_den/packs/kho-chua-combatpro/2.1.0.5/script.json": {
-      "bytes": 241213,
-      "sha256": "8e8bd8dcaff96f7edecb9402ce6191e0c88cf490b325eede2dbf4b25bf6771e5"
+    "assets/cong_nghe_den/packs/kho-chua-combatpro/3.8.0/script.json": {
+      "bytes": 2498112,
+      "sha256": "11badacec51a748a524279da72734f4d71d9a611fb640d678be838f85b4bcbc4"
     },
     "assets/cong_nghe_den/packs/kieu-moc-tu-cau/1.0.0/lorebook.json": {
       "bytes": 16308,
@@ -1835,25 +1851,25 @@
       "bytes": 990,
       "sha256": "73ceb846b36874baa2f980637c50b5b9284a65e7b8312d0a3e9687d0a483cfe9"
     },
-    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/lorebook.json": {
-      "bytes": 203834,
-      "sha256": "13a165fdf309bf675c859ad724ff6f259810db0467a196d0005ca1d0350b6885"
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.34.7/lorebook.json": {
+      "bytes": 211010,
+      "sha256": "d40d7b6fb8763f8421936309d19ca5a146e478bf8be0ca3ff505143335e925ba"
     },
-    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/manifest.json": {
-      "bytes": 2494,
-      "sha256": "1c81af8cc887cf7aafac802e7d306053a784482e6306dd810985ef1a07ee3a6e"
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.34.7/manifest.json": {
+      "bytes": 2756,
+      "sha256": "2f71c4c8a3f5d2c14f3a1e0c0ece20f050b706357fd15a01e1be2113b10b7d56"
     },
-    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/regex-hide.json": {
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.34.7/regex-hide.json": {
       "bytes": 775,
       "sha256": "a0a09c3d30316a770877a37b22d9bda36f7c1000c7ce55f2166da0ed8f24a11f"
     },
-    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/regex-nohist.json": {
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.34.7/regex-nohist.json": {
       "bytes": 788,
       "sha256": "b65bcd2188ec257a579c4285cf24cd3bc6e8d1b7fb03124c6fa1b22d3e4a0be3"
     },
-    "assets/cong_nghe_den/packs/tam-trieu-pho/2.28.1/script.json": {
-      "bytes": 2793987,
-      "sha256": "009cfc6592888f9ff1074ea28330ffd611c72956fecd3d09e5c758a42b05d010"
+    "assets/cong_nghe_den/packs/tam-trieu-pho/2.34.7/script.json": {
+      "bytes": 2968946,
+      "sha256": "66c1b7bf2053b0840562e911f8eacfa2ec911dbbc1824ee825244f38be48105e"
     },
     "assets/cong_nghe_den/packs/thanh-vu-si-freya-cornell/1.0.0/lorebook.json": {
       "bytes": 115716,
@@ -1899,21 +1915,21 @@
       "bytes": 72503,
       "sha256": "a7a0f5676ec773f101bd33e6190eba903fe3d869514f34cce965672f8c6e94df"
     },
-    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/lorebook.json": {
-      "bytes": 52490,
-      "sha256": "01ea767e5e2463e393f3a46b0000da1efd68efe7fe5e0f184802804a8a1f544c"
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.6.12/lorebook.json": {
+      "bytes": 92689,
+      "sha256": "9995e1f50a6fd1cc768414ee371d62b1ceb27081a67467604e263cff1dcb2da3"
     },
-    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/manifest.json": {
-      "bytes": 1317,
-      "sha256": "b176dfc010b4309d01f11fbe19bfe7de09bb97cb873cdbebcba3fb5cc6d059c2"
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.6.12/manifest.json": {
+      "bytes": 2974,
+      "sha256": "d23a75f2b7a73f690b5415649237c26aa0004459c2d560ffd393318f66920a10"
     },
-    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/runtime/astaria-terminal.js": {
-      "bytes": 3134672,
-      "sha256": "5e9ee0d00cfb12e719aa53bb2ec2263be1f9f717f76492837dcfd39b5e87f535"
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.6.12/runtime/astaria-terminal.js": {
+      "bytes": 2425366,
+      "sha256": "8c9bab7b54be6689236e0b7e66c3637245b6d25932dbc269917b211bb5606cd3"
     },
-    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.4.6/script-thiet-bi-dau-cuoi-astaria-v1.4.6-vi.json": {
-      "bytes": 6771,
-      "sha256": "aecc5cb0b1b9c326b66d3e5355954b496a13250ca405ecaca713fa304a36eb64"
+    "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.6.12/script-thiet-bi-dau-cuoi-astaria-v1.6.12-vi.json": {
+      "bytes": 6790,
+      "sha256": "9d2551a64304a2027d53233ee0c04d9eb4c6e42f15da455bcb19e0ea0ea4e4a5"
     },
     "assets/cong_nghe_den/packs/thoi-hi/1.0.2/lorebook.json": {
       "bytes": 40058,
@@ -2056,16 +2072,16 @@
       "sha256": "f617f2c1fe6cf0b40f6cb0d1a1702805b4b061c5676753c7247a634ee943bf79"
     },
     "assets/cong_nghe_den/registry.json": {
-      "bytes": 91055,
-      "sha256": "140d8ab7cf454deb3d1e7e0406c26a6376d0fd3405ab02c2345c4febd6517a70"
+      "bytes": 92515,
+      "sha256": "91d5fda66915b4fadc236e977016e087696457bcf8bd31839659aeae9933f381"
     },
     "index.html": {
-      "bytes": 6073,
-      "sha256": "697b1d9729e57b7109b1a10a9d8f05bcdc1d419c1cfe0f69121c1a67cf0d7294"
+      "bytes": 6075,
+      "sha256": "d64e6a716141fda7ee2ca4cd4bd73350a068351c8a443823a606ef42cdc54614"
     },
     "README.md": {
-      "bytes": 1256,
-      "sha256": "dd38fee87758074360d6362a2bdbf43817a63e7e19e8e7eecb60893d540e92c8"
+      "bytes": 1258,
+      "sha256": "34b3b0e8d236235ea94e4409873b8d69b5cb0f12fa11f788cda736bbe32926da"
     }
   }
 }

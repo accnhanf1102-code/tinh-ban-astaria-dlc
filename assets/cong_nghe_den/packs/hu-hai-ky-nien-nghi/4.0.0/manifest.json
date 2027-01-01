@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "hu-hai-ky-nien-nghi",
+  "name": "Hư Hải Kỷ Niên Nghi v4.0.0",
+  "version": "4.0.0",
+  "description": "Hư Hải Kỷ Nghi Nghi v4.0.0 (Aether Chronicle — gói thuần Script, 0 Lorebook, 0 Regex, 0 CJK/uXXXX-CJK, Việt hóa 100%, tương thích Thiên Chương Định Mệnh V4.3.4 & MVU Zod 1.2.5): biên niên sử tương tác 5 phân khu (Tổng quan & Tuyến chính, Chư quốc & Gia quốc 10 quốc gia / 42 thành bang, Nhân vật & Dòng ngầm, Song song IF, Biên niên tự động), Cây Nhân Quả 18 nhánh, Thin Loader 3 nguồn (Cloudflare Pages, GitHub Pages, Server_Local :6630) UUID f8c3a9d2-4e71-4b28-9c56-3a1e7d8b4341 kèm bộ nhớ đệm ngoại tuyến localStorage nạp runtime/aether-chronicle.js.",
+  "mutuallyExclusiveWith": [],
+  "regex": {
+    "scope": "character",
+    "files": [],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "f8c3a9d2-4e71-4b28-9c56-3a1e7d8b4341",
+        "file": "script-hu-hai-ky-nien-nghi-v4.0.0-vi.json",
+        "forceEnabled": true,
+        "label": "[Thiên Chương Định Mệnh] Hư Hải Kỷ Niên Nghi v4.0.0 (VI)"
+      }
+    ]
+  },
+  "compatNotes": [
+    "Gói thuần Script (không có Lorebook và không có Regex); Tinh Bàn Astaria 1.1.3 hỗ trợ đầy đủ việc nạp, kiểm định và gỡ gói khi bỏ qua trường lorebook.",
+    "Tương thích hoàn toàn MVU Zod 1.2.5 và địa danh chuẩn hóa Thiên Chương Định Mệnh V4.3.4.",
+    "Tích hợp phòng vệ chỉ-đọc với Trợ Lý Nhiệm Vụ qua khóa ac_wq_* (không ghi đè biến hoặc dữ liệu của gói khác).",
+    "Thin Loader 3 nguồn theo thứ tự: tinh-ban-astaria.pages.dev -> accnhanf1102-code.github.io/tinh-ban-astaria-dlc -> 127.0.0.1:6630, kèm bộ nhớ đệm ngoại tuyến localStorage chuyên biệt (aether_chronicle_vi_loader_cache).",
+    "Hỗ trợ nhập API bên ngoài trong phần cài đặt để tự động sinh Biên Niên Sử và Dòng Ngầm."
+  ]
+}

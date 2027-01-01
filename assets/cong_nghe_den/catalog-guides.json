@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T03:01:33.886Z",
+  "updatedAt": "2027-01-01T12:47:32.957Z",
   "guides": {
     "aetheren-than-minh": {
       "tier": "concise",
@@ -682,38 +682,39 @@
     },
     "kho-chua-combatpro": {
       "tier": "detailed",
-      "tagline": "Nâng cấp Thanh Trạng Thái thành hệ thống quản lý Kho Chứa, Tài Sản, Cơ Sở, Rương Đồ và Ví Nhân Vật chi tiết kèm hoàn tác thao tác.",
-      "overview": "Kho Chứa COMBATPRO giải quyết bài toán quản lý đồ đạc, bất động sản và tiền bạc khi hành trình của bạn ngày càng mở rộng. Thay vì dồn tất cả vào một danh sách ba lô dài dằng dặc, gói tách bạch rõ ràng giữa Tài sản mang theo, Rương đồ thường dùng, Kho chứa cố định, Cơ sở/bố trí không gian và Ví Nhân Vật kèm sổ cái thu chi. Mọi thao tác chuyển đồ vào hoặc ra kho, chỉnh số dư hay sắp xếp mặt bằng đều có kiểm tra chặt chẽ và nút hoàn tác tiện lợi. Đặc biệt, gói tích hợp thẳng vào Thanh Trạng Thái mới và chạy chung hoàn toàn an toàn với Giao Thức Chiến Đấu Fiona.",
+      "tagline": "Nâng cấp Thanh Trạng Thái thành hệ thống Kho Chứa, Tài Sản, Không Gian 2.5D (Tinh Nguyệt Thành Bảo), Tinh Quỹ v1.12.0 và Ví Nhân Vật COMBATPRO v3.8.0.",
+      "overview": "Kho Chứa COMBATPRO v3.8.0 mở rộng toàn diện cách quản lý tài sản, vật phẩm, bất động sản và tiền bạc trên nền MVU Zod 1.2.5. Phiên bản mới tách bạch rõ Tài sản mang theo, Rương đồ thường dùng, Kho chứa cố định, Cơ sở/không gian 2.5D Y-Sort đa hướng (Bắc/Đông/Nam/Tây) cùng Ví Nhân Vật có sổ cái thu chi. Trên thiết bị di động, giao diện hỗ trợ xoay ngang mềm 90° và thao tác nhấn giữ 420ms tiện lợi. Phông chữ Be Vietnam Pro hiển thị sắc nét, đồng thời Regex Thanh Trạng Thái sử dụng đóng gói Base64 CPW-STATUS với 3 nguồn tải trực tuyến/dự phòng 1.2.5 và chạy song song an toàn với Giao Thức Chiến Đấu Fiona v1.8.6.",
       "highlights": [
-        "Quản lý tách bạch Tài sản mang theo, Ba lô, Trang bị, Rương đồ thường dùng, Kho chứa cố định và Ví Nhân Vật có sổ cái.",
-        "Cho phép cất đồ vào kho, điều chuyển giữa nhiều kho khác nhau, niêm phong vật phẩm và tạm dừng quyết toán theo kỳ khi để trong kho.",
-        "Quản lý bố cục không gian cơ sở, lối đi và vùng chiếm dụng kèm nút định vị hoặc xem trên bản đồ.",
-        "Hỗ trợ Hoàn tác bước trước (Ctrl+Z) và Làm lại bước vừa hoàn tác (Ctrl+Y) khi sắp xếp đồ hoặc bố trí.",
-        "Tự động tiếp quản Thanh Trạng Thái một cách gọn gàng để không bị chồng hai thanh trạng thái lên nhau."
+        "Kết xuất không gian 2.5D Y-Sort kèm kết cấu 4 hướng (Bắc/Đông/Nam/Tây), 22 hành động tương tác nội thất và bộ mẫu cấu trúc/không gian sẵn có.",
+        "Tối ưu trải nghiệm di động với chế độ xoay ngang mềm 90° và thao tác nhấn giữ 420ms để xem nhanh hoặc thao tác trên vật phẩm/nội thất.",
+        "Tích hợp mô-đun Tinh Quỹ v1.12.0, nút nổi và thanh nút dưới cùng có thể kéo thả, co giãn 8 hướng linh hoạt.",
+        "Quản lý tách bạch Tài sản mang theo, Ba lô, Trang bị, Rương đồ thường dùng, Kho chứa cố định, Ví Nhân Vật có sổ cái, hỗ trợ Hoàn tác (Ctrl+Z) và Làm lại (Ctrl+Y).",
+        "Regex Thanh Trạng Thái mã hóa Base64 CPW-STATUS hỗ trợ 3 nguồn tài nguyên 1.2.5 và dùng phông chữ Be Vietnam Pro chuẩn tiếng Việt.",
+        "Tự động tiếp quản Thanh Trạng Thái gọn gàng để chạy song song hoàn toàn an toàn cùng Giao Thức Chiến Đấu Fiona v1.8.6."
       ],
       "howToUse": [
         {
-          "title": "Bật gói (có thể bật cùng Fiona)",
-          "body": "Vào thẻ Công Nghệ Đen trong Tinh Bàn Astaria và bật Kho Chứa COMBATPRO. Bạn có thể bật cùng lúc với Giao Thức Chiến Đấu Fiona mà không cần tắt gói kia."
+          "title": "Bật gói (có thể chạy song song với Fiona v1.8.6)",
+          "body": "Vào thẻ Công Nghệ Đen trong Tinh Bàn Astaria và bật Kho Chứa COMBATPRO v3.8.0. Bạn có thể bật cùng lúc với Giao Thức Chiến Đấu Fiona v1.8.6 mà không cần tắt gói kia."
         },
         {
-          "title": "Mở các mục quản lý từ Thanh Trạng Thái",
-          "body": "Trên Thanh Trạng Thái trong khung trò chuyện, dùng các nút mở nhanh như \"Quản lý Tài sản và Cơ sở\", \"Cất vào Kho chứa\", \"Ví cá nhân\", \"Sửa Số dư\" và \"Xem bố cục không gian\"."
+          "title": "Mở quản lý từ Thanh Trạng Thái hoặc nút nổi",
+          "body": "Dùng các nút mở nhanh trên Thanh Trạng Thái (Quản lý Tài sản và Cơ sở, Cất vào Kho chứa, Ví cá nhân, Sửa Số dư, Xem bố cục không gian) hoặc kéo thả nút nổi/thanh nút dưới cùng đến vị trí thuận tay."
         },
         {
-          "title": "Điều chuyển đồ và kiểm soát ví",
-          "body": "Chọn nhân vật hoặc kho đích để chuyển vật phẩm giữa ba lô và kho chứa, bật/tắt mục \"Hiển thị và đồng bộ AI\" theo nhu cầu và kiểm tra sổ cái ví cá nhân."
+          "title": "Sắp xếp không gian 2.5D & thao tác trên di động",
+          "body": "Xoay nội thất theo 4 hướng Bắc/Đông/Nam/Tây, chọn từ 22 hành động nội thất hoặc nạp mẫu không gian có sẵn. Trên màn hình nhỏ, bật chế độ xoay ngang mềm 90° và nhấn giữ 420ms để gọi menu nhanh."
         },
         {
-          "title": "Làm mới và hoàn tác khi sắp xếp",
-          "body": "Dùng nút \"Làm Mới\" / \"Làm mới dữ liệu\" nếu vừa kết thúc lượt chiến đấu mới. Khi bày trí không gian kho hoặc cơ sở, bấm Ctrl+Z để hoàn tác hoặc Ctrl+Y để làm lại."
+          "title": "Điều chuyển đồ, theo dõi Tinh Quỹ & hoàn tác",
+          "body": "Chọn nhân vật hoặc kho đích để điều chuyển vật phẩm, kiểm tra sổ cái ví cá nhân và Tinh Quỹ v1.12.0. Khi bày trí không gian, bấm Ctrl+Z để hoàn tác hoặc Ctrl+Y để làm lại."
         }
       ],
       "tips": [
-        "Kho Chứa COMBATPRO và Giao Thức Chiến Đấu Fiona KHÔNG xung đột nhau: khi bật cả hai, thanh trạng thái của Kho Chứa sẽ tự thay thế thanh trạng thái của Fiona để bạn hưởng trọn cả hai hệ thống.",
-        "Nếu lỡ thấy số dư ví chưa được cấp quyền sửa trong lượt, hãy mở mục quyền quản lý hoặc kiểm tra lại trạng thái nhân vật đang có mặt trong cảnh."
+        "Kho Chứa COMBATPRO v3.8.0 và Giao Thức Chiến Đấu Fiona v1.8.6 hoàn toàn tương thích: thanh trạng thái của Kho Chứa tự thay thế thanh trạng thái của Fiona để bạn hưởng trọn cả hai hệ thống.",
+        "Nếu vừa kết thúc lượt chiến đấu mới mà số liệu chưa cập nhật kịp, hãy bấm nút Làm Mới / Làm mới dữ liệu để đồng bộ lại trạng thái và sổ cái ví."
       ],
-      "compatibility": "Tương thích hoàn toàn và bật chung an toàn với Giao Thức Chiến Đấu Fiona (tự động tiếp quản thanh trạng thái). Dùng chung tốt với các gói khác."
+      "compatibility": "Tương thích hoàn toàn và chạy song song an toàn với Giao Thức Chiến Đấu Fiona v1.8.6 (tự động tiếp quản thanh trạng thái). Thuần MVU Zod 1.2.5."
     },
     "kieu-moc-tu-cau": {
       "tier": "concise",
@@ -1384,39 +1385,39 @@
     },
     "tam-trieu-pho": {
       "tier": "detailed",
-      "tagline": "Phòng thí nghiệm mô phỏng tâm lý - sinh học nhân vật chuyên sâu với nút nổi, bảng đồ thị, diễn tập 2-8 nhân vật, thí nghiệm biến kiểm soát và đồ giám 11 chương ngoại tuyến.",
-      "overview": "Tâm Triều Phổ là gói Công Nghệ Đen độc đáo nhất dành cho người chơi muốn mổ xẻ thế giới nội tâm và phản ứng sinh - tâm lý của nhân vật theo thời gian thực. Hệ thống kết hợp 69 mục đồ giám chất truyền tin và trục điều hòa nội tiết để mô phỏng nhận thức, cảm giác, cảm xúc và hành vi theo từng mốc sự kiện, lịch sinh hoạt hay khung giờ ngủ - thức. Thông qua nút nổi Tâm Triều Phổ, bạn có thể mở bảng đồ thị đa chiều, so sánh độ nhạy, cho 2 đến 8 nhân vật diễn tập cùng một kịch bản, tự chỉnh biến kiểm soát để thử nghiệm giả thuyết và đọc trọn bộ đồ giám 11 chương ngay cả khi ngoại tuyến.",
+      "tagline": "Phòng thí nghiệm mô phỏng tâm lý - sinh học nhân vật v2.34.7: đồng bộ lịch pháp Sách thế giới, chế độ tự kết toán & hồi tra trích dẫn, diễn tập 2-8 nhân vật và đồ giám 11 chương ngoại tuyến.",
+      "overview": "Tâm Triều Phổ v2.34.7 là gói Công Nghệ Đen chuyên sâu dành cho người chơi muốn phân tích thế giới nội tâm và phản ứng sinh - tâm lý của nhân vật theo thời gian thực. Hệ thống kết hợp 73 mục dữ liệu (3 mục Preprocessing, 1 mục Tương Thích Lịch Pháp Thẻ Gốc uid=87 và 69 đồ giám chất truyền tin) cùng trục điều hòa nội tiết để mô phỏng nhận thức, cảm giác, cảm xúc và hành vi theo mốc sự kiện, lịch sinh hoạt và khung giờ ngủ - thức. Phiên bản 2.34.7 bổ sung đồng bộ lịch pháp trực tiếp với Sách thế giới của thẻ nhân vật, chế độ tự kết toán và hồi tra trích dẫn chính xác qua từng lượt thoại, đồng thời vận hành hoàn toàn trên trình duyệt mà không cần máy chủ riêng.",
       "highlights": [
+        "Đồng bộ lịch pháp trực tiếp với Sách thế giới thẻ gốc (bổ sung mục uid=87 [Tương Thích Lịch Pháp Thẻ Gốc]) để khớp ngày giờ, lịch sinh hoạt và nhịp sinh học nhân vật.",
+        "Chế độ tự kết toán và hồi tra trích dẫn giúp đối chiếu lại diễn biến tâm lý, trạng thái nội tiết và nguồn trích dẫn theo từng mốc sự kiện.",
         "Mô phỏng nhận thức, cảm giác, cảm xúc và hành vi dựa trên mạng lưới 69 chất truyền tin và các trục như tuyến giáp, ứng kích, sinh dục, tăng trưởng, tỉnh táo.",
-        "Bảng phân tích đồ thị trực quan hỗ trợ xem dạng sóng, phóng to cục bộ, định vị mốc sự kiện và quan sát độ lệch.",
-        "Diễn tập đa nhân vật: đưa cùng một kịch bản cho từ 2 đến 8 nhân vật để so sánh phản ứng khác nhau.",
-        "Thí nghiệm biến kiểm soát: chỉnh riêng từng đặc tính để xem kết quả thay đổi ra sao mà không làm hỏng bản lưu chính.",
-        "Đồ giám 11 chương ngoại tuyến kèm chế độ chỉ đọc an toàn, xử lý trực tiếp trên trình duyệt và không gọi dịch vụ bên ngoài riêng."
+        "Bảng phân tích đồ thị trực quan, diễn tập đa nhân vật (2-8 người) và thí nghiệm biến kiểm soát an toàn mà không ảnh hưởng bản lưu chính.",
+        "Đồ giám 11 chương ngoại tuyến kèm chế độ chỉ đọc an toàn, xử lý trực tiếp trên trình duyệt và không cần máy chủ riêng."
       ],
       "howToUse": [
         {
           "title": "Bật gói trong thẻ Công Nghệ Đen",
-          "body": "Vào Tinh Bàn Astaria, chuyển sang thẻ Công Nghệ Đen và bật Tâm Triều Phổ. Toàn bộ 72 mục dữ liệu sẽ tự được tích hợp gọn gàng."
+          "body": "Vào Tinh Bàn Astaria, chuyển sang thẻ Công Nghệ Đen và bật Tâm Triều Phổ v2.34.7. Toàn bộ 73 mục dữ liệu (gồm mục tương thích lịch pháp uid=87) sẽ tự được tích hợp gọn gàng."
         },
         {
           "title": "Mở bảng bằng nút nổi Tâm Triều Phổ",
           "body": "Trong khung trò chuyện, nhấn nút \"Tâm Triều Phổ\" để bật bảng điều khiển phân tích và theo dõi trạng thái nhân vật đang có mặt hoặc vắng mặt."
         },
         {
-          "title": "Chuyển đổi các chế độ phân tích và thí nghiệm",
-          "body": "Chọn mục Quan sát / Đồ thị để xem chuỗi biến thiên, dùng Mô phỏng đa nhân vật cho 2-8 người hoặc mở Thí nghiệm biến kiểm soát để thử điều chỉnh từng yếu tố."
+          "title": "Dùng đồng bộ lịch pháp và hồi tra trích dẫn",
+          "body": "Để chế độ tự kết toán hoạt động khi tiếp tục mạch truyện; mở phần lịch sử/trích dẫn để hồi tra lại dữ liệu kết toán gắn với từng mốc ngày giờ trên Sách thế giới."
         },
         {
-          "title": "Tra cứu đồ giám 11 chương",
-          "body": "Mở mục Đồ giám bất kỳ lúc nào để đọc kiến thức về các chất truyền tin và đường điều chỉnh ngay trong giao diện ngoại tuyến."
+          "title": "Chuyển đổi chế độ thí nghiệm và đồ giám",
+          "body": "Chọn Quan sát / Đồ thị để xem chuỗi biến thiên, dùng Mô phỏng đa nhân vật (2-8 người), Thí nghiệm biến kiểm soát hoặc tra cứu Đồ giám 11 chương ngoại tuyến."
         }
       ],
       "tips": [
-        "Tâm Triều Phổ vận hành trực tiếp trên trình duyệt với chế độ Chỉ đọc trên dữ liệu nhân vật và KHÔNG tự gọi dịch vụ bên ngoài riêng, vì vậy bạn có thể yên tâm thử nghiệm mà không lo tốn thêm chi phí.",
+        "Tâm Triều Phổ vận hành trực tiếp trên trình duyệt (không cần máy chủ riêng), ở chế độ Chỉ đọc trên dữ liệu nhân vật và KHÔNG tự gọi dịch vụ bên ngoài riêng.",
         "Các khối sự kiện nội bộ được ẩn gọn khỏi khung chat và lịch sử để không làm rối phần văn truyện bạn đọc.",
-        "Bản Việt hóa đã nới rộng giới hạn độ dài tên, mô tả và thẻ thử nghiệm để hỗ trợ đầy đủ tiếng Việt mà không gây lỗi khi đặt tên mẫu thử."
+        "Bản Việt hóa giữ giới hạn độ dài tiếng Việt mở rộng (3x) để đặt tên mẫu thử, mô tả và thẻ dài mà không gây lỗi."
       ],
-      "compatibility": "Không xung đột kỹ thuật với gói khác; dùng chung tốt với mọi Lõi Hệ Thống, sự kiện, nhân vật và Công Nghệ Đen."
+      "compatibility": "Không xung đột kỹ thuật với gói khác; hỗ trợ tốt mọi Lõi Hệ Thống, sự kiện, nhân vật và Công Nghệ Đen trên Thiên Chương Định Mệnh v4.3.4."
     },
     "thanh-vu-si-freya-cornell": {
       "tier": "concise",
@@ -1499,38 +1500,39 @@
     },
     "thiet-bi-dau-cuoi-astaria": {
       "tier": "detailed",
-      "tagline": "Mở Thiết Bị Đầu Cuối đa chức năng ngay trong game: Thương Hội, Chợ Đen, Chứng Khoán, Thương Lộ, Danh Vọng Thế Lực, Bản Đồ và Bác Vật.",
-      "overview": "Thiết Bị Đầu Cuối Astaria mang cả nền kinh tế và mạng lưới thông tin của đại lục vào một giao diện điều khiển hiện đại ngay cạnh khung trò chuyện. Bạn có thể buôn bán tại các quầy hàng Ma Võng, theo dõi biến động thương lộ và chợ đen, đầu tư chứng khoán - hợp đồng tương lai có đòn bẩy, quản lý danh vọng với những thương hội lớn như Tổng Hội Hoàng Thương Augustim, Thương Minh Lễ Hồ hay Thương Hội Kim Sư. Bên cạnh đó, thiết bị còn có mục Bản Đồ, Giao Nhận, Sự Kiện, Quan Hệ, Quần Tượng và Bác Vật kèm hàng trăm ảnh minh họa được nạp mượt từ kho tài nguyên đi kèm gói.",
+      "tagline": "Mở Thiết Bị Đầu Cuối kinh tế - tài chính v1.6.12: chứng khoán, IPO/niêm yết, hợp đồng tương lai, tín dụng, bảo hiểm, ngoại hối, thương lộ, bản đồ và bác vật.",
+      "overview": "Thiết Bị Đầu Cuối Astaria v1.6.12 (bản mở rộng tương thích) mang toàn bộ hệ sinh thái kinh tế của Astaria, Đại Lục Nam Thập Tự và Viêm Châu vào một giao diện điều khiển ngay cạnh khung trò chuyện. Gói gồm 14 mục Lorebook [WS][Thiết Bị Đầu Cuối Astaria] hỗ trợ đầy đủ mua bán quầy hàng Ma Võng, thương lộ, chợ đen, chứng khoán và IPO/niêm yết doanh nghiệp, hợp đồng tương lai, tín dụng - vay vốn, bảo hiểm, ngoại hối và danh vọng thế lực. Gói sử dụng Thin Loader 3 nguồn (Online Cloudflare Pages / Mirror GitHub Pages / Cục bộ) nên người chơi không cần tự cài đặt công cụ phục vụ riêng.",
       "highlights": [
-        "Hệ thống kinh tế chiều sâu: Thương Hội, Quầy Hàng, Ma Võng, Thương Lộ, Chợ Đen, đặt kho hàng lớn và mua bán hàng giao ngay lẫn hợp đồng tương lai.",
-        "Thị trường Chứng Khoán và Tài Chính với cơ chế hợp danh, thanh toán và đòn bẩy cho người thích làm giàu từ đầu tư.",
-        "Theo dõi Danh Vọng Thế Lực và tổng đồ quan hệ của các thương đoàn lớn trên khắp các châu lục.",
-        "Đầy đủ công cụ tra cứu: Bản Đồ, Phong Thanh Gần Đây, Cây phát triển, Quần Tượng và Bác Vật.",
-        "Hơn 250 hình ảnh minh họa và giao diện được tích hợp sẵn trong gói, tách biệt hoàn toàn và không yêu cầu cài kèm Đại Lục Nam Thập Tự."
+        "Hỗ trợ đầy đủ hệ thống tài chính v1.6.12: chứng khoán, IPO/niêm yết doanh nghiệp (uid=68210, 68211), thu mua số lượng lớn & hợp đồng tương lai (uid=68212), tín dụng, bảo hiểm và ngoại hối (uid=68213).",
+        "Tự động tắt mục Lorebook gốc Giá Cả Kinh Tế (uid=55) khi bật và khôi phục nguyên trạng khi tắt DLC để tránh xung đột quy tắc kinh tế.",
+        "Bản mở rộng tương thích hỗ trợ đồng thời bối cảnh Astaria, Đại Lục Nam Thập Tự và Viêm Châu với thang danh vọng chuẩn hóa.",
+        "Thin Loader 3 nguồn ưu tiên Online Cloudflare Pages -> Mirror GitHub Pages -> Cục bộ, không bắt buộc người chơi phải tự chạy công cụ phụ trợ.",
+        "Đầy đủ công cụ tra cứu: Bản Đồ, Thương Lộ, Phong Thanh Gần Đây, Quần Tượng và Bác Vật với 5 ảnh WebP nhúng base64 và 257 URL hình ảnh ngoài."
       ],
       "howToUse": [
         {
           "title": "Bật gói trong thẻ Công Nghệ Đen",
-          "body": "Vào Tinh Bàn Astaria, chuyển sang thẻ Công Nghệ Đen và bật Thiết Bị Đầu Cuối Astaria."
+          "body": "Vào Tinh Bàn Astaria, chuyển sang thẻ Công Nghệ Đen và bật Thiết Bị Đầu Cuối Astaria v1.6.12. Hệ thống sẽ tự động nạp 14 mục Lorebook và tắt mục gốc Giá Cả Kinh Tế (uid=55)."
         },
         {
           "title": "Nhấn nút Thiết Bị Đầu Cuối Astaria",
-          "body": "Trong khung trò chuyện, nhấn nút \"Thiết Bị Đầu Cuối Astaria\" trên thanh tiện ích để mở giao diện chính."
+          "body": "Trong khung trò chuyện, nhấn nút \"Thiết Bị Đầu Cuối Astaria\" trên thanh tiện ích để mở giao diện chính. Thin Loader sẽ tự chọn nguồn nhanh nhất trong 3 nguồn Online/Mirror/Local."
         },
         {
-          "title": "Khám phá từng phân khu kinh tế và thế giới",
-          "body": "Di chuyển qua các mục Bản Đồ, Thương Lộ, Thị trường khu vực, Chứng Khoán, Danh Vọng Thế Lực, Phong Thanh Gần Đây, Quần Tượng và Bác Vật để tra cứu hoặc giao dịch."
+          "title": "Sử dụng chứng khoán, IPO, tín dụng, bảo hiểm và ngoại hối",
+          "body": "Chuyển sang khu vực Tài Chính / Chứng Khoán để theo dõi cổ phiếu, đăng ký niêm yết hoặc mua cổ phần IPO, mở vị thế hợp đồng tương lai, ký hợp đồng tín dụng, mua bảo hiểm và quy đổi ngoại hối."
         },
         {
-          "title": "Tìm kiếm nhanh cây phát triển và thế lực",
-          "body": "Dùng ô tìm kiếm cây phát triển hoặc lọc theo từng thương hội (như Thương Hội Kim Sư, Thương Hội Sương Phong Northgard, Thương Hội Liên Hợp Valentia) khi muốn theo dõi riêng một thế lực."
+          "title": "Khám phá thương lộ, thế lực và bác vật",
+          "body": "Dùng các mục Bản Đồ, Thương Lộ, Thị trường khu vực, Danh Vọng Thế Lực, Phong Thanh Gần Đây, Quần Tượng và Bác Vật để tra cứu hoặc giao dịch."
         }
       ],
       "tips": [
-        "Gói hoàn toàn độc lập với Đại Lục Nam Thập Tự - bạn có thể bật một trong hai hoặc bật chung cả hai đều ổn định.",
-        "Vì bộ dữ liệu hình ảnh và giao diện khá lớn, lần mở thiết bị đầu tiên trong phiên có thể mất vài giây để tải trọn vẹn."
+        "Không cần bật đồng thời phiên bản cũ v1.4.6; bản mở rộng tương thích v1.6.12 đã thay thế đầy đủ và tự quản lý mục gốc Giá Cả Kinh Tế (uid=55).",
+        "Nhờ Thin Loader 3 nguồn, gói có thể chạy trực tuyến mà không bắt buộc phải khởi động công cụ phụ trợ.",
+        "Vì gói kèm dữ liệu đồ họa và ảnh minh họa phong phú, lần mở đầu tiên trong phiên có thể mất vài giây để tải trọn vẹn."
       ],
-      "compatibility": "Tách biệt hoàn toàn với Đại Lục Nam Thập Tự và không xung đột với các gói khác; dùng chung tốt với mọi Lõi Hệ Thống và Công Nghệ Đen."
+      "compatibility": "Tương thích đồng thời với Astaria, Đại Lục Nam Thập Tự và Viêm Châu; tự tắt và khôi phục mục gốc Giá Cả Kinh Tế (uid=55) qua conflictRules."
     },
     "thuy-huyen-ishixi4n": {
       "tier": "concise",
@@ -2534,6 +2536,47 @@
         "Toàn bộ 109 đường dẫn hình ảnh gốc đã được giữ nguyên vẹn."
       ],
       "compatibility": "Tương thích hoàn toàn với Thiên Chương Định Mệnh V4.3.4, MVU Zod 1.2.5 và CharInfo-Manager v2."
+    },
+    "hu-hai-ky-nien-nghi": {
+      "tier": "detailed",
+      "tagline": "Biên niên sử tương tác Aether Chronicle v4.0.0: 5 phân khu tuyến chính, chư quốc 10 quốc gia / 42 thành bang, nhân vật & dòng ngầm, Song song IF, biên niên tự động và Cây Nhân Quả 18 nhánh.",
+      "overview": "Hư Hải Kỷ Niên Nghi v4.0.0 (Aether Chronicle) là gói thuần Script (không cần Lorebook và không cần Regex) giúp biến toàn bộ tiến trình phiêu lưu Thiên Chương Định Mệnh V4.3.4 thành một cuốn biên niên sử tương tác trực quan. Giao diện được chia thành 5 phân khu rõ ràng: Tổng quan & Tuyến chính, Chư quốc & Gia quốc (10 quốc gia / 42 thành bang), Nhân vật & Dòng ngầm, Song song IF và Biên niên tự động. Gói dùng Thin Loader 3 nguồn (Online Cloudflare Pages / Mirror GitHub Pages / Cục bộ) kèm bộ nhớ đệm ngoại tuyến localStorage nên hoạt động ổn định cả khi mất mạng.",
+      "highlights": [
+        "5 phân khu hoàn chỉnh: Tổng quan & Tuyến chính, Chư quốc & Gia quốc (10 quốc gia / 42 thành bang), Nhân vật & Dòng ngầm, Song song IF và Biên niên tự động.",
+        "Cây Nhân Quả 18 nhánh theo dõi các quyết định, biến cố và hệ quả dây chuyền xuyên suốt hành trình.",
+        "Gói thuần Script (0 Lorebook, 0 Regex): không làm nặng ngữ cảnh prompt tĩnh và không xung đột mục Lorebook gốc.",
+        "Tích hợp phòng vệ chỉ-đọc với Trợ Lý Nhiệm Vụ qua khóa ac_wq_* để tham chiếu tiến độ nhiệm vụ mà không ghi đè dữ liệu của gói khác.",
+        "Hỗ trợ cấu hình API bên ngoài ngay trong giao diện để tự động tổng hợp Biên niên sử và diễn tiến Dòng ngầm.",
+        "Thin Loader 3 nguồn (ưu tiên trực tuyến, dự phòng mirror và nguồn cục bộ) kèm bộ nhớ đệm ngoại tuyến localStorage chuyên biệt."
+      ],
+      "howToUse": [
+        {
+          "title": "Bật gói trong thẻ Công Nghệ Đen",
+          "body": "Mở Tinh Bàn Astaria, vào thẻ Công Nghệ Đen và bật Hư Hải Kỷ Niên Nghi v4.0.0. Vì đây là gói thuần Script nên hệ thống không cần cài thêm Lorebook hay Regex."
+        },
+        {
+          "title": "Mở giao diện Hư Hải Kỷ Niên Nghi",
+          "body": "Trong khung trò chuyện, nhấn nút \"Hư Hải Kỷ Niên Nghi\" trên thanh tiện ích để mở bảng điều khiển. Thin Loader sẽ tự tải runtime từ nguồn nhanh nhất hoặc chuyển sang bản lưu ngoại tuyến localStorage nếu cả 3 nguồn tạm thời không truy cập được."
+        },
+        {
+          "title": "Khám phá 5 phân khu & Cây Nhân Quả 18 nhánh",
+          "body": "Chuyển qua lại giữa Tổng quan & Tuyến chính, Chư quốc & Gia quốc (10 quốc gia / 42 thành bang), Nhân vật & Dòng ngầm, Song song IF và Biên niên tự động để xem biến động thế giới, quan hệ thế lực và theo dõi 18 nhánh nhân quả."
+        },
+        {
+          "title": "Thiết lập API bên ngoài cho Biên niên tự động & Dòng ngầm",
+          "body": "Trong mục Biên niên tự động / Cài đặt, bạn có thể nhập endpoint, khóa API và tên mô hình bên ngoài để tự động tổng hợp chương hồi, tin tức và diễn tiến dòng ngầm sau mỗi lượt truyện."
+        },
+        {
+          "title": "Dùng cùng Trợ Lý Nhiệm Vụ",
+          "body": "Nếu bạn cũng bật Trợ Lý Nhiệm Vụ, Hư Hải Kỷ Niên Nghi sẽ tự động đọc thông tin nhiệm vụ qua giao diện chỉ-đọc ac_wq_* mà không làm thay đổi hay ghi đè trạng thái của Trợ Lý Nhiệm Vụ."
+        }
+      ],
+      "tips": [
+        "Thin Loader lưu bản runtime mới nhất vào localStorage (aether_chronicle_vi_loader_cache) để dùng dự phòng ngoại tuyến khi mạng chập chờn.",
+        "API bên ngoài chỉ cần nhập nếu bạn muốn dùng tính năng tự động sinh Biên niên và Dòng ngầm; các tính năng xem tuyến chính, bản đồ chư quốc và Song song IF vẫn hoạt động độc lập.",
+        "Gói hỗ trợ gỡ bỏ sạch sẽ bất kỳ lúc nào mà không ảnh hưởng đến Lorebook gốc của V4.3.4."
+      ],
+      "compatibility": "Tương thích hoàn toàn Thiên Chương Định Mệnh V4.3.4, Frontend 1.2.5 Local, MVU Zod 1.2.5 và Tinh Bàn Astaria 1.1.3 (hỗ trợ gói 0-Lorebook). Tích hợp chỉ-đọc phòng vệ với Trợ Lý Nhiệm Vụ (ac_wq_*)."
     }
   }
 }

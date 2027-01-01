@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tam-trieu-pho",
+  "name": "Tâm Triều Phổ v2.34.7",
+  "version": "2.34.7",
+  "description": "Tâm Triều Phổ v2.34.7 (thuần MVU Zod 1.2.5): hệ thống mô phỏng nhận thức, cảm giác, cảm xúc và hành vi nhân vật cho Thiên Chương Định Mệnh v4.3. Gồm 73 mục Lorebook (3 mục Preprocessing + 1 mục Tương Thích Lịch Pháp Thẻ Gốc uid=87 + 69 đồ giám chất truyền tin), 2 Regex ẩn khối <MindPulse> (hiển thị & lịch sử) và 1 Script TavernHelper (đồng bộ lịch pháp theo Sách thế giới, tra cứu trích dẫn/kết toán, nút nổi, bảng phân tích đồ thị, diễn tập đa nhân vật, thí nghiệm biến kiểm soát, đồ giám 11 chương).",
+  "mutuallyExclusiveWith": [],
+  "lorebook": {
+    "file": "lorebook.json",
+    "expectedEntryCount": 73,
+    "expectedEnabledEntryCount": 73,
+    "managedNamePrefix": "[DLC][Mở Rộng][Tâm Triều Phổ]",
+    "conflictRules": []
+  },
+  "regex": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "0d26deea-2df1-46c4-9301-107d71c8e29e",
+        "file": "regex-hide.json",
+        "label": "Tâm Triều Phổ · Ẩn khối sự kiện"
+      },
+      {
+        "id": "595d8de8-8dd2-46bb-8daf-6857321ec0d6",
+        "file": "regex-nohist.json",
+        "label": "Tâm Triều Phổ · Không gửi lịch sử sự kiện"
+      }
+    ],
+    "conflictRules": []
+  },
+  "scripts": {
+    "scope": "character",
+    "files": [
+      {
+        "id": "67eed2c1-5ac2-497b-8133-761bdb559025",
+        "file": "script.json",
+        "forceEnabled": true,
+        "label": "【Thiên Chương Định Mệnh】Tâm Triều Phổ v2.34.7"
+      }
+    ]
+  },
+  "compatNotes": [
+    "BẮT BUỘC giữ giới hạn tiếng Việt 3x cho PRESET_LIMITS trong modules.presets (name:120, description:480, tags:8, tag:48) khi cập nhật từ Raw; nếu giữ mức gốc tiếng Trung (tag:16), thẻ tiếng Việt dài 26 ký tự sẽ làm sập script ngay lúc khởi tạo khiến nút Tâm Triều Phổ mất tác dụng (xem 05_Cap_Nhat/DLC_VietHoa_Dot_48_TamTrieuPho_v2347/COMPAT_NOTE.md).",
+    "BẮT BUỘC giữ cơ chế nhận diện Sách thế giới đã gộp (probeBooks + slotOf) trong modules.runtime khi cập nhật từ Raw; CTM Manager gộp 73 mục vào Worldbook chính của nhân vật và cấp UID mới (ví dụ 601, 602, 603, 687 thay vì 0, 1, 2, 87), nên checks() và loaded() không được chỉ kiểm tra tên sách độc lập hoặc UID cố định — phải nhận diện cả 3 mục Preprocessing và mục uid=87 [Tương Thích Lịch Pháp Thẻ Gốc] (xem 05_Cap_Nhat/DLC_VietHoa_Dot_48_TamTrieuPho_v2347/COMPAT_NOTE.md)."
+  ]
+}

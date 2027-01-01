@@ -1,8 +1,8 @@
 {
   "id": "kho-chua-combatpro",
-  "name": "Kho Chứa COMBATPRO v2.1.0.5",
-  "version": "2.1.0.5",
-  "changelog": "Nâng cấp v2.1.0.5 (thuần MVU Zod 1.2.5, 0 CJK, xóa toàn bộ fallback khóa Trung): thống nhất đường dẫn stat.protagonist, stat.partners_list, stat.events.combatpro_warehouse và lệnh tạm AI /events/combatpro_cmd; chuẩn hóa 100% trường vật phẩm/tài sản/sổ cái/ví nhân vật sang khóa tiếng Anh chuẩn và nhãn Việt hóa V4.3.4; giữ nguyên 2 mục Lorebook, 1 Regex Thanh Trạng Thái và 1 Script Quản Lý Kho Chứa v2.1.0.5.",
+  "name": "Kho Chứa COMBATPRO v3.8.0",
+  "version": "3.8.0",
+  "changelog": "Nâng cấp lên v3.8.0 (thuần MVU Zod 1.2.5, 0 CJK): hỗ trợ mô-đun Không Gian Tài Sản «Tinh Nguyệt Thành Bảo» (nút nổi & nút dưới cùng kéo thả/co giãn 8 hướng), định dạng visual.dirs và node_actions cho bối cảnh/không gian, mã hóa CPW-STATUS Base64 cho thanh trạng thái, 3 nguồn tài nguyên 1.2.5 (Cloudflare → GitHub Pages → Local), giữ nguyên 2 mục Lorebook, 1 Regex Thanh Trạng Thái và 1 Script Quản Lý Kho Chứa v3.8.0.",
   "mutuallyExclusiveWith": [],
   "lorebook": {
     "file": "lorebook.json",
@@ -17,7 +17,7 @@
       {
         "id": "20b30892-cd42-414a-a90a-b20a44f0b685",
         "file": "regex-status.json",
-        "label": "Thanh Trạng Thái (DLC Nhãn & Kho Chứa v2.1.0.5 · Local 1.2.5 VI)"
+        "label": "Thanh Trạng Thái (DLC Nhãn & Kho Chứa v3.8.0 · Online 1.2.5 VI)"
       }
     ],
     "conflictRules": [
@@ -55,8 +55,13 @@
         "id": "37ebd1b5-5e9f-432b-9066-a8c63584337e",
         "file": "script.json",
         "forceEnabled": true,
-        "label": "Quản Lý Kho Chứa v2.1.0.5 (VI)"
+        "label": "Quản Lý Kho Chứa v3.8.0 (VI)"
       }
     ]
+  },
+  "compatNotes": {
+    "supersededStatusBar": "fiona-combat-protocol",
+    "note": "kho-chua-combatpro@3.8.0 là bản superset 1 chiều của Regex Thanh Trạng Thái so với fiona-combat-protocol. Quy tắc other-status-bars tự động tắt Regex Thanh Trạng Thái của Fiona (67672fae-5986-48a1-8c98-cb79aa9a5cea) và 2 ID bản gốc, trong khi các mục Lorebook/Battle Regex/Scripts chiến đấu của Fiona vẫn hoạt động bình thường nhờ optionalWhenSupersededBy.",
+    "sourceDoc": "COMPAT_NOTE.md"
   }
 }
