@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "managerLatestVersion": "1.1.5",
-  "updatedAt": "2027-01-01T15:52:23.328Z",
+  "updatedAt": "2027-01-02T03:10:16.786Z",
   "tabs": [
     {
       "id": "system_core",
@@ -1096,7 +1096,8 @@
       "mutuallyExclusiveWith": [],
       "thumbnail": "covers/thiet-bi-dau-cuoi-astaria.webp",
       "cover": "covers/thiet-bi-dau-cuoi-astaria.webp",
-      "contentHash": "f31d73020187"
+      "contentHash": "2e42047a4342",
+      "updatedAt": "2027-01-02T03:10:16.786Z"
     },
     {
       "id": "tam-trieu-pho",

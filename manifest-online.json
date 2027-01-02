@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T15:53:22.788Z",
+  "generatedAt": "2027-01-02T03:10:49.616Z",
   "version": "1.1.5",
   "coreAssetVersions": [
     "1.2.2",
@@ -13,7 +13,7 @@
   "coverCount": 40,
   "summary": {
     "fileCount": 516,
-    "totalBytes": 92219293,
+    "totalBytes": 92220224,
     "totalMB": 87.95,
     "maxFile": "assets/cong_nghe_den/packs/chan-vuong-core/2.0.0/rc19.76/core-runtime.js",
     "maxBytes": 4712714
@@ -1924,12 +1924,12 @@
       "sha256": "d23a75f2b7a73f690b5415649237c26aa0004459c2d560ffd393318f66920a10"
     },
     "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.6.12/runtime/astaria-terminal.js": {
-      "bytes": 2425366,
-      "sha256": "8c9bab7b54be6689236e0b7e66c3637245b6d25932dbc269917b211bb5606cd3"
+      "bytes": 2426637,
+      "sha256": "204ba6c0bb8deb4a079998bd300036b71b106fab5d226b48fff3251ba79800ef"
     },
     "assets/cong_nghe_den/packs/thiet-bi-dau-cuoi-astaria/1.6.12/script-thiet-bi-dau-cuoi-astaria-v1.6.12-vi.json": {
-      "bytes": 6790,
-      "sha256": "9d2551a64304a2027d53233ee0c04d9eb4c6e42f15da455bcb19e0ea0ea4e4a5"
+      "bytes": 6403,
+      "sha256": "a4ed5502f88f00c87a7dbb966b42333a29b8abef8b55458c6e3b37bc6c0e0bfe"
     },
     "assets/cong_nghe_den/packs/thoi-hi/1.0.2/lorebook.json": {
       "bytes": 40058,
@@ -2072,8 +2072,8 @@
       "sha256": "f617f2c1fe6cf0b40f6cb0d1a1702805b4b061c5676753c7247a634ee943bf79"
     },
     "assets/cong_nghe_den/registry.json": {
-      "bytes": 92515,
-      "sha256": "eb465f8002b78e0248810586cd7156b615c72578c6e8285579c7fbdd12f09b07"
+      "bytes": 92562,
+      "sha256": "2f242fbe669a99b7bb1ac868b4ed64cb6fe1e4839af346265eb933ba7f0bba0c"
     },
     "index.html": {
       "bytes": 6075,

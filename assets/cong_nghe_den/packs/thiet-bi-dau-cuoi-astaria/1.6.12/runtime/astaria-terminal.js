@@ -340,12 +340,12 @@ function extReadLand(rec,def=-1,kind=''){
 function extName(rec,keys){for(const k of keys){const v=rec?.[k];if(str(v).trim())return str(v).trim()}return ''}
 function extAddFaction(rec,land,target){
  if(!rec||typeof rec!=='object')return
- const n=extName(rec,['n','name','faction'])
+ const n=extName(rec,['n','name','faction','Tên'])
  const li=extReadLand(rec,land,'faction')
  if(!n||li<0)return
- const k=str(rec.k??rec.key??rec.short??'').trim()||n
- const area=rec.area??rec.landArea??((extLand(rec.land)<0&&str(rec.land).trim())?rec.land:'')
- target.factions.push({n,k:str(k),c:str(rec.c??rec.currency??''),gov:str(rec.gov??''),land:str(area),pop:str(rec.pop??''),base:str(rec.base??''),ext:true,landIndex:li,source:'DLC mở rộng'})
+ const k=str(rec.k??rec.key??rec.short??rec.short_name??rec['Tên viết tắt']??'').trim()||n
+ const area=rec.area??rec.landArea??rec['Phạm vi cai quản']??((extLand(rec.land)<0&&str(rec.land).trim())?rec.land:'')
+ target.factions.push({n,k:str(k),c:str(rec.c??rec.currency??rec['Tiền tệ']??''),gov:str(rec.gov??rec['Chính thể']??''),land:str(area),pop:str(rec.pop??''),base:str(rec.base??rec['Nền tảng kinh tế']??''),ext:true,landIndex:li,source:'DLC mở rộng'})
 }
 function extInd(v){
  if(typeof v==='number'&&Number.isInteger(v)&&v>=0&&v<=3)return v
@@ -643,7 +643,8 @@ function repIndexOf(f){
  return fs.findIndex(x=>str(x.k||x.n)===k||str(x.n)===n)
 }
 const D=()=>DATA[state.d],loc=()=>str(snap.world?.location),date=()=>str(snap.world?.time)
-function findPlace(s,d=state.d){if(d===2){const town=DATA[d].points.findIndex(x=>x.t===0&&s.includes(x.n));if(town>=0)return town}return DATA[d].points.reduce((j,p,i,a)=>p.t!==3&&s.includes(p.n)&&(j<0||a[j].n.length<p.n.length)?i:j,-1)}
+const V434_PLACE_ALIASES=[['Thiết Lư Bảo','Ironforge'],['Bạch Cảng','Cảng Bạch'],['Bạch Diệu Thành','Thành Bạch Diệu'],['Học Viện Vụ Tinh','Cảng Vụ Tinh'],['Lutetia','Vương Đình Tinh Linh'],['Azhar','Liên Bang Sahra'],['Trung Khu Borens','Pháp Hoàn Borens'],['Nova Valentia','Thành Valentia']]
+function findPlace(s,d=state.d){if(d===2){const town=DATA[d].points.findIndex(x=>x.t===0&&s.includes(x.n));if(town>=0)return town;for(const [alias,target] of V434_PLACE_ALIASES){if(s.includes(alias)){const idx=DATA[d].points.findIndex(x=>x.n===target);if(idx>=0)return idx}}}return DATA[d].points.reduce((j,p,i,a)=>p.t!==3&&s.includes(p.n)&&(j<0||a[j].n.length<p.n.length)?i:j,-1)}
 function onLand(s,d=state.d){if(d===2)return !onLand(s,0)&&!onLand(s,1)&&(s.includes(DATA[2].name)||findPlace(s,2)>=0);return s.includes(DATA[d].name)||s.includes(d?'Cửu Châu Viêm Thổ':'Nam Đại Lục')||findPlace(s,d)>=0||DATA[d].points.some(p=>p.t===3&&p.n.length>2&&s.includes(p.n))}
 function here(){return findPlace(loc())}
 const gates61=[3500,8000];const channels50=new Map([["Đội Bắt Nô Lệ","Đấu giá kín nô lệ hiếm","Nhận giấy phép tiếp cận, có thể xem các nô lệ trưởng thành thuộc chủng tộc hiếm hoặc chủng tộc cấm mua bán.","Mở kênh nô lệ cao cấp (tầng ba đến tầng năm), cũng có thể xuất hiện chủng tộc hiếm hoặc cấm bán."]].map(([n,...a])=>[n,a])),pairs50=[["Đế Quốc Augustim","Liên Minh Thú Tộc","Túc địch biên giới","139, 329",false],["Vương Quốc Solentis","Liên Minh Hải Tặc Vương","Phong tỏa tuyến biển","176",false],["Vương Đình Tinh Linh","Quần Đảo Ám Lan","Vương đình giao chiến với phái ly khai","368, 496",false],["Đế Quốc Augustim","Quần Đảo Ám Lan","Tinh linh bóng tối tập kích Đế Quốc","368",false],["Vương Quốc Solentis","Quần Đảo Ám Lan","Ám Lan thù địch với Vương Quốc","368",false],["Vương Đình Tinh Linh","Liên Bang Sahra","Mối hận lịch sử giữa đoàn tàu bắt nô lệ và Vương Đình","372, 373, 374",false],["Giáo Hội Huy Hoàng","Minh Ước Vĩnh Dạ","Ám chiến ngàn năm","431",false],["Đội Tuần Tra Hải Phòng Liên Hợp","Liên Minh Hải Tặc Vương","Truy quét trên biển","443",false],["Vương Đình Tinh Linh","Đội Bắt Nô Lệ","Trọng tội cấm nô lệ của Vương Đình","496",false],["Vương Đình Tinh Linh","Gia Tộc Chí Cao","Chủ mẫu phái ly khai","368, 369",true],["Vương Đình Tinh Linh","Đồng Minh Gia Tộc Thứ Tịch","Tập kích đảo pháo đài","369, 496",true],["Vương Đình Tinh Linh","Gia Tộc Khalid","Tài phiệt buôn nô lệ","401, 496",true],["Giáo Hội Huy Hoàng","Tháp Thương Cức","Chấp pháp Màn Đỏ và truy săn thánh quang","431, 446",true],["Đội Tuần Tra Hải Phòng Liên Hợp","Đoàn Buôn Lậu & Mạng Lưới Tiêu Thụ Hàng Lậu","Hải phòng chống buôn lậu","443, 444",true],["Công Hội Mạo Hiểm Giả","Bàn Tay Bóng Tối","Bảo vệ người ủy thác và truy săn ngõ tối","435, 444",true],["Thánh Quốc Dực Dân Vania","Tín Đồ Dị Giới · Phái Giáng Lâm","Ngăn chặn dị thần giáng lâm","298, 447",true],["Giáo Hội Huy Hoàng","Tín Đồ Dị Giới · Phái Giáng Lâm","Chống lại dị thần xâm nhập","435, 447",true],["Giáo Hội Thánh Linh","Tín Đồ Dị Giới · Phái Chiếm Đoạt","Phán xét dị đoan và nghiên cứu cấm vật","442, 447",true],["Đội Tuần Tra Hải Phòng Liên Hợp","Đồng Minh Gia Tộc Thứ Tịch","Tập kích trên biển và tuần tra","369, 443",true]]
@@ -2210,8 +2211,8 @@ const catalog17=[["Ngân Phàm Thủy Vận",0,8,"183","Thành Ngân Phàm","Ph�
  return rows.map((row,j)=>{
  const [name,base,ind,,old,meta]=row
  if(ind===4)return row
- const prev=book?.[name],sid=JSON.stringify([state.d,meta.kind,name,base,ind,old])
- if(prev?.quantity>0&&(!prev.effects?.['Mã chứng khoán']||prev.effects['Mã chứng khoán']===sid))return row
+ const prev=book?.[name],sid=JSON.stringify([state.d,meta.kind,name,base,ind,old]),prevSid=prev?.effects?.security_id??prev?.effects?.['Mã chứng khoán']
+ if(prev?.quantity>0&&(!prevSid||prevSid===sid))return row
  const rank=Number(meta.code.slice(1))-1001-coreCount-25
  const local=/Cảng Vụ|Khoáng Liên|Hàng Vận|Thương Lộ/.test(name)?14:/Dịch Vận|Công Xưởng|Mộc Liệu|Trà Hàng|Dược Hàng/.test(name)?2:5
  const count=j<coreCount?nativeLots[state.d][j]*10000:rank>=0?strategicLots[state.d][rank]*10000:old*local
@@ -3230,10 +3231,10 @@ function pan16(v){
  v.addEventListener('pointerleave',e=>{if(!v.hasPointerCapture(e.pointerId))pts.delete(e.pointerId)})
 }
 function registryModal(p){
- const fields=p.company?['name','industry','face_value','total_shares','faction','listing_reason']:['Tên','Tên viết tắt','Tiền tệ','Chính thể','Phạm vi cai quản','Nền tảng kinh tế']
- const fieldLabels={name:'Tên công ty',industry:'Ngành nghề',face_value:'Mệnh giá mỗi cổ ('+currencies[regionCoin19(snap)]+')',total_shares:'Tổng số cổ phát hành',faction:'Thế lực trực thuộc (tùy chọn)',listing_reason:'Lý do niêm yết','Tên viết tắt':'Tên viết tắt (tùy chọn)'}
+ const fields=p.company?['name','industry','face_value','total_shares','faction','listing_reason']:['name','short_name','currency','gov','area','base']
+ const fieldLabels={name:p.company?'Tên công ty':'Tên thế lực',industry:'Ngành nghề',face_value:'Mệnh giá mỗi cổ ('+currencies[regionCoin19(snap)]+')',total_shares:'Tổng số cổ phát hành',faction:'Thế lực trực thuộc (tùy chọn)',listing_reason:'Lý do niêm yết',short_name:'Tên viết tắt (tùy chọn)','Tên viết tắt':'Tên viết tắt (tùy chọn)',currency:'Tiền tệ',gov:'Chính thể',area:'Phạm vi cai quản',base:'Nền tảng kinh tế'}
  const body=p.preview17?'<textarea id="story" rows="9">'+esc(p.text)+'</textarea>':'<div class="fields17">'+fields.map((n,i)=>{
- const opts=n==='industry'?['Vận Tải','Thương Hóa','Khoáng Sản','Công Tạo']:n==='Tiền tệ'?currencies:null,v=p.values[n]||'',key=' data-field17="'+n+'"',number=['face_value','total_shares'].includes(n)
+ const opts=n==='industry'?['Vận Tải','Thương Hóa','Khoáng Sản','Công Tạo']:(n==='currency'||n==='Tiền tệ')?currencies:null,v=p.values[n]||'',key=' data-field17="'+n+'"',number=['face_value','total_shares'].includes(n)
  return '<label>'+(fieldLabels[n]||n)+(opts?'<select'+key+'>'+opts.map(a=>'<option '+(v===a?'selected':'')+'>'+esc(a)+'</option>').join('')+'</select>':i===5?'<textarea rows="3" maxlength="140"'+key+'>'+esc(v)+'</textarea>':'<input maxlength="60" '+(number?'inputmode="numeric"':'')+key+' value="'+esc(v)+'">')+'</label>'
  }).join('')+'</div>'
  return '<div class="shjModal"><article class="decPanel form17" role="dialog" aria-modal="true">'+title((p.company?'Thêm doanh nghiệp niêm yết':'Thêm thế lực')+' · '+esc(D().name),btn('cancel',0,icon(6),'Đóng'))+body+'<p class="danger" id="err17" role="alert">'+esc(p.error||'')+'</p><small>'+(p.preview17?'Kiểm tra xong điền vào SillyTavern rồi gửi để mô hình chính xét duyệt.':'API chính xét duyệt theo cốt truyện. API độc lập duyệt xong ghi đăng ký ngay, lượt sau chỉ truyền tóm tắt.')+'</small><div class="tools">'+(p.preview17?btn('back17',0,'Chỉnh sửa')+btn('fill',0,'Điền vào ô nhập','','accent'):btn('send17',0,'API chính SillyTavern')+btn('send17',1,'API độc lập','','accent'))+'</div></article></div>'
@@ -3250,7 +3251,7 @@ function registryAction(a,i,el){
  const x={}
  for(const f of $('.form17').querySelectorAll('[data-field17]')){
  const n=f.dataset.field17,v=f.value.trim();p.values[n]=v
- if(!v&&['Tên viết tắt','faction'].includes(n))continue
+ if(!v&&['short_name','Tên viết tắt','faction'].includes(n))continue
  checkDec(v&&!/[<>]/.test(v),'Vui lòng kiểm tra 「'+n+'」')
  if(['face_value','total_shares'].includes(n)){checkDec(/^[1-9]\d*$/.test(v),'Vui lòng nhập số nguyên dương');x[n]=n==='face_value'?Math.floor(Number(v)*spotRate(snap,regionCoin19(snap))/lotUnits(regionCoin19(snap))):Number(v)}else x[n]=v
  }
@@ -3269,8 +3270,8 @@ function registryPlan(p,items,summary){
  const current=snap.events?.ext_factions,land=D().name,rows=current?.[land]??[]
  checkDec((current===undefined||decObject(current))&&Array.isArray(rows),'Cấu trúc thế lực mở rộng không tương thích')
  const names=new Set([...repFactions().flatMap(f=>[f.n,f.k]),...rows.flatMap(f=>[f?.name??f?.['Tên'],f?.short_name??f?.['Tên viết tắt']])].filter(Boolean).map(n=>String(n).normalize('NFKC').toLowerCase()))
- for(const v of [recName,x['Tên viết tắt']].filter(Boolean))checkDec(validStock(v,1,1)&&!/[\/\\|\r\n]/.test(v)&&!names.has(v.normalize('NFKC').toLowerCase()),'Tên hoặc tên viết tắt bị trùng, không hợp lệ')
- return {summary,lines:[recName+' · '+(x['Phạm vi cai quản']||'')],field:'ext_factions',value:{...current,[land]:[...rows,x]}}
+ for(const v of [recName,x.short_name??x['Tên viết tắt']].filter(Boolean))checkDec(validStock(v,1,1)&&!/[\/\\|\r\n]/.test(v)&&!names.has(v.normalize('NFKC').toLowerCase()),'Tên hoặc tên viết tắt bị trùng, không hợp lệ')
+ return {summary,lines:[recName+' · '+((x.area??x['Phạm vi cai quản'])||'')],field:'ext_factions',value:{...current,[land]:[...rows,x]}}
 }
 function queueRegistry(p,confirmed){
  if(demo||!p.chat||p.chat!==keyOf(context()))return
@@ -3308,7 +3309,7 @@ function native17(rows,coreCount,rights){
  }
  for(const n of holdings){
  let id
- try{id=JSON.parse(book[n]?.effects?.['Mã chứng khoán'])}catch{}
+ try{id=JSON.parse(book[n]?.effects?.security_id??book[n]?.effects?.['Mã chứng khoán'])}catch{}
  if(!Array.isArray(id)||id[0]!==2||id[1]!=='Địa phương'||id[2]!==n||!validStock(n,id[3],id[5]))continue
  let r=out.find(x=>x[0]===n)
  if(!r){
@@ -4104,8 +4105,9 @@ const institutions=[
 ['Thị trường chứng khoán hiện đại','Công khai định giá và trạng thái cổ tức từng ngành, đăng ký mua được quỹ chỉ số 4 ngành đồng trọng số.','Triển khai đăng ký chứng khoán thống nhất, báo cáo định kỳ và chế độ quỹ chỉ số']]
 function dayOf(s){
 const t0=str(s.world?.time)
-let m=t0.match(/Năm\s*(\d{1,5})\s*Tháng\s*(\d{1,2})\s*Ngày\s*(\d{1,2})/i)||t0.match(/(\d{1,5})-(\d{1,2})-(\d{1,2})/)
-if(!m){const m2=t0.match(/Ngày\s*(\d{1,2})\s*Tháng\s*(\d{1,2})\s*Năm\s*(\d{1,5})/i);if(m2)m=[m2[0],m2[3],m2[2],m2[1]]}
+let m=t0.match(/Năm\s+(?:[^\d\n,-]{1,24}\s+)?(\d{1,5})[-\s,./]*Tháng\s*(\d{1,2})[-\s,./]*Ngày\s*(\d{1,2})/i)
+ ||t0.match(/(\d{1,5})-(\d{1,2})-(\d{1,2})/)
+if(!m){const m2=t0.match(/Ngày\s*(\d{1,2})[-\s,./]*Tháng\s*(\d{1,2})[-\s,./]*Năm\s+(?:[^\d\n,-]{1,24}\s+)?(\d{1,5})/i);if(m2)m=[m2[0],m2[3],m2[2],m2[1]]}
 if(!m)return null
 let t=new Date(0);t.setUTCFullYear(+m[1],+m[2]-1,+m[3])
 return t.getUTCMonth()===+m[2]-1&&t.getUTCDate()===+m[3]?Math.floor(t.getTime()/86400000):null
@@ -4114,7 +4116,7 @@ function ledgerName(d=state.d){return DATA[d].name+' Sổ Cổ Khế'}
 // MVU Zod 1.2.5 chỉ giữ trường cố định cho assets. Tài vụ riêng lưu dưới stat_data.events.astaria_terminal_accounts.
 const accountFields=['regional_warehouses','trade_positions','fx_forwards','wallet_baseline','wallet_currency','fx_debt','margin_financing','bank_deposits','intraday_trades','market_shocks','regulatory_events','shareholder_resolutions']
 const accountMark='Tài Vụ Thiết Bị Đầu Cuối Astaria · 1'
-function ownBook(o){return o?.type==='Quyền Lợi'&&Array.isArray(o.tags)&&o.tags.includes('Sổ Cổ Khế Astaria')&&publicObj(o.internal_assets)&&!Array.isArray(o.internal_assets)}
+function ownBook(o){return (o?.type==='Quyền lợi'||o?.type==='Quyền Lợi')&&Array.isArray(o.tags)&&o.tags.includes('Sổ Cổ Khế Astaria')&&publicObj(o.internal_assets)&&!Array.isArray(o.internal_assets)}
 function ledger(s=snap,d=state.d){
  const name=ledgerName(d),o=s.protagonist?.assets?.[name]
  if(!ownBook(o)||!o.tags.includes(accountMark))return o
@@ -4216,7 +4218,7 @@ function checkBook(s,d){
  demand(all===undefined||decObject(all),'Cấu trúc mở rộng tài vụ bất thường, vui lòng kiểm tra lại bản lưu.')
  demand(raw===undefined||ownBook(raw),'Tồn tại tài sản trùng tên khác loại, đã dừng thanh toán.')
  const tagged=raw?.tags.includes(accountMark)??false
- demand(tagged?decObject(extra)&&extra.version===1&&Object.keys(extra).every(k=>k==='version'||accountFields.includes(k)):extra===undefined,'Sổ cổ khế và tài vụ mở rộng không khớp, đã dừng thanh toán. Vui lòng kiểm tra nhánh gốc.')
+ demand(tagged?decObject(extra)&&extra.version===1&&Object.keys(extra).every(k=>k==='version'||k==='$meta'||accountFields.includes(k)):extra===undefined,'Sổ cổ khế và tài vụ mở rộng không khớp, đã dừng thanh toán. Vui lòng kiểm tra nhánh gốc.')
  const book=ledger(s,d)
  validateBank(book?.fx_debt,dayOf(s));validate19(book?.fx_forwards,dayOf(s))
  for(const [key,field] of [['margin_financing','debt'],['bank_deposits','principal']]){
@@ -4233,7 +4235,7 @@ function persistBook(next,name,obj){
 }
 function listingOf(s,n){
  const o=s.protagonist?.assets?.[n]
- if(!publicObj(o)||o.type==='Quyền lợi'||/Sổ Cổ Khế$/.test(n))return null
+ if(!publicObj(o)||o.type==='Quyền lợi'||o.type==='Quyền Lợi'||/Sổ Cổ Khế$/.test(n))return null
  return s.events?.asset_listings?.[n]??null
 }
 function totalDebt(s=snap){
@@ -5195,7 +5197,7 @@ function bonusSummary(r,list){
 const items=['Chênh lệch 1 chiều '+(r.clear?'cổ phiếu 0,3% / quỹ 1%':r.open?'3%':'5%'),'Sức hấp thụ thị trường '+(r.clear?'×2':'×1'),'Mã hiển thị '+list.length+' mục','Cổ tức cổ phiếu thường ≥ 1.000 cổ & ≥ 0,1%','Chi phí thêm lệnh lớn '+(r.has('D6')?'giảm 15%':'chuẩn'),'Biến động triển vọng ngành ×'+marketVol(r).toFixed(1),'Trần giá hiện hành · Cùng ngày ±10% / Qua ngày ±15% / 7 ngày ±30% / 30 ngày +65% đến −45%','Trần đòn bẩy '+leverageMax(r)+'×']
 return `<div class="bonusBar"><b>Điều kiện giao dịch hiện tại</b>${items.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`
 }
-function playerAssets(){return entriesOf(snap.protagonist?.assets||{}).filter(([n,o])=>publicObj(o)&&o.type!=='Quyền lợi'&&!/Sổ Cổ Khế$/.test(n))}
+function playerAssets(){return entriesOf(snap.protagonist?.assets||{}).filter(([n,o])=>publicObj(o)&&o.type!=='Quyền lợi'&&o.type!=='Quyền Lợi'&&!/Sổ Cổ Khế$/.test(n))}
 function ipoDraft(name,o){
 const r=marketRights(),w=war(),m=might(),f=guild()
 const info=[o.description,o.quality,o.type].map(str).filter(Boolean).join('; ').slice(0,260)
@@ -6299,7 +6301,7 @@ if(bankActions.includes(action))return bankOrder(action,i,count,money,spec)
 if(action.startsWith('board'))return boardOrder(action,i,rights,money)
 if(action==='repay'){
 const day=dayOf(snap);demand(day!==null,'Không thể xác nhận ngày trò chơi.')
-const old=ledger();demand(old&&old.type==='Quyền lợi'&&publicObj(old.internal_assets),'Không có tài khoản ký quỹ để trả nợ.')
+const old=ledger();demand(old&&(old.type==='Quyền lợi'||old.type==='Quyền Lợi')&&publicObj(old.internal_assets),'Không có tài khoản ký quỹ để trả nợ.')
 const due=loanDue(old,day);demand(due>0,'Hiện không có khoản vay ký quỹ cần trả.')
 const pay17=i||due
 demand(Number.isSafeInteger(pay17)&&pay17>0&&pay17<=due,'Số tiền trả vượt quá khoản nợ.')
@@ -6311,7 +6313,7 @@ return {action,i,count:1,title:'Trả nợ ký quỹ',detail:`Trả ${pay17} Z, 
 if(action==='loan'){
 const day=dayOf(snap);demand(day!==null,'Không thể xác nhận ngày trò chơi.')
 demand(Number.isSafeInteger(count)&&count>=10000,'Số tiền vay tối thiểu 10.000 Z.')
-const old=ledger();demand(!old||(old.type==='Quyền lợi'&&old.tags?.includes('Sổ Cổ Khế Astaria')&&publicObj(old.internal_assets)),'Định dạng tài sản trùng tên khác nhau, chưa sửa đổi.')
+const old=ledger();demand(!old||((old.type==='Quyền lợi'||old.type==='Quyền Lợi')&&old.tags?.includes('Sổ Cổ Khế Astaria')&&publicObj(old.internal_assets)),'Định dạng tài sản trùng tên khác nhau, chưa sửa đổi.')
 demand(fame()>-1000,'Danh vọng địa phương quá thấp, tiền trang từ chối cho vay.')
 const li=issuesCalc(rights).list,hold=li.reduce((s,x)=>s+(x.qty||0)*(x.bid||0),0),credit=creditLimit(money,hold)
 for(const d of [0,1,2])if(ledger(snap,d)?.tags?.includes?.(accountMark)||snap.events?.astaria_terminal_accounts?.[ledgerName(d)])checkBook(snap,d)
@@ -6323,7 +6325,7 @@ return {action,i,count,title:`Vay vốn · ${coinText(count)}`,detail:`Vay tiề
 if(action==='deposit'){
 const day=dayOf(snap);demand(day!==null,'Không thể xác nhận ngày trò chơi.')
 demand(Number.isSafeInteger(count)&&count>=1000,'Số tiền gửi tối thiểu 1.000 Z.');demand(money>=count,'Tiền mặt không đủ.')
-const old=ledger();demand(!old||(old.type==='Quyền lợi'&&old.tags?.includes('Sổ Cổ Khế Astaria')&&publicObj(old.internal_assets)),'Định dạng tài sản trùng tên khác nhau, chưa sửa đổi.')
+const old=ledger();demand(!old||((old.type==='Quyền lợi'||old.type==='Quyền Lợi')&&old.tags?.includes('Sổ Cổ Khế Astaria')&&publicObj(old.internal_assets)),'Định dạng tài sản trùng tên khác nhau, chưa sửa đổi.')
 const obj=old?clone(old):emptyLedger(),before=depositDue(obj,day);obj.internal_assets=obj.internal_assets||{};obj.bank_deposits={principal:before+count,start_day:day}
 const payload={slot:'assets',name:ledgerName(),value:obj}
 return {action,i,count,title:`Gửi tiền trang · ${coinText(count)}`,detail:`Gửi ${count} Z; tiền gửi tiền trang (gồm lãi) thành ${before+count} Z (lãi 1,5%/tháng, có thể rút bất cứ lúc nào).`,delta:-count,payload,cash:money,key:keyNow(),limit:1,expected:snapshotKey(snap),lev:1,levMax:1}
@@ -6380,7 +6382,7 @@ const {list,day}=issuesCalc(rights),x=list[i],name=ledgerName(),old=ledger()
 limit=x&&!x.project&&Number.isSafeInteger(x.total)?Math.max(1000000,x.total):1000000
 levMaxOut=x&&!x.project?leverageMax(rights):1
 demand(day!==null,'Không thể xác nhận ngày trò chơi.')
-demand(!old||old.type==='Quyền lợi'&&old.tags?.includes('Sổ Cổ Khế Astaria')&&publicObj(old.internal_assets),'Định dạng tài sản trùng tên khác nhau, chưa sửa đổi.')
+demand(!old||(old.type==='Quyền lợi'||old.type==='Quyền Lợi')&&old.tags?.includes('Sổ Cổ Khế Astaria')&&publicObj(old.internal_assets),'Định dạng tài sản trùng tên khác nhau, chưa sửa đổi.')
 demand(action==='liquidate'?x?.final&&x.qty>0&&count===1:action==='dividend'&&x?.firm?.life.closed?x.div>0:x?.accessible&&!x.suspended,'Thị trường này tạm ngừng thanh toán.')
 if(action==='subscribe'&&!x.project){
 const rem=Math.max(0,(x.total??0)-(x.insider??0)-x.qty)
@@ -9299,7 +9301,7 @@ function hasLegacyStockHoldings(){
   for(const [n,o] of entriesOf(inner)){
    if(!(num(o?.quantity)>0))continue
    const ef=o?.effects||{},tags=Array.isArray(o?.tags)?o.tags:[]
-   if(str(ef.contract_type)==='Cổ Phần Ký Danh'||str(ef.security_id)||tags.includes('Cổ Phần Hành Kỷ'))return true
+   if(['Cổ phần ghi danh','Cổ Phần Ký Danh'].includes(str(ef.contract_type))||str(ef.security_id)||tags.includes('Cổ phần môi giới')||tags.includes('Cổ Phần Hành Kỷ'))return true
   }
  }
  return false
@@ -9318,7 +9320,7 @@ const assets=entriesOf(snap?.protagonist?.assets||{})
 const ledgers=assets.filter(([n,o])=>o&&publicObj(o)&&(String(o.tags||'').includes('Sổ Cổ Khế Astaria')||/Sổ Cổ Khế$/.test(n)))
 const shares=ledgers.reduce((s,[n,o])=>s+Object.values(o?.internal_assets||{}).reduce((a,x)=>a+(num(x?.quantity)||0),0),0)
 const listed=assets.filter(([n,o])=>publicObj(listingOf(snap,n))).length
-const biz=assets.filter(([n,o])=>o&&o.type!=='Quyền Lợi'&&!/Sổ Cổ Khế$/.test(n)).length
+const biz=assets.filter(([n,o])=>o&&o.type!=='Quyền lợi'&&o.type!=='Quyền Lợi'&&!/Sổ Cổ Khế$/.test(n)).length
 const text=[news(snap).join(' '),JSON.stringify(snap?.events||{}),JSON.stringify(snap?.task_list||{}),JSON.stringify(snap?.events?.continental_situation||{}),(context().chat||[]).slice(-12).map(x=>x?.mes||'').join(' ')].join(' ').replace(/<!--[\s\S]*?-->/g,' ').slice(0,60000)
 const tradeCue=/thương hội|thương hiệu|sở giao dịch|chợ phiên|thông thương|kho hàng|thương đoàn|cảng khẩu|bến cảng|thuế quan|bảo thuế|cảng tự do|thương mại|liên lục địa|quốc tế|tuyến thương|công ty|cụm công xưởng|công thương/i.test(text)
 const modernCue=/sở giao dịch chứng khoán|liên lục địa|thương mại toàn cầu|thương mại quốc tế|thương mại tự do|khu bảo thuế|hiệp hội thương mại|liên hiệp thương hội/i.test(text)
@@ -12256,7 +12258,7 @@ async function decisionFetch(config,messages,signal){
  return answer
 }
 function decisionExample(p){
- if(p.form17)return {summary:'Phê duyệt mô phỏng, chỉ dùng xem trước.',changes:[{name:p.record17.name}]}
+ if(p.form17)return {summary:'Phê duyệt mô phỏng, chỉ dùng xem trước.',changes:[{name:p.record17.name??p.record17['Tên']}]}
  if(p.decision.kind==='listing')return {summary:'Phán định mô phỏng · Vận tải đường thủy địa phương cần bổ sung vận lực ngắn hạn, có thể thử nghiệm niêm yết.',changes:[{name:'Hợp Tác Xã Liên Vận Mẫu '+(snap.events?.listed_companies?.[D().name]?.length||0),industry:'Vận Tải',face_value:150,total_shares:50000,listing_reason:'Đảm nhận vận chuyển ngắn hạn từ bến tàu tới kho hàng.'}]}
  if(p.decision.kind==='rep'){
   const f=decisionFactions(p).find(r=>r.writable&&r.current+3<=might().cap)
@@ -12311,7 +12313,7 @@ async function commitDecision(p){
   if(p.decision.kind==='rep')p.before49=decisionFactions(p)
   const {field,value}=decisionPlan(p,p.result)
   checkDec(field===p.plan.field&&JSON.stringify(value)===JSON.stringify(p.plan.value),decInvalid)
-  const applyField=(sd,f,v)=>f==='faction_reputation'?withRep32(sd,v):f==='listed_companies'?{...sd,events:{...(sd?.events||{}),listed_companies:v}}:{...sd,[f]:v}
+  const applyField=(sd,f,v)=>f==='faction_reputation'?withRep32(sd,v):(f==='listed_companies'||f==='ext_factions')?{...sd,events:{...(sd?.events||{}),[f]:v}}:{...sd,[f]:v}
   const next=applyField(snap,field,value)
   if(demo){snap=next;history=[...history.slice(0,-1),{i:history.at(-1)?.i||0,s:snap}]}
   else{
